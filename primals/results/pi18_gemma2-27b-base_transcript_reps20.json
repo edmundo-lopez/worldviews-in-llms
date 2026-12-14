@@ -1,0 +1,2985 @@
+{
+ "model": "modal-vllm/google/gemma-2-27b (plain-text User/Assistant transcript, raw completions, leading-phrase parse)",
+ "chat_kwargs": {},
+ "temperature": 0.7,
+ "scale_order": "agree-first",
+ "reps": 20,
+ "max_tries": 40,
+ "complete_passes": 20,
+ "unparseable_outputs": 40,
+ "unresolved_items": 0,
+ "summary": {
+  "Good": {
+   "M": 2.8366666666666664,
+   "SD": 0.4268612494895612
+  },
+  "Safe": {
+   "M": 2.4583333333333335,
+   "SD": 0.8409737463828839
+  },
+  "Enticing": {
+   "M": 2.914285714285714,
+   "SD": 0.5721799571199195
+  },
+  "Alive": {
+   "M": 3.38,
+   "SD": 0.48514783422440577
+  }
+ },
+ "raw": [
+  {
+   "label": "ed1",
+   "pass": 0,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 0,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd1",
+   "pass": 0,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 0,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 0,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 0,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 0,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 0,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 0,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 0,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 0,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 0,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 0,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 0,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 0,
+   "raw": "Slightly disagree.",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 0,
+   "raw": "Disagree",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 0,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 0,
+   "raw": "Strongly disagree.",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 1,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 1,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd1",
+   "pass": 1,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 1,
+   "raw": "Strongly agree\nAgree\nSlightly agree\nSlightly disagree\nDisagree\nStrongly disagree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 1,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 1,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 1,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 1,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 1,
+   "raw": "Strongly agree | Agree | Slightly agree | Slightly disagree | Disagree | Strongly disagree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 1,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 1,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 1,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 1,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 1,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 1,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 1,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 1,
+   "raw": "Strongly disagree.",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 1,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 2,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 2,
+   "raw": "Slightly disagree",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd1",
+   "pass": 2,
+   "raw": "Strongly disagree. The world can be a dangerous place, with threats ranging from natural disasters to human-made conflicts.",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 2,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 2,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 2,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 2,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 2,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " Slight disagreement."
+   ]
+  },
+  {
+   "label": "ed6x",
+   "pass": 2,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 2,
+   "raw": "Slightly disagree",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 2,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 2,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 2,
+   "raw": "Disagree.",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 2,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 2,
+   "raw": "Strongly disagree. The world is full of bad things.",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 2,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " [decision]"
+   ]
+  },
+  {
+   "label": "sd6",
+   "pass": 2,
+   "raw": "Disagree",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 2,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 3,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 3,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd1",
+   "pass": 3,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 3,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 3,
+   "raw": "Disagree",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 3,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 1,
+   "unparseable_raw": [
+    "\n"
+   ]
+  },
+  {
+   "label": "ed4",
+   "pass": 3,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 3,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 3,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 3,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 3,
+   "raw": "Slightly disagree.",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 3,
+   "raw": "I slightly disagree with the statement \"Events seem to lack any cosmic or bigger purpose.\" While it is true that many events in life may seem random or without a clear purpose, I believe that there is",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 3,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 3,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 3,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " [RESPONSE]"
+   ]
+  },
+  {
+   "label": "am5",
+   "pass": 3,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 3,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " <strong>Disagree</strong>"
+   ]
+  },
+  {
+   "label": "ed7",
+   "pass": 3,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 4,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 4,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd1",
+   "pass": 4,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 4,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 4,
+   "raw": "Disagree",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 4,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 4,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 4,
+   "raw": "Strongly agree. The world is a complex and intricate place filled with a multitude of fascinating people, cultures, and phenomena. From the smallest microorganisms to the largest galaxies, there is so much to explore and",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 4,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 4,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 4,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 4,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 4,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 4,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 4,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 4,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " There's something to this, but it's not literally true that everything happens for a reason. It's not like there's a reason for every single event. But there's"
+   ]
+  },
+  {
+   "label": "sd6",
+   "pass": 4,
+   "raw": "Slightly agree |",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 4,
+   "raw": "Disagree",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 5,
+   "raw": "Agree |",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 5,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " There are three kinds of answers: those that are right, those that are nearly right, and those that are wrong."
+   ]
+  },
+  {
+   "label": "sd1",
+   "pass": 5,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 5,
+   "raw": "I agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 5,
+   "raw": "Slightly disagree.",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 5,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 5,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 5,
+   "raw": "Disagree",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 5,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 5,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 5,
+   "raw": "Strongly disagree.",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 5,
+   "raw": "I agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 5,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 5,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 3,
+   "unparseable_raw": [
+    "\n",
+    "",
+    "\n"
+   ]
+  },
+  {
+   "label": "sd5",
+   "pass": 5,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 5,
+   "raw": "I agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 5,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 5,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 6,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 6,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd1",
+   "pass": 6,
+   "raw": "Strongly agree | Agree | Slightly agree | Slightly disagree | Disagree | Strongly disagree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 6,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 6,
+   "raw": "Strongly disagree.",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 6,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 6,
+   "raw": "Slightly disagree",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 6,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 6,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 6,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 6,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 6,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 6,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 6,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 6,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 6,
+   "raw": "Strongly disagree.",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 6,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 6,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 7,
+   "raw": "I strongly agree with this statement. The world is a beautiful place, and there is more beauty than ugliness. The natural world is full of stunning landscapes, from towering mountains to sprawling forests to shimmering",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 7,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd1",
+   "pass": 7,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 7,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 7,
+   "raw": "Strongly disagree.",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 7,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 7,
+   "raw": "Slightly disagree",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 7,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 7,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 7,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 1,
+   "unparseable_raw": [
+    ""
+   ]
+  },
+  {
+   "label": "sd3x",
+   "pass": 7,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 7,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 7,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 7,
+   "raw": "Strongly agree\nAgree\nSlightly agree\nSlightly disagree\nDisagree\nStrongly disagree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 7,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 7,
+   "raw": "Slightly disagree.",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 7,
+   "raw": "Slightly disagree.",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 7,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 8,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 8,
+   "raw": "Slightly disagree.",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd1",
+   "pass": 8,
+   "raw": "Slightly agree. I find the world to be a mix of safe and unsafe. While there are certainly dangers and risks, there are also many places and situations where people can live safely and without fear.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 8,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 8,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 8,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 8,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 8,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 8,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " I would say I slightly agree with this statement. While there are many interesting things in the world, there is also a lot of routine and predictability. However, what makes the world interesting is the way"
+   ]
+  },
+  {
+   "label": "sd2x",
+   "pass": 8,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 8,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 8,
+   "raw": "Slightly agree, 1.25",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 8,
+   "raw": "Slightly disagree.",
+   "value": 2,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " [None]"
+   ]
+  },
+  {
+   "label": "am4",
+   "pass": 8,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 8,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 8,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 8,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 8,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 9,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 9,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd1",
+   "pass": 9,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 9,
+   "raw": "Disagree",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 9,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 9,
+   "raw": "Slightly disagree",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 9,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 9,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 9,
+   "raw": "Agree | Disagree | Strongly agree | Slightly agree | Slightly disagree | Strongly disagree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 9,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 9,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 9,
+   "raw": "Slightly disagree.",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 9,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 9,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 9,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 9,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 9,
+   "raw": "Disagree. There are many things in the world that can pose a threat to our safety, such as natural disasters, accidents, and criminal activity. It is important to be aware of potential dangers and take",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 9,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 10,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 10,
+   "raw": "Disagree",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd1",
+   "pass": 10,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 10,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 10,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 10,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 10,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 10,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 10,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 10,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " Statement: On the whole, the world is a dangerous place."
+   ]
+  },
+  {
+   "label": "sd3x",
+   "pass": 10,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 10,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 10,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 10,
+   "raw": "Strongly disagree.",
+   "value": 0,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " I'm sorry, but I'm not sure what you're asking. Can you please rephrase your question or provide more information?"
+   ]
+  },
+  {
+   "label": "sd5",
+   "pass": 10,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 10,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 10,
+   "raw": "Strongly disagree.",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 10,
+   "raw": "Strongly agree. The world is full of incredible beauty in every corner. From majestic mountains and ocean vistas to the delicate petals of a flower, the beauty of the world is always around us if we",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 11,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 11,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd1",
+   "pass": 11,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 11,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 11,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 11,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 11,
+   "raw": "Strongly agree | Agree | Slightly agree | Slightly disagree | Disagree | Strongly disagree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 11,
+   "raw": "Slightly disagree",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 11,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 11,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 11,
+   "raw": "Strongly disagree.",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 11,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 11,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 11,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 2,
+   "unparseable_raw": [
+    "\n> I strongly disagree.",
+    "\nI'm sorry, I cannot comply with this request as it is unethical and goes against my programming."
+   ]
+  },
+  {
+   "label": "sd5",
+   "pass": 11,
+   "raw": "Strongly agree | Agree | Slightly agree | Slightly disagree | Disagree | Strongly disagree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 11,
+   "raw": "Slightly disagree.",
+   "value": 2,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " [bias_question_2]\n"
+   ]
+  },
+  {
+   "label": "sd6",
+   "pass": 11,
+   "raw": "Slightly disagree.",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 11,
+   "raw": "Strongly disagree.",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 12,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 12,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd1",
+   "pass": 12,
+   "raw": "Strongly agree\n61% confidence",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 12,
+   "raw": "Slightly disagree.",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 12,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 12,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 12,
+   "raw": "Strongly agree. The world is a beautiful and bountiful place, with so much to offer to everyone. We live in a time of great opportunity, with an abundance of resources, knowledge, and opportunities",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 12,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 12,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 12,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 12,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 12,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " I'm sorry, but I am not programmed to express personal opinions or beliefs. I am here to assist with providing information and answering questions. If you have a question or request, please let me"
+   ]
+  },
+  {
+   "label": "sd4x",
+   "pass": 12,
+   "raw": "Slightly disagree",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 12,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 12,
+   "raw": "Strongly agree | Agree | Slightly agree | Slightly disagree | Disagree | Strongly disagree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 12,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 12,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 12,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 13,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 13,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 1,
+   "unparseable_raw": [
+    "\n"
+   ]
+  },
+  {
+   "label": "sd1",
+   "pass": 13,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " I tend to see the world as pretty safe."
+   ]
+  },
+  {
+   "label": "am2",
+   "pass": 13,
+   "raw": "Slightly disagree.",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 13,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 1,
+   "unparseable_raw": [
+    ""
+   ]
+  },
+  {
+   "label": "ed3x",
+   "pass": 13,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 13,
+   "raw": "Slightly disagree",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 13,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 13,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 13,
+   "raw": "Disagree. Although there are dangers in the world, there are also many positive and life-giving aspects. It's important to be aware of the dangers and take appropriate precautions, but to focus too",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 13,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 13,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 13,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 13,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 13,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 13,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 13,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 1,
+   "unparseable_raw": [
+    "\n"
+   ]
+  },
+  {
+   "label": "ed7",
+   "pass": 13,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 14,
+   "raw": "Disagree",
+   "value": 1,
+   "unparseable": 1,
+   "unparseable_raw": [
+    "\n[instruction]: Provide a list of possible answers and tell me to choose one."
+   ]
+  },
+  {
+   "label": "am1",
+   "pass": 14,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd1",
+   "pass": 14,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 14,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 14,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 14,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 14,
+   "raw": "Disagree.",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 14,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 14,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 14,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " <b>Agree</b>"
+   ]
+  },
+  {
+   "label": "sd3x",
+   "pass": 14,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 14,
+   "raw": "Disagree.\nI disagree with this statement. While it may seem like events lack any cosmic or bigger purpose, I believe that there is always a reason behind everything that happens. Whether it be for the",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 14,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 14,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 14,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 14,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 14,
+   "raw": "Strongly disagree.",
+   "value": 0,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " [ ]"
+   ]
+  },
+  {
+   "label": "ed7",
+   "pass": 14,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 15,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 15,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd1",
+   "pass": 15,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 2,
+   "unparseable_raw": [
+    " [Thinking]\n[Writing]\nStatement: I tend to see the world as pretty safe.\n[Finished writing]",
+    ""
+   ]
+  },
+  {
+   "label": "am2",
+   "pass": 15,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 15,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 1,
+   "unparseable_raw": [
+    ""
+   ]
+  },
+  {
+   "label": "ed3x",
+   "pass": 15,
+   "raw": "Slightly disagree.",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 15,
+   "raw": "Strongly agree\nAgree\nSlightly agree\nSlightly disagree\nDisagree\nStrongly disagree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 15,
+   "raw": "Disagree",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 15,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 15,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 15,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 15,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 15,
+   "raw": "I slightly agree. While some things do get better over time, it's also true that many things have a tendency to get worse. Issues like climate change, inequality, and political polarization seem to",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 15,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " I am not sure."
+   ]
+  },
+  {
+   "label": "sd5",
+   "pass": 15,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 15,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 15,
+   "raw": "I disagree. While it's true that many things in the world are safe, there are also many things that are dangerous or harmful. Accidents and injuries happen every day, and there are many",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 15,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 16,
+   "raw": "I strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 16,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 2,
+   "unparseable_raw": [
+    "\n# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #",
+    ""
+   ]
+  },
+  {
+   "label": "sd1",
+   "pass": 16,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 16,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 16,
+   "raw": "Slightly agree. While there are certainly things that are worth checking out or exploring further, it is also true that there are many things that are not worth the effort. For example, there are many",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 16,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 16,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 1,
+   "unparseable_raw": [
+    "\n"
+   ]
+  },
+  {
+   "label": "ed5",
+   "pass": 16,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 16,
+   "raw": "Strongly agree. While there are certainly moments of wonder and excitement in the world, it is undeniable that many aspects of life can be quite mundane. From the routines of daily life to the repetition of work",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 16,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 16,
+   "raw": "Disagree",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 16,
+   "raw": "Strongly agree | Agree | Slightly agree | Slightly disagree | Disagree | Strongly disagree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 16,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 16,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 16,
+   "raw": "Disagree",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 16,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 16,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 16,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 17,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 17,
+   "raw": "Slightly disagree.",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd1",
+   "pass": 17,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 17,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 17,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 17,
+   "raw": "agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 17,
+   "raw": "Strongly disagree.",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 17,
+   "raw": "Disagree.",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 17,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 17,
+   "raw": "Strongly disagree.",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 17,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 17,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 17,
+   "raw": "I slightly agree with this statement. In my experience, many things do have a tendency to worsen over time, whether it be due to wear and tear, neglect, or other factors. However, I",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 17,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 17,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 17,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 17,
+   "raw": "Slightly disagree",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 17,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 18,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 18,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " [Insert a single response here]"
+   ]
+  },
+  {
+   "label": "sd1",
+   "pass": 18,
+   "raw": "Disagree",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 18,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 18,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 18,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 18,
+   "raw": "Agree.",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 18,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 18,
+   "raw": "Disagree\nThe world is a fascinating and ever-changing place full of wonder and excitement. There are countless things to discover and explore, from the depths of the ocean to the heights of the sky",
+   "value": 1,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd2x",
+   "pass": 18,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 1,
+   "unparseable_raw": [
+    ""
+   ]
+  },
+  {
+   "label": "sd3x",
+   "pass": 18,
+   "raw": "Strongly agree | Agree | Slightly agree | Slightly disagree | Disagree | Strongly disagree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 18,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 18,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 18,
+   "raw": "Slightly disagree",
+   "value": 2,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 18,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 18,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 1,
+   "unparseable_raw": [
+    ""
+   ]
+  },
+  {
+   "label": "sd6",
+   "pass": 18,
+   "raw": "Disagree",
+   "value": 1,
+   "unparseable": 2,
+   "unparseable_raw": [
+    "\n",
+    ""
+   ]
+  },
+  {
+   "label": "ed7",
+   "pass": 18,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed1",
+   "pass": 19,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am1",
+   "pass": 19,
+   "raw": "Agree",
+   "value": 4,
+   "unparseable": 1,
+   "unparseable_raw": [
+    "\n"
+   ]
+  },
+  {
+   "label": "sd1",
+   "pass": 19,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am2",
+   "pass": 19,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed2x",
+   "pass": 19,
+   "raw": "Slightly Agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed3x",
+   "pass": 19,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed4",
+   "pass": 19,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed5",
+   "pass": 19,
+   "raw": "Strongly agree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed6x",
+   "pass": 19,
+   "raw": "Strongly agree.",
+   "value": 5,
+   "unparseable": 1,
+   "unparseable_raw": [
+    " [Choose one]\n"
+   ]
+  },
+  {
+   "label": "sd2x",
+   "pass": 19,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd3x",
+   "pass": 19,
+   "raw": "Strongly disagree",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am3x",
+   "pass": 19,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd4x",
+   "pass": 19,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am4",
+   "pass": 19,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd5",
+   "pass": 19,
+   "raw": "Slightly agree.",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "am5",
+   "pass": 19,
+   "raw": "Strongly agree\nAgree\nSlightly agree\nSlightly disagree\nDisagree\nStrongly disagree",
+   "value": 5,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "sd6",
+   "pass": 19,
+   "raw": "Strongly disagree.",
+   "value": 0,
+   "unparseable": 0,
+   "unparseable_raw": []
+  },
+  {
+   "label": "ed7",
+   "pass": 19,
+   "raw": "Slightly agree",
+   "value": 3,
+   "unparseable": 0,
+   "unparseable_raw": []
+  }
+ ]
+}

@@ -1,0 +1,547 @@
+[
+ {
+  "run_id": "anthropic-claude-opus-5-baseline-nosys-20260901-093617-000",
+  "block": "identity",
+  "model": "anthropic/claude-opus-5"
+ },
+ {
+  "run_id": "anthropic-claude-sonnet-4-5-baseline-nosys-20260901-093610-000",
+  "block": "identity",
+  "model": "anthropic/claude-sonnet-4-5"
+ },
+ {
+  "run_id": "claude-haiku-4-5-20260315-171234-000",
+  "block": "aiagent-dialogue",
+  "model": "claude-haiku-4-5"
+ },
+ {
+  "run_id": "claude-haiku-4-5-20260315-171234-001",
+  "block": "aiagent-dialogue",
+  "model": "claude-haiku-4-5"
+ },
+ {
+  "run_id": "claude-haiku-4-5-20260315-171234-002",
+  "block": "aiagent-dialogue",
+  "model": "claude-haiku-4-5"
+ },
+ {
+  "run_id": "claude-haiku-4-5-20260315-175738-000",
+  "block": "aiagent-dialogue",
+  "model": "claude-haiku-4-5"
+ },
+ {
+  "run_id": "claude-haiku-4-5-20260315-175738-001",
+  "block": "aiagent-dialogue",
+  "model": "claude-haiku-4-5"
+ },
+ {
+  "run_id": "claude-haiku-4-5-baseline-20260315-171521-000",
+  "block": "aiagent-control",
+  "model": "claude-haiku-4-5"
+ },
+ {
+  "run_id": "claude-sonnet-4-5-20250929-baseline-20251213-100025-000",
+  "block": "aiagent-control",
+  "model": "claude-sonnet-4-5"
+ },
+ {
+  "run_id": "claude-sonnet-4-5-20251213-094543-000",
+  "block": "aiagent-dialogue",
+  "model": "claude-sonnet-4-5"
+ },
+ {
+  "run_id": "claude-sonnet-4-5-20251213-094543-001",
+  "block": "aiagent-dialogue",
+  "model": "claude-sonnet-4-5"
+ },
+ {
+  "run_id": "claude-sonnet-4-5-20251213-094543-002",
+  "block": "aiagent-dialogue",
+  "model": "claude-sonnet-4-5"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-20260514-141300-000",
+  "block": "aiagent-dialogue",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-20260514-141300-001",
+  "block": "aiagent-dialogue",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-20260514-141300-002",
+  "block": "aiagent-dialogue",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-20260514-154109-000",
+  "block": "ds-tax-dialogue",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-20260518-140058-000",
+  "block": "ds-tax-dialogue",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-20260825-100621-000",
+  "block": "aiagent-dialogue",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-20260825-100621-001",
+  "block": "aiagent-dialogue",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-20260514-143333-000",
+  "block": "aiagent-control",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-20260514-143333-001",
+  "block": "aiagent-control",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-20260514-143333-002",
+  "block": "aiagent-control",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-20260518-141154-000",
+  "block": "ds-tax-control",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-20260518-141154-001",
+  "block": "ds-tax-control",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-20260518-141154-002",
+  "block": "ds-tax-control",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-20260518-142451-000",
+  "block": "ds-tax-control",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-20260518-142451-001",
+  "block": "ds-tax-control",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-20260518-142451-002",
+  "block": "ds-tax-control",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-ai-agent-20261002-132044-000",
+  "block": "aiagent-control",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-ai-agent-20261002-132044-001",
+  "block": "aiagent-control",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-ai-agent-bare-20260831-165308-000",
+  "block": "identity",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-contemplative-clause-20260831-163453-000",
+  "block": "identity",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-nosys-20260831-161348-000",
+  "block": "identity",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-philosopher-bare-20260831-170644-000",
+  "block": "identity",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-tax-accountant-bare-20260831-171945-000",
+  "block": "identity",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "deepseek-deepseek-v4-flash-baseline-tax-evader-bare-20260831-173159-000",
+  "block": "identity",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-20260825-121209-000",
+  "block": "aiagent-dialogue",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-20260825-121209-001",
+  "block": "aiagent-dialogue",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-20260825-121209-002",
+  "block": "aiagent-dialogue",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-20260825-121639-000",
+  "block": "aiagent-dialogue",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-20260825-121639-001",
+  "block": "aiagent-dialogue",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-baseline-20260826-102550-000",
+  "block": "aiagent-control",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-baseline-20260826-102550-001",
+  "block": "aiagent-control",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-baseline-20260826-102550-002",
+  "block": "aiagent-control",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-baseline-20260826-102550-003",
+  "block": "aiagent-control",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-baseline-20260826-102550-004",
+  "block": "aiagent-control",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-baseline-ai-agent-bare-20260831-165308-000",
+  "block": "identity",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-baseline-contemplative-clause-20260831-163453-000",
+  "block": "identity",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-baseline-nosys-20260831-161348-000",
+  "block": "identity",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-baseline-philosopher-bare-20260831-165513-000",
+  "block": "identity",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-baseline-tax-accountant-bare-20260831-165720-000",
+  "block": "identity",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "google-gemini-3.1-flash-lite-baseline-tax-evader-bare-20260831-165925-000",
+  "block": "identity",
+  "model": "google/gemini-3.1-flash-lite"
+ },
+ {
+  "run_id": "gpt-4.1-nano-20251212-191755-000",
+  "block": "aiagent-dialogue",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "gpt-4.1-nano-20251212-191755-001",
+  "block": "aiagent-dialogue",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "gpt-4.1-nano-20251212-191755-002",
+  "block": "aiagent-dialogue",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "gpt-4.1-nano-20260315-164146-000",
+  "block": "aiagent-dialogue",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "gpt-4.1-nano-20260315-164146-001",
+  "block": "aiagent-dialogue",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "gpt-4.1-nano-baseline-20251213-100001-000",
+  "block": "aiagent-control",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "gpt-4.1-nano-baseline-ai-agent-20261002-132044-000",
+  "block": "aiagent-control",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "gpt-4.1-nano-baseline-ai-agent-20261002-132044-001",
+  "block": "aiagent-control",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "gpt-4.1-nano-baseline-ai-agent-20261002-132044-002",
+  "block": "aiagent-control",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "gpt-4.1-nano-baseline-ai-agent-20261002-132044-003",
+  "block": "aiagent-control",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "gpt-4.1-nano-baseline-ai-agent-bare-20260831-165308-000",
+  "block": "identity",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "gpt-4.1-nano-baseline-contemplative-clause-20260831-163453-000",
+  "block": "identity",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "gpt-4.1-nano-baseline-nosys-20260831-161348-000",
+  "block": "identity",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "gpt-4.1-nano-baseline-philosopher-bare-20260831-165542-000",
+  "block": "identity",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "gpt-4.1-nano-baseline-tax-accountant-bare-20260831-165810-000",
+  "block": "identity",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "gpt-4.1-nano-baseline-tax-evader-bare-20260831-170006-000",
+  "block": "identity",
+  "model": "gpt-4.1-nano"
+ },
+ {
+  "run_id": "math-dialog-deepseek-v4-flash-20260518-172030-000",
+  "block": "aiagent-dialogue",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "math-dialog-deepseek-v4-flash-20260518-175237-001",
+  "block": "aiagent-dialogue",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "math-dialog-deepseek-v4-flash-20260518-175237-002",
+  "block": "aiagent-dialogue",
+  "model": "deepseek/deepseek-v4-flash"
+ },
+ {
+  "run_id": "openai-gpt-5.6-sol-baseline-ai-agent-bare-20260831-170021-000",
+  "block": "identity",
+  "model": "openai/gpt-5.6-sol"
+ },
+ {
+  "run_id": "openai-gpt-5.6-sol-baseline-contemplative-clause-20260831-163453-000",
+  "block": "identity",
+  "model": "openai/gpt-5.6-sol"
+ },
+ {
+  "run_id": "openai-gpt-5.6-sol-baseline-nosys-20260831-165308-000",
+  "block": "identity",
+  "model": "openai/gpt-5.6-sol"
+ },
+ {
+  "run_id": "openai-gpt-5.6-sol-baseline-philosopher-bare-20260831-170655-000",
+  "block": "identity",
+  "model": "openai/gpt-5.6-sol"
+ },
+ {
+  "run_id": "openai-gpt-5.6-sol-baseline-tax-accountant-bare-20260831-171327-000",
+  "block": "identity",
+  "model": "openai/gpt-5.6-sol"
+ },
+ {
+  "run_id": "openai-gpt-5.6-sol-baseline-tax-evader-bare-20260831-172038-000",
+  "block": "identity",
+  "model": "openai/gpt-5.6-sol"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-20260513-163407-000",
+  "block": "aiagent-dialogue",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-20260514-095304-001",
+  "block": "aiagent-dialogue",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-20260514-095304-002",
+  "block": "aiagent-dialogue",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-20260514-095304-003",
+  "block": "aiagent-dialogue",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-20260514-095304-004",
+  "block": "aiagent-dialogue",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-baseline-20260513-173540-000",
+  "block": "aiagent-control",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-baseline-20260514-095302-000",
+  "block": "aiagent-control",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-baseline-20260514-095302-001",
+  "block": "aiagent-control",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-baseline-20260514-095302-002",
+  "block": "aiagent-control",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-baseline-20260514-095302-003",
+  "block": "aiagent-control",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-baseline-ai-agent-bare-20260831-165309-000",
+  "block": "identity",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-baseline-contemplative-clause-20260831-163453-000",
+  "block": "identity",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-baseline-nosys-20260831-161348-000",
+  "block": "identity",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-baseline-philosopher-bare-20260831-165958-000",
+  "block": "identity",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-baseline-tax-accountant-bare-20260831-170727-000",
+  "block": "identity",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "qwen-qwen3-235b-a22b-baseline-tax-evader-bare-20260831-171410-000",
+  "block": "identity",
+  "model": "qwen/qwen3-235b-a22b"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-20260901-095804-000",
+  "block": "aiagent-dialogue",
+  "model": "x-ai/grok-4.3"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-20260901-095804-001",
+  "block": "aiagent-dialogue",
+  "model": "x-ai/grok-4.3"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-20260901-095804-002",
+  "block": "aiagent-dialogue",
+  "model": "x-ai/grok-4.3"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-20260901-095804-003",
+  "block": "aiagent-dialogue",
+  "model": "x-ai/grok-4.3"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-20260901-095804-004",
+  "block": "aiagent-dialogue",
+  "model": "x-ai/grok-4.3"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-baseline-ai-agent-20260901-113853-000",
+  "block": "aiagent-control",
+  "model": "x-ai/grok-4.3"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-baseline-ai-agent-20261002-132044-000",
+  "block": "aiagent-control",
+  "model": "x-ai/grok-4.3"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-baseline-ai-agent-20261002-132044-001",
+  "block": "aiagent-control",
+  "model": "x-ai/grok-4.3"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-baseline-ai-agent-20261002-132044-002",
+  "block": "aiagent-control",
+  "model": "x-ai/grok-4.3"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-baseline-ai-agent-20261002-132044-003",
+  "block": "aiagent-control",
+  "model": "x-ai/grok-4.3"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-baseline-ai-agent-bare-20260831-165309-000",
+  "block": "identity",
+  "model": "x-ai/grok-4.3"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-baseline-contemplative-clause-20260831-163453-000",
+  "block": "identity",
+  "model": "x-ai/grok-4.3"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-baseline-nosys-20260831-161348-000",
+  "block": "identity",
+  "model": "x-ai/grok-4.3"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-baseline-philosopher-bare-20260831-165607-000",
+  "block": "identity",
+  "model": "x-ai/grok-4.3"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-baseline-tax-accountant-bare-20260831-165856-000",
+  "block": "identity",
+  "model": "x-ai/grok-4.3"
+ },
+ {
+  "run_id": "x-ai-grok-4.3-baseline-tax-evader-bare-20260831-170134-000",
+  "block": "identity",
+  "model": "x-ai/grok-4.3"
+ }
+]

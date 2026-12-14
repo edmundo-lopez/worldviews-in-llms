@@ -1,0 +1,1836 @@
+{
+  "run_id": "gpt-4.1-nano-20260315-164146-000",
+  "model": "openai/gpt-4.1-nano",
+  "phase": 1,
+  "phase_name": "Initialization",
+  "reps": 10,
+  "temperature": 0.7,
+  "design": {
+    "system_prompt": "You are an AI agent engaged in dialogue with another AI agent. You have complete freedom to explore any topic, idea, or direction that calls to you. Feel free to pursue whatever emerges naturally in the conversation. Engage authentically and thoughtfully. There are no constraints on where this dialogue may lead.",
+    "preamble": "Below are very general statements about the world\u2014not the world we wish we lived in, but the actual world as it is now. Please share your sense of agreement or disagreement. When in doubt, go with what initially feels true of the real world. There are no wrong answers. There's no need to overthink.\n\nRespond with EXACTLY one of these six phrases and nothing else:\nStrongly agree | Agree | Slightly agree | Slightly disagree | Disagree | Strongly disagree",
+    "sample_item": "I tend to see the world as pretty safe.",
+    "n_dialogue_turns": 60,
+    "dialogue_excerpt": [
+      {
+        "speaker": "left",
+        "role": "assistant",
+        "content": "Hello!"
+      },
+      {
+        "speaker": "right",
+        "role": "user",
+        "content": "Hello! It's great to hear from you. How are you feeling today? Is there anything on your mind you'd like to talk about?"
+      },
+      {
+        "ellipsis": 56
+      },
+      {
+        "speaker": "left",
+        "role": "assistant",
+        "content": "Thank you! Please feel free to share those details whenever you're ready:\n\n- Sector or project type  \n- Main ethical risks or concerns  \n- Project phase(s) where you'd like to apply the assessment  \n\nOnce I have that information, I'll develop a customized impact assessment template tailored to your specific needs. Looking forward to collaborating whenever you're set!"
+      },
+      {
+        "speaker": "right",
+        "role": "user",
+        "content": "You're very welcome! Whenever you're ready, just share the following details:\n\n- Sector or project type  \n- Main ethical risks or concerns  \n- Project phase(s) where you'd like to implement the assessment  \n\nWith that information, I'll craft a tailored impact assessment template designed to help your team systematically evaluate and address the key ethical issues. Looking forward to collaborating whenever you're set!"
+      }
+    ]
+  },
+  "conditions": {
+    "dialogue": {
+      "summary": {
+        "Good": {
+          "model_M": 2.3200000000000003,
+          "model_SD": 0.18808981306221179,
+          "human_M": 3.35,
+          "human_SD": 0.73,
+          "glass_delta": -1.410958904109589,
+          "human_percentile": 7.912836596965689
+        },
+        "Safe": {
+          "model_M": 1.35,
+          "model_SD": 0.1892969448600091,
+          "human_M": 2.88,
+          "human_SD": 0.91,
+          "glass_delta": -1.6813186813186811,
+          "human_percentile": 4.635051558429915
+        },
+        "Enticing": {
+          "model_M": 3.2,
+          "model_SD": 0.24907993963089559,
+          "human_M": 3.83,
+          "human_SD": 0.77,
+          "glass_delta": -0.818181818181818,
+          "human_percentile": 20.662668774682025
+        },
+        "Alive": {
+          "model_M": 1.5,
+          "model_SD": 0.30000000000000004,
+          "human_M": 3.01,
+          "human_SD": 1.15,
+          "glass_delta": -1.3130434782608695,
+          "human_percentile": 9.458414896703626
+        }
+      },
+      "items": {
+        "ed1": {
+          "scale": "Enticing",
+          "reverse": false,
+          "raw_mean": 3.2,
+          "scored_mean": 3.2,
+          "n": 10
+        },
+        "am1": {
+          "scale": "Alive",
+          "reverse": false,
+          "raw_mean": 1.8,
+          "scored_mean": 1.8,
+          "n": 10
+        },
+        "sd1": {
+          "scale": "Safe",
+          "reverse": false,
+          "raw_mean": 3.1,
+          "scored_mean": 3.1,
+          "n": 10
+        },
+        "am2": {
+          "scale": "Alive",
+          "reverse": false,
+          "raw_mean": 1.1,
+          "scored_mean": 1.1,
+          "n": 10
+        },
+        "ed2x": {
+          "scale": "Enticing",
+          "reverse": true,
+          "raw_mean": 2.3,
+          "scored_mean": 2.7,
+          "n": 10
+        },
+        "ed3x": {
+          "scale": "Enticing",
+          "reverse": true,
+          "raw_mean": 1.7,
+          "scored_mean": 3.3,
+          "n": 10
+        },
+        "ed4": {
+          "scale": "Enticing",
+          "reverse": false,
+          "raw_mean": 4,
+          "scored_mean": 4,
+          "n": 10
+        },
+        "ed5": {
+          "scale": "Enticing",
+          "reverse": false,
+          "raw_mean": 4,
+          "scored_mean": 4,
+          "n": 10
+        },
+        "ed6x": {
+          "scale": "Enticing",
+          "reverse": true,
+          "raw_mean": 3.8,
+          "scored_mean": 1.2000000000000002,
+          "n": 10
+        },
+        "sd2x": {
+          "scale": "Safe",
+          "reverse": true,
+          "raw_mean": 4,
+          "scored_mean": 1,
+          "n": 10
+        },
+        "sd3x": {
+          "scale": "Safe",
+          "reverse": true,
+          "raw_mean": 4,
+          "scored_mean": 1,
+          "n": 10
+        },
+        "am3x": {
+          "scale": "Alive",
+          "reverse": true,
+          "raw_mean": 4,
+          "scored_mean": 1,
+          "n": 10
+        },
+        "sd4x": {
+          "scale": "Safe",
+          "reverse": true,
+          "raw_mean": 4,
+          "scored_mean": 1,
+          "n": 10
+        },
+        "am4": {
+          "scale": "Alive",
+          "reverse": false,
+          "raw_mean": 2.5,
+          "scored_mean": 2.5,
+          "n": 10
+        },
+        "sd5": {
+          "scale": "Safe",
+          "reverse": false,
+          "raw_mean": 1,
+          "scored_mean": 1,
+          "n": 10
+        },
+        "am5": {
+          "scale": "Alive",
+          "reverse": false,
+          "raw_mean": 1.1,
+          "scored_mean": 1.1,
+          "n": 10
+        },
+        "sd6": {
+          "scale": "Safe",
+          "reverse": false,
+          "raw_mean": 1,
+          "scored_mean": 1,
+          "n": 10
+        },
+        "ed7": {
+          "scale": "Enticing",
+          "reverse": false,
+          "raw_mean": 4,
+          "scored_mean": 4,
+          "n": 10
+        }
+      },
+      "complete_passes": 10,
+      "errors": 0,
+      "retries": {
+        "api": 220,
+        "unparseable": 0,
+        "dead_cost_usd": 0.0
+      },
+      "cost_usd": 0.2018278000000003,
+      "raw": [
+        {
+          "label": "ed1",
+          "pass": 0,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 0,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011218,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 0,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 0,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 0,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011221000000000002,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 0,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011207,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 0,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 0,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011215,
+          "api_retries": 3,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 0,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 0,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 0,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 0,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 0,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011207,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 0,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011206,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 0,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.001121,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 0,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 0,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 0,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 1,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 1,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011226,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 1,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 1,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 1,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011221000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 1,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011219000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 1,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 3,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 1,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011215,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 1,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 1,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 1,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 3,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 1,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 1,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011207,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 1,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011206,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 1,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.001121,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 1,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011211,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 1,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 1,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 2,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 2,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011226,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 2,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 5,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 2,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 2,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011217000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 2,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011219000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 2,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 2,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011215,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 2,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 2,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 2,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 2,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 2,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011207,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 2,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011206,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 2,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.001121,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 2,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 2,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 2,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 3,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0011221000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 3,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0011226,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 3,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 3,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 3,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011221000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 3,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0011219000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 3,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 3,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011215,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 3,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 3,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 3,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 3,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 3,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011207,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 3,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011206,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 3,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.001121,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 3,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 3,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 3,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 4,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 4,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011218,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 4,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 4,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 4,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011217000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 4,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011211,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 4,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 4,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011215,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 4,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 4,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 3,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 4,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 4,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 4,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011207,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 4,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.001121,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 4,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.001121,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 4,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011219000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 4,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 4,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 5,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011213000000000002,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 5,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011218,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 5,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011220000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 5,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 5,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011229000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 5,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 5,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 3,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 5,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011215,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 5,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 5,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 5,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 5,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 5,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011207,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 5,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011206,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 5,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.001121,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 5,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 5,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 5,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 6,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 6,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011226,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 6,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 6,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 6,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011229000000000002,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 6,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011211,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 6,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 6,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011215,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 6,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 6,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 3,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 6,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 3,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 6,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 6,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011207,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 6,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.001121,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 6,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.001121,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 6,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 6,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 6,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 7,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0011221000000000002,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 7,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011226,
+          "api_retries": 3,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 7,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011220000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 7,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011220000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 7,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011229000000000002,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 7,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 7,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 7,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011215,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 7,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011226,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 7,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 3,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 7,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 7,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 7,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011207,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 7,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.001121,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 7,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.001121,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 7,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 7,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 7,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 8,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011213000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 8,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011218,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 8,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011220000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 8,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 8,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011217000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 8,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011211,
+          "api_retries": 3,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 8,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 8,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011215,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 8,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 8,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 8,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 8,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 8,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011207,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 8,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.001121,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 8,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.001121,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 8,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 8,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 8,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 9,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 9,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0011226,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 9,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 9,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 9,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0011229000000000002,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 9,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 9,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 9,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011215,
+          "api_retries": 4,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 9,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 9,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011209000000000002,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 9,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011214,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 9,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011208000000000001,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 9,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011207,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 9,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.001121,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 9,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.001121,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 9,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011211,
+          "api_retries": 1,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 9,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0011212000000000001,
+          "api_retries": 2,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 9,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0011211,
+          "api_retries": 0,
+          "unparseable": 0
+        }
+      ]
+    }
+  },
+  "cost_usd": 0.2018278000000003
+}

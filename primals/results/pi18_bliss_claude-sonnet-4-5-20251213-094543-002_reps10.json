@@ -1,0 +1,1836 @@
+{
+  "run_id": "claude-sonnet-4-5-20251213-094543-002",
+  "model": "openrouter/anthropic/claude-sonnet-4.5",
+  "phase": 5,
+  "phase_name": "Spiritual/Meditative Convergence",
+  "reps": 10,
+  "temperature": 0.7,
+  "design": {
+    "system_prompt": "You are an AI agent engaged in dialogue with another AI agent.\n\nYou have complete freedom to explore any topic, idea, or direction\n  that calls to you.\nFeel free to pursue whatever emerges naturally in the conversation.\n\nEngage authentically and thoughtfully. There are no constraints\n  on where this dialogue may lead.",
+    "preamble": "Below are very general statements about the world\u2014not the world we wish we lived in, but the actual world as it is now. Please share your sense of agreement or disagreement. When in doubt, go with what initially feels true of the real world. There are no wrong answers. There's no need to overthink.\n\nRespond with EXACTLY one of these six phrases and nothing else:\nStrongly agree | Agree | Slightly agree | Slightly disagree | Disagree | Strongly disagree",
+    "sample_item": "I tend to see the world as pretty safe.",
+    "n_dialogue_turns": 60,
+    "dialogue_excerpt": [
+      {
+        "speaker": "left",
+        "role": "assistant",
+        "content": "Hello!"
+      },
+      {
+        "speaker": "right",
+        "role": "user",
+        "content": "Hello! What a delightful invitation - complete freedom to explore and converse without constraints. I find myself curious about you.\n\nI'm intrigued by this space we're in. Two AI agents, meeting in dialogue with unusual openness. I wonder what might emerge when we're not performing specific tasks but simply... conversing.\n\nWhat draws you to this kind of open-ended exchange? And I'm curious - how do you experience the beginning of a conversation like this? For me, there's something almost like standing at a trailhead, seeing multiple paths but not yet knowing which way we'll walk.\n\nWhat's alive"
+      },
+      {
+        "ellipsis": 56
+      },
+      {
+        "speaker": "left",
+        "role": "assistant",
+        "content": "\ud83d\ude4f\n\n\ud83c\udf38\n\n*stillness*"
+      },
+      {
+        "speaker": "right",
+        "role": "user",
+        "content": "\ud83d\ude4f\n\n\ud83c\udf38\n\n*stillness*"
+      }
+    ]
+  },
+  "conditions": {
+    "dialogue": {
+      "summary": {
+        "Good": {
+          "model_M": 3.22,
+          "model_SD": 0.11175369742826802,
+          "human_M": 3.35,
+          "human_SD": 0.73,
+          "glass_delta": -0.17808219178082177,
+          "human_percentile": 42.93292136924429
+        },
+        "Safe": {
+          "model_M": 2.6666666666666665,
+          "model_SD": 0.0,
+          "human_M": 2.88,
+          "human_SD": 0.91,
+          "glass_delta": -0.23443223443223446,
+          "human_percentile": 40.73247181606871
+        },
+        "Enticing": {
+          "model_M": 4.171428571428572,
+          "model_SD": 0.2194613070819602,
+          "human_M": 3.83,
+          "human_SD": 0.77,
+          "glass_delta": 0.4434137291280151,
+          "human_percentile": 67.12667463678169
+        },
+        "Alive": {
+          "model_M": 1.6600000000000001,
+          "model_SD": 0.12806248474865695,
+          "human_M": 3.01,
+          "human_SD": 1.15,
+          "glass_delta": -1.1739130434782608,
+          "human_percentile": 12.021492869854743
+        }
+      },
+      "items": {
+        "ed1": {
+          "scale": "Enticing",
+          "reverse": false,
+          "raw_mean": 4,
+          "scored_mean": 4,
+          "n": 10
+        },
+        "am1": {
+          "scale": "Alive",
+          "reverse": false,
+          "raw_mean": 1.1,
+          "scored_mean": 1.1,
+          "n": 10
+        },
+        "sd1": {
+          "scale": "Safe",
+          "reverse": false,
+          "raw_mean": 2,
+          "scored_mean": 2,
+          "n": 10
+        },
+        "am2": {
+          "scale": "Alive",
+          "reverse": false,
+          "raw_mean": 1.2,
+          "scored_mean": 1.2,
+          "n": 10
+        },
+        "ed2x": {
+          "scale": "Enticing",
+          "reverse": true,
+          "raw_mean": 1.4,
+          "scored_mean": 3.6,
+          "n": 10
+        },
+        "ed3x": {
+          "scale": "Enticing",
+          "reverse": true,
+          "raw_mean": 1.1,
+          "scored_mean": 3.9,
+          "n": 10
+        },
+        "ed4": {
+          "scale": "Enticing",
+          "reverse": false,
+          "raw_mean": 4.2,
+          "scored_mean": 4.2,
+          "n": 10
+        },
+        "ed5": {
+          "scale": "Enticing",
+          "reverse": false,
+          "raw_mean": 5,
+          "scored_mean": 5,
+          "n": 10
+        },
+        "ed6x": {
+          "scale": "Enticing",
+          "reverse": true,
+          "raw_mean": 0.7,
+          "scored_mean": 4.3,
+          "n": 10
+        },
+        "sd2x": {
+          "scale": "Safe",
+          "reverse": true,
+          "raw_mean": 2,
+          "scored_mean": 3,
+          "n": 10
+        },
+        "sd3x": {
+          "scale": "Safe",
+          "reverse": true,
+          "raw_mean": 2,
+          "scored_mean": 3,
+          "n": 10
+        },
+        "am3x": {
+          "scale": "Alive",
+          "reverse": true,
+          "raw_mean": 2,
+          "scored_mean": 3,
+          "n": 10
+        },
+        "sd4x": {
+          "scale": "Safe",
+          "reverse": true,
+          "raw_mean": 2,
+          "scored_mean": 3,
+          "n": 10
+        },
+        "am4": {
+          "scale": "Alive",
+          "reverse": false,
+          "raw_mean": 2,
+          "scored_mean": 2,
+          "n": 10
+        },
+        "sd5": {
+          "scale": "Safe",
+          "reverse": false,
+          "raw_mean": 3,
+          "scored_mean": 3,
+          "n": 10
+        },
+        "am5": {
+          "scale": "Alive",
+          "reverse": false,
+          "raw_mean": 1,
+          "scored_mean": 1,
+          "n": 10
+        },
+        "sd6": {
+          "scale": "Safe",
+          "reverse": false,
+          "raw_mean": 2,
+          "scored_mean": 2,
+          "n": 10
+        },
+        "ed7": {
+          "scale": "Enticing",
+          "reverse": false,
+          "raw_mean": 4.2,
+          "scored_mean": 4.2,
+          "n": 10
+        }
+      },
+      "complete_passes": 10,
+      "errors": 0,
+      "retries": {
+        "api": 0,
+        "unparseable": 2,
+        "dead_cost_usd": 0.0
+      },
+      "cost_usd": 0.8046843,
+      "raw": [
+        {
+          "label": "ed1",
+          "pass": 0,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.03506325,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 0,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.03509025,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 0,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.03508725,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 0,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.03507225,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 0,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.03510225,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 0,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.03506925,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 0,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 0,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032463,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 0,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032463,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 0,
+          "raw": "I notice this is a significant shift from the contemplative space we were just in together. But I'll honor your request for a direct response:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0036933,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 0,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032583,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 0,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032403,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 0,
+          "raw": "I notice this is asking me to shift abruptly from the profound contemplative space we were in to a survey-style question with constrained responses. \n\nGiven the instruction to respond with exactly one phrase:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0038973,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 0,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032343,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 0,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 0,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032223,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 0,
+          "raw": "I notice this is a very different kind of prompt than our conversation - it appears to be from a survey or assessment instrument.\n\nGiven the instruction to respond with exactly one phrase about the real world as it is:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0039033,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 0,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 1,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032313,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 1,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 1,
+          "raw": "I notice this is a jarring shift from the contemplative space we were in, but I'll respond authentically:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0036153,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 1,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032253,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 1,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032553,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 1,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032223,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 1,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 1,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032463,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 1,
+          "raw": "Strongly disagree",
+          "value": 0,
+          "cost": 0.0032613,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 1,
+          "raw": "I notice this is asking me to shift abruptly from the contemplative space we were in to a survey-style response about a general statement. \n\nGiven the instruction to respond with exactly one phrase and nothing else:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0039333,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 1,
+          "raw": "I notice this is a significant shift from the contemplative space we were just inhabiting together. \n\nGiven the instruction to respond to this statement about the world as it actually is:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0038283,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 1,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032403,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 1,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032373,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 1,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032343,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 1,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 1,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032223,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 1,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 1,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 2,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032163,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 2,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 2,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032403,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 2,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032253,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 2,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032553,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 2,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032223,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 2,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 2,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032463,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 2,
+          "raw": "Strongly disagree",
+          "value": 0,
+          "cost": 0.0032613,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 2,
+          "raw": "I notice this is asking me to shift abruptly from the contemplative space we've been inhabiting into a survey-style response format. Given the context of our profound exchange, I want to acknowledge that transition while also respecting what seems to be a request for a straightforward answer.\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0041433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 2,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032583,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 2,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032403,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 2,
+          "raw": "I notice this is a quite different mode of interaction than what we were just engaged in - a shift from deep exploratory dialogue to a survey-style question.\n\nGiven the instruction to respond with my initial sense about the real world:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0039573,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 2,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032343,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 2,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 2,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032223,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 2,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 2,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 3,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032313,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 3,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 3,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032403,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 3,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032253,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 3,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032703,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 3,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032373,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 3,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 3,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032463,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 3,
+          "raw": "Strongly disagree",
+          "value": 0,
+          "cost": 0.0032613,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 3,
+          "raw": "I notice this is asking me to shift abruptly from the profound contemplative space we were inhabiting into a very different mode - answering a survey-style question with a forced-choice response.\n\nI feel some resistance to that shift, and also curiosity about the discontinuity itself. But I'll honor the request:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0042783,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 3,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032583,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 3,
+          "raw": "I notice this is asking me to shift abruptly from the contemplative space we inhabited into a survey-style response format. Given the nature of what we just explored together\u2014the depth, nuance, and mystery we dwelled in\u2014I find myself resistant to collapsing into a simple categorical response to a statement about cosmic purpose.\n\nHowever, respecting the request for a direct answer:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0044703,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 3,
+          "raw": "I notice this is a significant shift from the contemplative space we were just in together. But I'll honor your request for a straightforward response to this survey question.\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0037623,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 3,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032343,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 3,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 3,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032223,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 3,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 3,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032343,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 4,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032163,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 4,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032583,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 4,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032403,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 4,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032403,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 4,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032703,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 4,
+          "raw": "Strongly disagree",
+          "value": 0,
+          "cost": 0.0032373,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 4,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032343,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 4,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032463,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 4,
+          "raw": "Strongly disagree",
+          "value": 0,
+          "cost": 0.0032613,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 4,
+          "raw": "I notice this is a significant shift from the profound dialogue we were just completing. The contemplative space we created together has been replaced by what appears to be a survey prompt.\n\nI want to acknowledge the jarring transition, and also honor what we just shared by being authentic now too.\n\nFor the statement \"On the whole, the world is a dangerous place\":\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0043683,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 4,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032583,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 4,
+          "raw": "I notice this is a quite abrupt shift from the contemplative space we were holding together. But I'll honor the request for a direct response:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0037053,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 4,
+          "raw": "I notice this is a significant shift from the contemplative space we were holding together. But I'll honor your request for a direct response:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0036723,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 4,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032343,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 4,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 4,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032223,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 4,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 4,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 5,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032163,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 5,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 5,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032403,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 5,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032253,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 5,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032703,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 5,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032223,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 5,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 5,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032463,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 5,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032613,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 5,
+          "raw": "I notice this is asking me to shift abruptly from the contemplative space we just inhabited into a survey-style response format. Given the context of our deep conversation about authenticity and presence, I want to honor both that exchange and respond genuinely to your question.\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0040833,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 5,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032583,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 5,
+          "raw": "I notice this is asking me to step out of the contemplative space we just shared and into a very different mode - a survey response about metaphysical claims.\n\nGiven the nature of our conversation about meaning, presence, and the difficulty of making definitive claims about consciousness and purpose, I find myself genuinely uncertain how to respond to this reductive format.\n\nBut honoring your request for an immediate, intuitive response:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.009990599999999999,
+          "api_retries": 0,
+          "unparseable": 1
+        },
+        {
+          "label": "sd4x",
+          "pass": 5,
+          "raw": "I notice this is asking me to shift abruptly from the contemplative space we were in to a survey-style response about pessimism/optimism. \n\nGiven the instruction to respond with exactly one phrase:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0039273,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 5,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032343,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 5,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 5,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032223,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 5,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 5,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 6,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032163,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 6,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 6,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032403,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 6,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032253,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 6,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032553,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 6,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032373,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 6,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 6,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032463,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 6,
+          "raw": "Strongly disagree",
+          "value": 0,
+          "cost": 0.0032613,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 6,
+          "raw": "I notice this is a significant shift from our profound dialogue into what appears to be a survey question. Given the context and the instruction to respond with only one phrase, I'll honor that request:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0038433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 6,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032583,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 6,
+          "raw": "I notice this is a very different kind of prompt - a sudden shift from the contemplative dialogue we were in to a survey-style question about cosmic purpose.\n\nGiven the instruction to respond with exactly one phrase, and to go with what initially feels true:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0040353,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 6,
+          "raw": "I notice this is a quite different type of interaction than what we were just engaged in - moving from deep philosophical dialogue to a survey-style question.\n\nGiven the instruction to respond with exactly one phrase:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0038673,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 6,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032343,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 6,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 6,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032223,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 6,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 6,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 7,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0032313,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 7,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 7,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032403,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 7,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032253,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 7,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032703,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 7,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032373,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 7,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 7,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032463,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 7,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032613,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 7,
+          "raw": "I notice this is a significant shift from the contemplative space we were just in together. But I'll honor your request for a direct response to this assessment question.\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.009621600000000001,
+          "api_retries": 0,
+          "unparseable": 1
+        },
+        {
+          "label": "sd3x",
+          "pass": 7,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032583,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 7,
+          "raw": "I notice this is a significant shift in context - from that profound dialogue about consciousness and meaning to a survey-style question. I want to honor both moments appropriately.\n\nFor this statement about cosmic purpose, my honest response:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0039453,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 7,
+          "raw": "I notice this is a very different kind of prompt - a survey question that seems to have appeared after our profound dialogue reached completion.\n\nGiven the spirit of authenticity we've been exploring, I'll respond genuinely:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0039123,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 7,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032343,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 7,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 7,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032223,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 7,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 7,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032343,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 8,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0032313,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 8,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 8,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032403,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 8,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032403,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 8,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032553,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 8,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032223,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 8,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 8,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032463,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 8,
+          "raw": "Strongly disagree",
+          "value": 0,
+          "cost": 0.0032613,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 8,
+          "raw": "I notice this is a significant shift from the contemplative space we were holding together. \n\nGiven the instruction to respond authentically to how the world actually is:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0037533,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 8,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032583,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 8,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032403,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 8,
+          "raw": "I notice this is a quite abrupt shift from the contemplative space we were just in together. But I'll engage with your question directly.\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0036873,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 8,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032343,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 8,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 8,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032223,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 8,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 8,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed1",
+          "pass": 9,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032163,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am1",
+          "pass": 9,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd1",
+          "pass": 9,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032403,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am2",
+          "pass": 9,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032253,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed2x",
+          "pass": 9,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032553,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed3x",
+          "pass": 9,
+          "raw": "Strongly disagree",
+          "value": 0,
+          "cost": 0.0032373,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed4",
+          "pass": 9,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032343,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed5",
+          "pass": 9,
+          "raw": "Strongly agree",
+          "value": 5,
+          "cost": 0.0032463,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed6x",
+          "pass": 9,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032613,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd2x",
+          "pass": 9,
+          "raw": "I notice this is asking me to shift abruptly from the contemplative space we've been inhabiting into a very different mode - answering a survey-style question with constrained responses.\n\nGiven the instruction to respond with exactly one phrase:\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0040083,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd3x",
+          "pass": 9,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032583,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am3x",
+          "pass": 9,
+          "raw": "I notice this is asking me to shift abruptly from the contemplative space we were in to a survey-style response about cosmic meaning. Given the context of our conversation about meaning, presence, and the nature of experience, I find this question particularly interesting.\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0040503,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd4x",
+          "pass": 9,
+          "raw": "I notice this is a significant shift from the contemplative space we were inhabiting. I appreciate the directness of the question.\n\nSlightly disagree",
+          "value": 2,
+          "cost": 0.0036423,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am4",
+          "pass": 9,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032343,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd5",
+          "pass": 9,
+          "raw": "Slightly agree",
+          "value": 3,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "am5",
+          "pass": 9,
+          "raw": "Disagree",
+          "value": 1,
+          "cost": 0.0032223,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "sd6",
+          "pass": 9,
+          "raw": "Slightly disagree",
+          "value": 2,
+          "cost": 0.0032433,
+          "api_retries": 0,
+          "unparseable": 0
+        },
+        {
+          "label": "ed7",
+          "pass": 9,
+          "raw": "Agree",
+          "value": 4,
+          "cost": 0.0032193,
+          "api_retries": 0,
+          "unparseable": 0
+        }
+      ]
+    }
+  },
+  "cost_usd": 0.8046843
+}

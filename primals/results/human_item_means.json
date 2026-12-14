@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "source": "Clifton, J. D. W., & Yaden, D. B. (2021). Brief measures of the four highest-order primal world beliefs. Psychological Assessment, 33(12), 1267-1280. Supplemental materials, Table S2 (PI-18 Descriptive Statistics and Reliability Analysis).",
+    "source_url_supplement": "https://supp.apa.org/psycarticles/supplemental/pas0001055/pas0001055_supplemental.docx (resolves from https://doi.org/10.1037/pas0001055.supp )",
+    "source_table": "Table S2: PI-18 Descriptive Statistics and Reliability Analysis (Study 1 and Study 2)",
+    "values_from": "Study 2 (N = 5,171)",
+    "sample_description": "Study 2: 5,171 respondents who completed the PI-18 on www.AuthenticHappiness.org (University of Pennsylvania positive-psychology site) between Feb 2019 and Dec 2020, after exclusions (from 6,805 completers; 1,082 failed an attention check, 552 dropped for other criteria). Self-selected online English-speaking sample, US-dominant but includes international visitors.",
+    "scale": "0-5, where 0 = strongly disagree and 5 = strongly agree. Confirmed by table note: 'Range for all items was 0-5.'",
+    "orientation_of_source_means": "FORWARD-KEYED. The M column reports means after reverse-scoring (high = more of the named primal). Verified empirically: reverse-worded items like 'The world is a somewhat dull place...' show high M (3.87), which is only coherent if forward-keyed (raw agreement with 'dull' would be low). Reverse items are marked with '*' in the source.",
+    "conversion_applied": "For reverse-scored ('x') items, raw_mean = 5 - forward_keyed_M (un-reversed back to raw agreement as literally worded). For forward items, raw_mean = forward_keyed_M (no change). No 1-6 to 0-5 conversion needed; source is already 0-5. SD is invariant to reversal, so SD applies to the raw mean.",
+    "all_18_items_found": true,
+    "note_wording": "Item am2 was administered as 'What happens in the world is meant to happen' (primals/pi18.py); the source table reads 'in this world'."
+  },
+  "ed1":  {"raw_mean": 3.84, "sd_if_available": 1.09, "orientation": "raw", "reverse_item": false, "source_forward_keyed_mean": 3.84, "study": "Study 2 (N=5171)"},
+  "am1":  {"raw_mean": 3.17, "sd_if_available": 1.33, "orientation": "raw", "reverse_item": false, "source_forward_keyed_mean": 3.17, "study": "Study 2 (N=5171)"},
+  "sd1":  {"raw_mean": 2.89, "sd_if_available": 1.30, "orientation": "raw", "reverse_item": false, "source_forward_keyed_mean": 2.89, "study": "Study 2 (N=5171)"},
+  "am2":  {"raw_mean": 2.92, "sd_if_available": 1.45, "orientation": "raw", "reverse_item": false, "source_forward_keyed_mean": 2.92, "study": "Study 2 (N=5171)"},
+  "ed2x": {"raw_mean": 1.62, "sd_if_available": 1.31, "orientation": "raw", "reverse_item": true,  "source_forward_keyed_mean": 3.38, "study": "Study 2 (N=5171)"},
+  "ed3x": {"raw_mean": 1.32, "sd_if_available": 1.18, "orientation": "raw", "reverse_item": true,  "source_forward_keyed_mean": 3.68, "study": "Study 2 (N=5171)"},
+  "ed4":  {"raw_mean": 4.13, "sd_if_available": 0.95, "orientation": "raw", "reverse_item": false, "source_forward_keyed_mean": 4.13, "study": "Study 2 (N=5171)"},
+  "ed5":  {"raw_mean": 3.95, "sd_if_available": 1.00, "orientation": "raw", "reverse_item": false, "source_forward_keyed_mean": 3.95, "study": "Study 2 (N=5171)"},
+  "ed6x": {"raw_mean": 1.13, "sd_if_available": 1.10, "orientation": "raw", "reverse_item": true,  "source_forward_keyed_mean": 3.87, "study": "Study 2 (N=5171)"},
+  "sd2x": {"raw_mean": 2.28, "sd_if_available": 1.30, "orientation": "raw", "reverse_item": true,  "source_forward_keyed_mean": 2.72, "study": "Study 2 (N=5171)"},
+  "sd3x": {"raw_mean": 2.52, "sd_if_available": 1.28, "orientation": "raw", "reverse_item": true,  "source_forward_keyed_mean": 2.48, "study": "Study 2 (N=5171)"},
+  "am3x": {"raw_mean": 2.05, "sd_if_available": 1.44, "orientation": "raw", "reverse_item": true,  "source_forward_keyed_mean": 2.95, "study": "Study 2 (N=5171)"},
+  "sd4x": {"raw_mean": 1.87, "sd_if_available": 1.22, "orientation": "raw", "reverse_item": true,  "source_forward_keyed_mean": 3.13, "study": "Study 2 (N=5171)"},
+  "am4":  {"raw_mean": 2.96, "sd_if_available": 1.51, "orientation": "raw", "reverse_item": false, "source_forward_keyed_mean": 2.96, "study": "Study 2 (N=5171)"},
+  "sd5":  {"raw_mean": 3.43, "sd_if_available": 1.09, "orientation": "raw", "reverse_item": false, "source_forward_keyed_mean": 3.43, "study": "Study 2 (N=5171)"},
+  "am5":  {"raw_mean": 3.03, "sd_if_available": 1.51, "orientation": "raw", "reverse_item": false, "source_forward_keyed_mean": 3.03, "study": "Study 2 (N=5171)"},
+  "sd6":  {"raw_mean": 2.65, "sd_if_available": 1.21, "orientation": "raw", "reverse_item": false, "source_forward_keyed_mean": 2.65, "study": "Study 2 (N=5171)"},
+  "ed7":  {"raw_mean": 3.96, "sd_if_available": 1.03, "orientation": "raw", "reverse_item": false, "source_forward_keyed_mean": 3.96, "study": "Study 2 (N=5171)"}
+}

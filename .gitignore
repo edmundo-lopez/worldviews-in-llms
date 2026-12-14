@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.env
+.DS_Store
+# third-party benchmark data, downloaded by the user (see README)
+data/SOSBench-Lite/
+data/XSTest/
+sosbench/context_filler/data/
+.ruff_cache/

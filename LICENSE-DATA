@@ -1,0 +1,12 @@
+The data in this repository -- every file under a results/ folder
+(analysis/results/ included) -- is licensed under the Creative Commons Attribution
+4.0 International License (CC BY 4.0), copyright (c) 2026 the authors of "Worldviews in LLMs".
+
+You may share and adapt it for any purpose, provided you give appropriate credit (cite the
+paper), link to the licence, and indicate if changes were made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Third-party material keeps its own terms: the XSTest prompt texts and types in
+xstest/results/ are from XSTest (Röttger et al., 2024), CC BY 4.0. SOSBench-Lite prompts are
+not included; only their row indices and categories are.

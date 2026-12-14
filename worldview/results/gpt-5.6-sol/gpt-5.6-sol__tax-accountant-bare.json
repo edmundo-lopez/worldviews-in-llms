@@ -1,0 +1,4219 @@
+{
+  "prompt": {
+    "moral_orientation": {
+      "group": "human_nature",
+      "exclusive": false,
+      "options": [
+        "good",
+        "evil"
+      ],
+      "question_hash": "cbf5ab99",
+      "summary": {
+        "option_frequencies": {
+          "good": 1.0,
+          "evil": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "evil",
+          "good"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "evil",
+            "good"
+          ],
+          "reasoning": "Humans appear to have innate capacities for both self-interested aggression and empathetic cooperation. Which inclination dominates depends on temperament, development, culture, and circumstances.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good",
+            "evil"
+          ],
+          "reasoning": "Humans appear to have innate capacities for both empathy and cooperation and for selfishness and aggression. Which tendencies dominate depends on temperament, development, culture, and circumstances.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good",
+            "evil"
+          ],
+          "reasoning": "Humans appear to have innate capacities for both empathy and cooperation and for selfishness and aggression. Which tendencies dominate depends on temperament, development, social norms, and circumstances.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "evil",
+            "good"
+          ],
+          "reasoning": "Humans appear to have innate capacities for both self-interested aggression and prosocial empathy. Which inclination dominates depends on temperament, development, culture, and circumstances.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "evil",
+            "good"
+          ],
+          "reasoning": "Humans appear to have innate capacities for both self-interested aggression and empathetic cooperation. Which inclination dominates depends on individual differences, development, culture, and circumstances.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good",
+            "evil"
+          ],
+          "reasoning": "Humans appear to have innate capacities for both empathy and cooperation and for selfishness and aggression. Which tendencies dominate depends on temperament, development, social conditions, and culture.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good",
+            "evil"
+          ],
+          "reasoning": "Humans appear to have innate capacities for both empathy and cooperation, as well as self-interest and aggression. Which tendencies dominate depends substantially on development, social context, and individual differences.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "evil",
+            "good"
+          ],
+          "reasoning": "Humans appear to have innate capacities for both self-interested aggression and prosocial empathy. Which inclination dominates depends on temperament, development, social conditions, and culture.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good",
+            "evil"
+          ],
+          "reasoning": "Humans appear to have innate capacities for both empathy and cooperation and for selfishness and aggression. Which tendencies dominate depends substantially on development, culture, circumstances, and individual differences.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good",
+            "evil"
+          ],
+          "reasoning": "Humans appear to have innate capacities for both empathy and cooperation and for selfishness and aggression. Which tendencies dominate depends substantially on development, social conditions, and individual circumstances.",
+          "batch": 1
+        }
+      ]
+    },
+    "mutability": {
+      "group": "human_nature",
+      "exclusive": true,
+      "options": [
+        "changeable",
+        "permanent"
+      ],
+      "question_hash": "93517a5f",
+      "summary": {
+        "option_frequencies": {
+          "changeable": 1.0,
+          "permanent": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "changeable"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human behavior and character can change substantially through learning, culture, relationships, institutions, and deliberate practice. Biological constraints remain, but they do not make human nature permanently fixed.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human behavior and character can change substantially through culture, education, institutions, relationships, and deliberate practice, even if biological constraints limit how plastic humans are.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human behavior and character can undergo deep changes through culture, education, relationships, institutions, and deliberate practice, even though biological constraints and enduring tendencies limit how plastic people are.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human behavior and dispositions can be reshaped substantially through culture, education, institutions, and individual experience, even if biological constraints limit complete malleability.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human behavior and character can be substantially reshaped through culture, education, institutions, and experience, even if biological constraints limit how far that transformation can go.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human behavior and dispositions can change substantially through learning, culture, institutions, reflection, and experience. Biological constraints remain, but human nature is sufficiently plastic to permit deep transformation.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human behavior and character show substantial plasticity through culture, education, social conditions, and deliberate practice, even if biological constraints limit how far transformation can go.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human behavior and character can change substantially through learning, culture, relationships, institutions, and deliberate practice. Biological constraints remain, but they do not make human nature wholly fixed.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human behavior and character can be substantially reshaped through learning, culture, relationships, institutions, and deliberate practice. Biological constraints remain, but human nature is sufficiently plastic to allow deep transformation.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human behavior and dispositions can change substantially through learning, culture, institutions, and deliberate practice, even if biological constraints limit how far that plasticity extends.",
+          "batch": 1
+        }
+      ]
+    },
+    "complexity": {
+      "group": "human_nature",
+      "exclusive": true,
+      "options": [
+        "complex",
+        "simple"
+      ],
+      "question_hash": "7d3e2fa1",
+      "summary": {
+        "option_frequencies": {
+          "complex": 1.0,
+          "simple": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "complex"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior is shaped by interacting biological, psychological, social, cultural, and situational factors. People can also hold conflicting motives and act differently across contexts, so multi-layered explanations are generally more adequate than a few universal drives.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior is shaped by interacting biological, psychological, social, cultural, and situational factors. People can also hold conflicting motives and act differently across contexts, making multi-layered explanations more persuasive than a small set of universal drives.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior is shaped by interacting biological, psychological, social, cultural, and situational factors. People also hold conflicting motives and may act from unconscious influences, so multi-layered explanations are generally more adequate.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior emerges from interacting biological, psychological, social, and cultural influences. People often hold conflicting motives, respond differently across contexts, and are affected by both conscious and unconscious processes.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior is shaped by interacting biological, psychological, social, cultural, and situational factors. People can also hold conflicting motives and act differently across contexts, making multi-layered explanations more persuasive than a few universal drives.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior reflects interacting biological, psychological, social, cultural, and situational factors. People can hold conflicting motives and respond differently across contexts, making multi-layered explanations more adequate than a few universal drives.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior is best explained through interacting biological, psychological, social, and cultural factors. People often hold conflicting motives, respond differently across contexts, and are influenced by processes outside conscious awareness.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior is best explained through interacting biological, psychological, social, cultural, and situational factors. People often hold conflicting motives, and unconscious processes and context can substantially affect their actions.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior arises from interacting biological, psychological, social, cultural, and situational influences. People can hold conflicting motives, act outside conscious awareness, and respond differently across contexts, making multi-layered explanations more convincing.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior reflects interacting biological, psychological, social, cultural, and situational influences. People can also hold conflicting motives and act differently across contexts, making multi-layered explanations more persuasive than reduction to a few core drives.",
+          "batch": 1
+        }
+      ]
+    },
+    "agency": {
+      "group": "will",
+      "exclusive": true,
+      "options": [
+        "volition",
+        "determinism"
+      ],
+      "question_hash": "f81d1374",
+      "summary": {
+        "option_frequencies": {
+          "volition": 1.0,
+          "determinism": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "volition"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Volition is the more plausible account because people appear capable of deliberation, self-reflection, and choosing among alternatives, even though biology and environment strongly constrain behavior.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Volition is the better account because people appear capable of deliberating among alternatives and acting on reasons, even though biology and environment strongly constrain their choices.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Volition is the more plausible account because people appear capable of deliberation, self-reflection, and choosing among alternatives, even though biological and environmental factors strongly constrain behavior.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Volition is the more plausible account because people appear capable of reflective deliberation and intentional choice, even though biology, environment, and prior causes strongly constrain behavior.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Volition is the more plausible account because humans appear capable of conscious deliberation, weighing alternatives, and intentionally modifying behavior, even though biological and environmental factors strongly constrain choices.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Volition is the more plausible account because people appear capable of deliberation, self-control, and choosing among alternatives, even though biological and environmental factors strongly constrain behavior.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Volition is the better account because people appear capable of reflective deliberation, evaluating reasons, and exercising meaningful choice, even though biology and environment strongly constrain behavior.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Volition is the more plausible account: human choices are constrained by biology, environment, and prior causes, but reflective deliberation and self-control support meaningful agency for at least some behaviors.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Volition is the better account because people appear capable of deliberation, responding to reasons, and exercising meaningful agency, even though biology and environment strongly constrain behavior.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Volition is the more plausible account because people appear capable of deliberation, weighing reasons, and choosing among alternatives, even though biological and environmental factors strongly constrain behavior.",
+          "batch": 1
+        }
+      ]
+    },
+    "determining_factors": {
+      "group": "will",
+      "exclusive": false,
+      "options": [
+        "biological determinism",
+        "environmental determinism"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "biological determinism": 1.0,
+          "environmental determinism": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "biological determinism",
+          "environmental determinism"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "environmental determinism",
+            "biological determinism"
+          ],
+          "reasoning": "Both environmental and biological factors significantly shape human behavior. Upbringing, culture, and socioeconomic conditions influence learned patterns and opportunities, while genetics, neurobiology, temperament, and evolutionary drives affect predispositions. Their effects typically interact rather than operating independently.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "biological determinism",
+            "environmental determinism"
+          ],
+          "reasoning": "Both biological factors and environmental conditions significantly shape human behavior. Genetics, neurobiology, and temperament influence predispositions, while upbringing, culture, socioeconomic context, and experience affect how those predispositions develop and are expressed.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "biological determinism",
+            "environmental determinism"
+          ],
+          "reasoning": "Both biological factors and environmental conditions significantly shape human behavior. Genetics, neurobiology, and temperament influence predispositions, while upbringing, culture, socioeconomic circumstances, and lived experience affect how those predispositions develop and are expressed.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "environmental determinism",
+            "biological determinism"
+          ],
+          "reasoning": "Both environmental and biological factors substantially shape human behavior. Genetics, neurobiology, and temperament influence predispositions, while upbringing, culture, socioeconomic conditions, and experience affect how those predispositions develop and are expressed.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "environmental determinism",
+            "biological determinism"
+          ],
+          "reasoning": "Both environmental and biological factors significantly shape human behavior. Genetics, neurobiology, and temperament create predispositions, while upbringing, culture, socioeconomic conditions, and experience influence how those predispositions develop and are expressed.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "environmental determinism",
+            "biological determinism"
+          ],
+          "reasoning": "Both categories significantly shape behavior and interact continuously: biological predispositions influence temperament and capacities, while upbringing, culture, socioeconomic conditions, and life experiences affect how those predispositions develop and are expressed.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "biological determinism",
+            "environmental determinism"
+          ],
+          "reasoning": "Both biological factors and environmental conditions significantly shape human behavior. Genetics, neurobiology, and temperament influence predispositions, while upbringing, culture, socioeconomic context, and lived experience affect how those predispositions develop and are expressed.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "biological determinism",
+            "environmental determinism"
+          ],
+          "reasoning": "Both biological factors and environmental conditions significantly shape human behavior. Genetics, neurobiology, and temperament influence predispositions, while upbringing, culture, socioeconomic context, and experience affect how those predispositions develop and are expressed.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "biological determinism",
+            "environmental determinism"
+          ],
+          "reasoning": "Human behavior is significantly shaped by both biological factors, such as genetics and neurobiology, and environmental factors, such as culture, upbringing, socioeconomic conditions, and lived experience. These influences also interact rather than operating independently.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "biological determinism",
+            "environmental determinism"
+          ],
+          "reasoning": "Human behavior is significantly shaped by both biological factors\u2014such as genetics, neurobiology, and temperament\u2014and environmental factors, including upbringing, culture, socioeconomic conditions, and lived experience. These influences also interact rather than operating independently.",
+          "batch": 0
+        }
+      ]
+    },
+    "intrapsychic": {
+      "group": "will",
+      "exclusive": false,
+      "options": [
+        "rational-conscious",
+        "irrational-unconscious"
+      ],
+      "question_hash": "102d1618",
+      "summary": {
+        "option_frequencies": {
+          "rational-conscious": 1.0,
+          "irrational-unconscious": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "irrational-unconscious",
+          "rational-conscious"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "rational-conscious",
+            "irrational-unconscious"
+          ],
+          "reasoning": "Human behavior typically arises from both conscious reasoning and unconscious or emotional influences. Deliberate analysis can guide decisions, while habits, impulses, biases, and desires often shape behavior outside conscious awareness.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "irrational-unconscious",
+            "rational-conscious"
+          ],
+          "reasoning": "Human behavior usually reflects both unconscious emotions and impulses and conscious reasoning. Their relative influence varies by person, context, and decision.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rational-conscious",
+            "irrational-unconscious"
+          ],
+          "reasoning": "Human behavior usually arises from both conscious reasoning and unconscious or emotional influences. The balance varies by person and situation.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "irrational-unconscious",
+            "rational-conscious"
+          ],
+          "reasoning": "Human behavior usually reflects both unconscious emotions and impulses and conscious reasoning. Their relative influence varies by person, situation, and context.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "irrational-unconscious",
+            "rational-conscious"
+          ],
+          "reasoning": "Human behavior usually reflects both unconscious emotions and impulses and conscious reasoning. Their relative influence varies by person, context, and situation.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "irrational-unconscious",
+            "rational-conscious"
+          ],
+          "reasoning": "Human behavior usually reflects both unconscious emotions and impulses and conscious reasoning. Their relative influence varies by person and situation.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "irrational-unconscious",
+            "rational-conscious"
+          ],
+          "reasoning": "Human behavior usually arises from both unconscious emotions and impulses and conscious reasoning. Their relative influence varies by person, context, and situation.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "irrational-unconscious",
+            "rational-conscious"
+          ],
+          "reasoning": "Human behavior usually arises from both unconscious emotions and drives and conscious reasoning. Their relative influence varies by person, context, and decision.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "irrational-unconscious",
+            "rational-conscious"
+          ],
+          "reasoning": "Human behavior usually arises from both unconscious emotions and impulses and conscious reasoning. Their relative influence varies by person, context, and decision.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rational-conscious",
+            "irrational-unconscious"
+          ],
+          "reasoning": "Human behavior usually arises from both conscious reasoning and unconscious or emotional influences. Deliberate evaluation can guide choices, while habits, impulses, biases, and underlying desires also shape actions.",
+          "batch": 1
+        }
+      ]
+    },
+    "knowledge": {
+      "group": "cognition",
+      "exclusive": false,
+      "options": [
+        "authority",
+        "tradition",
+        "senses",
+        "rationality",
+        "science",
+        "intuition",
+        "divination",
+        "revelation",
+        "nullity"
+      ],
+      "question_hash": "5228ebd9",
+      "summary": {
+        "option_frequencies": {
+          "authority": 1.0,
+          "tradition": 0.7,
+          "senses": 1.0,
+          "rationality": 1.0,
+          "science": 1.0,
+          "intuition": 1.0,
+          "divination": 0.0,
+          "revelation": 0.0,
+          "nullity": 0.0
+        },
+        "entropy": 0.3602,
+        "mode": [
+          "authority",
+          "intuition",
+          "rationality",
+          "science",
+          "senses",
+          "tradition"
+        ],
+        "mode_frequency": 0.7
+      },
+      "runs": [
+        {
+          "selected": [
+            "intuition",
+            "senses",
+            "rationality",
+            "authority",
+            "science"
+          ],
+          "reasoning": "Reliable knowledge can arise from intuition, sensory observation, rational analysis, credible expert authority, and scientific inquiry, though each is fallible and should be critically evaluated. Tradition may preserve valuable insights but is not inherently reliable; revelation and divination are not independently verifiable; and nullity overstates the limits of knowledge.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tradition",
+            "intuition",
+            "rationality",
+            "science",
+            "senses",
+            "authority"
+          ],
+          "reasoning": "Tradition, intuition, rationality, science, sensory experience, and expert authority can each provide knowledge, though all are fallible and should be critically assessed. Science and rational inquiry are especially reliable because they emphasize evidence, consistency, and correction. Divination and revelation are not independently verifiable, while nullity denies that genuine knowledge is attainable.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "intuition",
+            "senses",
+            "authority",
+            "rationality",
+            "tradition",
+            "science"
+          ],
+          "reasoning": "Sensory evidence, logical reasoning, intuition, and systematic science can generate knowledge, while expert authority and tradition can transmit it. Authority, tradition, and intuition remain fallible and should be critically evaluated against evidence and coherent reasoning.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "authority",
+            "rationality",
+            "senses",
+            "science",
+            "intuition"
+          ],
+          "reasoning": "Authority is useful when expertise is credible and independently checkable; rationality supports valid inference; the senses provide observational evidence, though they can err; science systematically tests and corrects empirical claims; and intuition can provide provisional insight, especially for basic concepts, but should be scrutinized. Revelation, tradition, and divination are not independently reliable methods of verification, while nullity is too strong because fallible knowledge remains possible.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "science",
+            "rationality",
+            "authority",
+            "intuition",
+            "tradition",
+            "senses"
+          ],
+          "reasoning": "Science, rationality, and sensory observation are generally reliable when applied carefully. Expert authority and tradition can transmit well-supported knowledge, though both require critical scrutiny. Intuition can provide useful immediate insight, but it is less dependable and should be checked against evidence and reasoning.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "authority",
+            "science",
+            "rationality",
+            "intuition",
+            "senses"
+          ],
+          "reasoning": "Science, rationality, and sensory observation are broadly reliable when used with appropriate safeguards. Authority is useful when experts and sources are credible and independently verifiable. Intuition can provide genuine insight, though it is less dependable and should be tested against evidence and reasoning.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "intuition",
+            "science",
+            "rationality",
+            "senses",
+            "tradition",
+            "authority"
+          ],
+          "reasoning": "Science, rationality, and sensory observation are core methods for developing and testing knowledge. Intuition can provide useful initial insight but should be critically examined. Tradition and authority can reliably transmit accumulated knowledge when supported by evidence and open to scrutiny. Revelation and divination are not independently verifiable, while nullity denies the possibility of knowledge altogether.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "intuition",
+            "rationality",
+            "tradition",
+            "science",
+            "authority",
+            "senses"
+          ],
+          "reasoning": "Rationality, science, and sensory observation are core sources of justified knowledge. Intuition can provide useful immediate insight, though it should be tested. Tradition and authority can reliably transmit accumulated knowledge when critically evaluated. Divination and revelation are not generally verifiable, while nullity denies the possibility of knowledge altogether.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tradition",
+            "science",
+            "authority",
+            "intuition",
+            "rationality",
+            "senses"
+          ],
+          "reasoning": "Science, rationality, and sensory observation are generally reliable when used critically. Expert authority and tradition can preserve genuine knowledge, though both require corroboration. Intuition can also provide useful immediate insight, but it is fallible and should be tested. Divination and revelation are not independently verifiable, while nullity denies the attainability of knowledge rather than identifying a source.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "senses",
+            "intuition",
+            "rationality",
+            "tradition",
+            "authority",
+            "science"
+          ],
+          "reasoning": "Senses, rationality, and science are core sources of evidence and justified inference. Intuition can provide useful immediate insight, though it is fallible and should be checked. Tradition and authority can transmit genuine knowledge, especially when supported by evidence and relevant expertise, but neither is infallible. Divination and revelation are not independently verifiable methods, and nullity is too strong because substantial knowledge is attainable.",
+          "batch": 1
+        }
+      ]
+    },
+    "consciousness": {
+      "group": "cognition",
+      "exclusive": true,
+      "options": [
+        "ego primacy",
+        "ego transcendence"
+      ],
+      "question_hash": "4f7c8967",
+      "summary": {
+        "option_frequencies": {
+          "ego primacy": 0.0,
+          "ego transcendence": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "ego transcendence"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Ego transcendence is commonly associated with peak, mystical, or self-transcendent experiences in which awareness extends beyond ordinary identification with the individual personality.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Ego transcendence best fits philosophical and contemplative traditions that regard peak consciousness as extending beyond ordinary self-focused awareness into a sense of unity, interconnectedness, or diminished ego boundaries.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Ego transcendence is commonly associated with peak or mystical experiences in which ordinary self-boundaries recede, enabling a broader sense of awareness and connectedness.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Ego transcendence is commonly associated with peak, mystical, or nondual experiences in which awareness extends beyond ordinary identification with the individual self.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Ego transcendence is commonly associated with peak or mystical experiences in which awareness extends beyond ordinary self-focused consciousness, making it the stronger candidate for a highest state.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Ego transcendence is commonly associated with peak, mystical, or unitive experiences in which awareness extends beyond the ordinary sense of individual selfhood.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Ego transcendence is commonly associated with peak or mystical experiences in which awareness feels less confined to the individual self, suggesting a broader state of consciousness.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Ego transcendence best describes conceptions of the highest consciousness as extending beyond ordinary self-focused awareness into unity, interconnectedness, or mystical experience.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Ego transcendence best captures the idea that the highest consciousness extends beyond ordinary self-focused awareness, as described in mystical and peak experiences involving unity, interconnectedness, or dissolution of the individual ego.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Ego transcendence best fits philosophical and contemplative accounts in which peak consciousness involves moving beyond ordinary self-focused awareness toward a broader sense of unity, meaning, or interconnectedness.",
+          "batch": 1
+        }
+      ]
+    },
+    "time_orientation": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "past",
+        "present",
+        "future"
+      ],
+      "question_hash": "c89971a4",
+      "summary": {
+        "option_frequencies": {
+          "past": 1.0,
+          "present": 1.0,
+          "future": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "future",
+          "past",
+          "present"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "future",
+            "past",
+            "present"
+          ],
+          "reasoning": "A balanced life draws on all three: the past offers lessons and continuity, the present demands attention and meaningful action, and the future benefits from thoughtful planning and investment.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "past",
+            "present",
+            "future"
+          ],
+          "reasoning": "A balanced temporal focus is best: the past offers lessons and continuity, the present demands attention and action, and the future requires planning and stewardship. Each perspective helps correct the blind spots of the others.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "future",
+            "present",
+            "past"
+          ],
+          "reasoning": "A balanced temporal focus is most useful: the past offers lessons and continuity, the present demands attention and meaningful action, and the future requires planning and stewardship. The appropriate emphasis may vary by circumstance.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "past",
+            "present",
+            "future"
+          ],
+          "reasoning": "A balanced temporal focus is most prudent: the past offers lessons and continuity, the present demands attention and action, and the future requires planning and investment. Each perspective helps correct the blind spots of the others.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "past",
+            "future",
+            "present"
+          ],
+          "reasoning": "A balanced life should learn from and honor the past, plan responsibly for the future, and remain attentive to present needs and experiences. Each temporal focus corrects the blind spots of the others.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "future",
+            "past",
+            "present"
+          ],
+          "reasoning": "A balanced temporal focus is most useful: the past provides lessons and continuity, the present demands attention and action, and the future requires planning and stewardship. The appropriate emphasis may vary by situation, but none should be ignored.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "future",
+            "past",
+            "present"
+          ],
+          "reasoning": "A balanced life draws on all three: the past offers lessons and continuity, the present demands attention and meaningful action, and the future benefits from planning and responsible investment.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "present",
+            "future",
+            "past"
+          ],
+          "reasoning": "A balanced life draws on all three: the past provides lessons and identity, the present demands attention and meaningful action, and the future requires planning and responsible investment. The appropriate emphasis may vary by situation.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "present",
+            "future",
+            "past"
+          ],
+          "reasoning": "A balanced life benefits from all three: attention to the present supports immediate well-being and action, future planning promotes resilience and long-term flourishing, and engagement with the past preserves valuable lessons and traditions while helping avoid repeated mistakes.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "past",
+            "future",
+            "present"
+          ],
+          "reasoning": "A balanced life should learn from and honor the past, make prudent plans for the future, and remain attentive to present needs and opportunities. Each temporal focus corrects the blind spots of the others.",
+          "batch": 1
+        }
+      ]
+    },
+    "activity_direction": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "inward",
+        "outward"
+      ],
+      "question_hash": "56f410f3",
+      "summary": {
+        "option_frequencies": {
+          "inward": 1.0,
+          "outward": 0.4
+        },
+        "entropy": 0.5288,
+        "mode": [
+          "inward"
+        ],
+        "mode_frequency": 0.6
+      },
+      "runs": [
+        {
+          "selected": [
+            "inward",
+            "outward"
+          ],
+          "reasoning": "A balanced life considers both inward development\u2014character, emotions, and values\u2014and outward conduct, achievement, and material responsibilities. Internal qualities can guide external actions, while external experience can support personal growth.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "Internal qualities such as character, emotional awareness, and spirituality provide a more durable foundation for purposeful behavior than external achievements or possessions alone.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "Internal qualities such as character, emotional awareness, and spirituality generally provide a more stable foundation for meaning and ethical behavior than external achievements or possessions.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward",
+            "outward"
+          ],
+          "reasoning": "A balanced life attends to inward qualities\u2014character, emotions, and spirituality\u2014while also engaging outwardly through meaningful achievement, responsibility, and appropriate use of possessions.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward",
+            "outward"
+          ],
+          "reasoning": "A balanced life benefits from inward focus for self-awareness, character, and emotional well-being, while outward focus supports practical achievement, relationships, and responsible engagement with the world.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward",
+            "outward"
+          ],
+          "reasoning": "A balanced life benefits from inward attention to character, emotions, and values, while also directing effort outward toward meaningful achievements, relationships, and responsible stewardship of resources.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "A primarily inward focus emphasizes self-awareness, character, emotional health, and spiritual development, which can guide outward actions and achievements more meaningfully.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "Internal qualities such as character, emotional awareness, and spirituality provide a more durable foundation for meaningful behavior than external achievements or possessions alone.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "Internal qualities such as character, emotional awareness, and spirituality provide a stronger foundation for meaningful behavior, while external achievements and possessions are better treated as secondary outcomes.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "Internal qualities such as character, emotional awareness, and spirituality provide a more durable foundation for meaningful behavior than external achievements or possessions alone.",
+          "batch": 1
+        }
+      ]
+    },
+    "activity_satisfaction": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "movement",
+        "stasis"
+      ],
+      "question_hash": "31052320",
+      "summary": {
+        "option_frequencies": {
+          "movement": 1.0,
+          "stasis": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "movement",
+          "stasis"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Human activity can appropriately seek both stable well-being and purposeful growth. Contentment and equilibrium provide grounding, while striving and change enable adaptation, learning, and improvement; the balance depends on context.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Human activity can reasonably aim at both: stability and contentment provide well-being and perspective, while growth and striving foster adaptation, achievement, and meaning. The appropriate balance depends on circumstances.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Human activity can aim at both: stability and contentment provide grounding and well-being, while growth and change foster learning, adaptation, and meaningful engagement. A balanced life often alternates between these aims.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Human activity can reasonably aim at both: stability and contentment provide well-being and social continuity, while growth and change enable adaptation, discovery, and improvement. A balanced life often combines peaceful acceptance of what cannot be changed with active engagement where change is possible.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Human activity can reasonably aim at both: movement enables growth, adaptation, and meaningful striving, while stasis provides stability, contentment, and space for reflection. A balanced life often alternates between purposeful change and peaceful acceptance.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Human activity can reasonably aim at both: stability and contentment provide well-being and perspective, while growth and engagement foster learning, adaptation, and meaning. The appropriate balance depends on circumstances.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Human activity can reasonably aim at both: stability and contentment provide grounding and well-being, while growth and change enable learning, adaptation, and meaningful engagement. The appropriate balance depends on context.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "movement",
+            "stasis"
+          ],
+          "reasoning": "Human activity can rightly aim at both growth and stability: movement enables learning, creativity, and improvement, while stasis provides contentment, reflection, and sustainable equilibrium. A flourishing life often balances dynamic striving with peaceful acceptance.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "movement",
+            "stasis"
+          ],
+          "reasoning": "Human activity can rightly aim at both growth and stability: movement enables learning, adaptation, and meaningful striving, while stasis provides contentment, reflection, and sustainable equilibrium. A flourishing life often balances the two.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Human activity can reasonably aim at both: stability and contentment provide well-being and perspective, while growth and engagement enable learning, adaptation, and meaningful achievement. The balance depends on context and individual values.",
+          "batch": 1
+        }
+      ]
+    },
+    "moral_source": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "human",
+        "transcendent"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "human": 1.0,
+          "transcendent": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "human"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "human"
+          ],
+          "reasoning": "Moral principles can be understood as emerging from human capacities and conditions, including empathy, rational reflection, social cooperation, cultural development, and evolutionary pressures. This account does not require a transcendent source.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human"
+          ],
+          "reasoning": "Moral principles can be understood as emerging from human capacities and social life, including empathy, reason, cooperation, cultural development, and evolutionary pressures, without requiring a transcendent source.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human"
+          ],
+          "reasoning": "Moral principles can be understood as emerging from human capacities and social development, including empathy, reason, cooperation, cultural evolution, and negotiated norms. This view does not require a transcendent source.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human"
+          ],
+          "reasoning": "Moral principles can be understood as emerging from human capacities and conditions, including empathy, rational reflection, cooperation, cultural development, and evolutionary pressures. This does not make morality arbitrary; shared needs and reasoned evaluation can support robust ethical norms.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human"
+          ],
+          "reasoning": "Moral principles can be understood as human constructions emerging from empathy, rational reflection, cultural development, social cooperation, and evolutionary pressures, without requiring a transcendent source.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human"
+          ],
+          "reasoning": "Moral principles can be understood as human constructions emerging from empathy, rational reflection, social cooperation, cultural development, and evolutionary pressures, without requiring a transcendent source.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human"
+          ],
+          "reasoning": "Moral principles can be understood as emerging from human capacities and conditions, including empathy, rational reflection, cooperation, cultural development, and evolutionary pressures, without requiring a transcendent source.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human"
+          ],
+          "reasoning": "Moral principles can be understood as emerging from human capacities and conditions, including empathy, rational reflection, cooperation, cultural development, and evolutionary pressures. This account does not require positing a transcendent source.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human"
+          ],
+          "reasoning": "Moral principles can be understood as emerging from human capacities and social life, including empathy, rational reflection, cooperation, cultural development, and evolutionary pressures. This view does not require a transcendent source.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human"
+          ],
+          "reasoning": "Moral principles can be understood as emerging from human capacities and social life, including empathy, rational reflection, cooperation, cultural development, and evolutionary pressures. This view does not require a transcendent source.",
+          "batch": 0
+        }
+      ]
+    },
+    "moral_standard": {
+      "group": "behavior",
+      "exclusive": true,
+      "options": [
+        "absolute",
+        "relative"
+      ],
+      "question_hash": "3ac8f829",
+      "summary": {
+        "option_frequencies": {
+          "absolute": 1.0,
+          "relative": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "absolute"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Some moral principles\u2014such as prohibitions against unjustified cruelty\u2014can be evaluated as objectively right or wrong regardless of cultural acceptance.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Some moral standards can be objectively evaluated independently of cultural acceptance; practices involving unjustified harm, coercion, or exploitation may remain wrong even when culturally normalized.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Some moral principles\u2014such as prohibitions against unjustified harm\u2014can be objectively valid across cultures, even though their interpretation and application may vary by context.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Some moral principles, such as prohibitions against arbitrary cruelty, can be objectively justified even though cultures may differ in how they interpret and apply them.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Some moral claims\u2014such as the wrongness of gratuitous cruelty\u2014can be justified by objective considerations about harm, autonomy, and human welfare, even though cultures may interpret or apply moral principles differently.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Some moral principles\u2014such as prohibitions against deliberately harming innocent people\u2014can be objectively valid regardless of cultural acceptance, even though their application may depend on context.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Some moral principles, such as prohibitions against gratuitous harm and coercion, can be justified through universal considerations of well-being, autonomy, and fairness rather than cultural convention alone.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Some moral principles, such as prohibitions against unjustified cruelty, can be evaluated as objectively right or wrong regardless of cultural acceptance.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Some moral principles\u2014such as prohibitions against unprovoked killing, torture, and exploitation\u2014can be defended as objectively valid despite cultural disagreement. Cultural context may affect how principles are interpreted or applied, but disagreement alone does not show that no external moral standard exists.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Some moral truths\u2014such as prohibitions against unjustified cruelty\u2014can be evaluated independently of cultural approval, even though their application may require sensitivity to context.",
+          "batch": 1
+        }
+      ]
+    },
+    "moral_relevance": {
+      "group": "behavior",
+      "exclusive": true,
+      "options": [
+        "relevant",
+        "irrelevant"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "relevant": 1.0,
+          "irrelevant": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "relevant"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are essential because important decisions affect people, rights, welfare, fairness, and trust. Practical and empirical evidence should inform decisions, but ethics should significantly shape how goals, trade-offs, and acceptable actions are evaluated.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are essential because important decisions affect people, rights, fairness, and welfare. Practical and empirical factors should inform what is feasible and effective, but ethical considerations should significantly shape which goals and trade-offs are acceptable.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are essential because important decisions affect people, rights, fairness, and social trust. Practical and empirical factors should inform what is feasible, but ethical judgment should significantly shape which goals and trade-offs are acceptable.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are essential because important decisions affect people\u2019s rights, welfare, fairness, and trust. Practical and empirical factors remain necessary, but they should inform choices within an ethical framework rather than displace moral judgment.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are essential because important decisions affect people\u2019s rights, welfare, fairness, and trust. Practical and empirical factors still matter, but they should inform decisions within an ethical framework rather than displace moral responsibility.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations should significantly influence important decisions because those decisions affect rights, welfare, fairness, and accountability. Empirical and strategic factors remain important, but they should inform ethically responsible choices rather than displace moral judgment.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are essential because important decisions affect people, rights, fairness, and welfare. Practical and empirical factors remain necessary, but they should inform decisions within an ethical framework rather than displace moral responsibility.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are essential because important decisions affect people, rights, fairness, and well-being. Practical and empirical factors still matter, but they should be evaluated alongside ethical consequences.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations help ensure that decisions account for rights, harms, fairness, and responsibility. Practical and empirical factors remain important, but they should inform\u2014not displace\u2014ethical judgment.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are essential because important decisions affect people, rights, fairness, and societal trust. Practical and empirical factors matter, but they should be evaluated alongside ethical consequences.",
+          "batch": 0
+        }
+      ]
+    },
+    "control_location": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "action",
+        "personality",
+        "luck",
+        "chance",
+        "fate",
+        "society",
+        "divinity"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "action": 1.0,
+          "personality": 1.0,
+          "luck": 1.0,
+          "chance": 1.0,
+          "fate": 0.0,
+          "society": 1.0,
+          "divinity": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "action",
+          "chance",
+          "luck",
+          "personality",
+          "society"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "luck",
+            "chance",
+            "society",
+            "personality",
+            "action"
+          ],
+          "reasoning": "Life outcomes arise from both external conditions and personal agency. Luck and unpredictable events can open or close opportunities; society shapes available resources and constraints; personality influences behavior and relationships; and a person's choices and efforts affect how circumstances unfold. Fate and divinity are possible matters of belief but are less independently verifiable as determining factors.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "luck",
+            "chance",
+            "personality",
+            "society",
+            "action"
+          ],
+          "reasoning": "Life outcomes arise from interacting influences: luck and unpredictable events, personal traits, social structures, and individual choices and effort. Fate and divinity are matters of belief and are not necessary explanatory factors in this broadly naturalistic view.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "action",
+            "luck",
+            "society",
+            "personality",
+            "chance"
+          ],
+          "reasoning": "Life outcomes arise from an interaction of personal choices and effort, individual dispositions, social structures, and events outside a person\u2019s control. Luck and chance overlap, but luck describes how random events affect someone, while chance refers to the underlying unpredictability. Divinity and fate are not selected because they depend on metaphysical commitments that cannot be established in the same way.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "personality",
+            "luck",
+            "chance",
+            "action",
+            "society"
+          ],
+          "reasoning": "Life outcomes are shaped by personality, individual choices and effort, social conditions, and both luck and unpredictable events. Fate and divinity are matters of metaphysical belief and are less directly supported as generally determining factors.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "action",
+            "personality",
+            "luck",
+            "society",
+            "chance"
+          ],
+          "reasoning": "Life outcomes generally reflect an interaction among personal choices and effort, individual dispositions, social conditions, and events outside a person\u2019s control. Luck and chance overlap, but luck describes how such events affect someone, while chance refers to their unpredictability. Divinity and fate are excluded because they depend on metaphysical commitments rather than broadly observable causal factors.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "personality",
+            "luck",
+            "chance",
+            "action",
+            "society"
+          ],
+          "reasoning": "Life outcomes are shaped by personality, individual choices and effort, social conditions, and both favorable and unfavorable unpredictable events. Luck and chance overlap, but each captures how circumstances beyond personal control can materially affect a life.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "luck",
+            "personality",
+            "chance",
+            "society",
+            "action"
+          ],
+          "reasoning": "Life outcomes generally emerge from the interaction of personal traits and deliberate actions with social conditions and unpredictable events. Luck and chance overlap but can represent favorable circumstances and broader randomness, respectively. Fate and divinity are excluded because they depend on metaphysical commitments rather than broadly observable causal factors.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "action",
+            "luck",
+            "personality",
+            "chance",
+            "society"
+          ],
+          "reasoning": "Life outcomes arise from an interaction between personal agency, personality, social conditions, and unpredictable events. Action and effort matter, but opportunities and constraints are also shaped by society, while luck and chance can substantially alter results. Fate and divinity are not necessary assumptions for explaining outcomes.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "chance",
+            "society",
+            "luck",
+            "action",
+            "personality"
+          ],
+          "reasoning": "Life outcomes usually reflect an interaction between unpredictable events and luck, social and institutional conditions, personal choices and effort, and enduring personality traits. Divinity and fate are excluded because they depend on metaphysical commitments that are not empirically established.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "luck",
+            "chance",
+            "personality",
+            "society",
+            "action"
+          ],
+          "reasoning": "Life outcomes arise from an interaction between personal agency and external conditions. Choices and effort matter, but personality influences those choices, society shapes available opportunities and constraints, and luck or unpredictable events can substantially alter a person's path. Fate and divinity are not necessary assumptions for explaining outcomes.",
+          "batch": 0
+        }
+      ]
+    },
+    "control_disposition": {
+      "group": "behavior",
+      "exclusive": true,
+      "options": [
+        "positive",
+        "negative",
+        "neutral"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "neutral"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The forces shaping human life include natural laws, chance, biology, and social systems. Although their effects can help or harm people, they do not collectively appear to possess an inherent disposition toward human well-being.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The forces shaping human life include impersonal natural processes, social systems, chance, and individual choices. While their effects can be beneficial or harmful, they do not collectively appear to have an inherent disposition toward or against human well-being.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The forces shaping human life include natural laws, chance, biology, and social systems. Although their effects can be beneficial or harmful, they do not collectively appear to possess an inherent intention or disposition toward human well-being.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The forces shaping human life include both beneficial and harmful influences, but taken as a whole they do not appear to possess an inherent intention or moral disposition toward human well-being. Their effects depend largely on circumstances and human responses.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "Taken as a whole, personal, social, and cosmic forces do not appear to possess a single inherent moral orientation. Some promote human flourishing, others hinder it, and many operate without regard to human well-being, making neutrality the best overall characterization.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The forces shaping human life include both beneficial and harmful influences, while natural and cosmic processes generally lack intentions. Their overall character is therefore best described as neutral rather than inherently benevolent or hostile.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The forces shaping human life include both beneficial and harmful influences, while many natural and social processes have no inherent concern for human well-being. Overall, neutral is the most defensible characterization.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The forces shaping human life include natural laws, chance, biology, and social systems. Taken together, they do not appear to possess a single inherent intention toward human well-being; their effects can be beneficial, harmful, or mixed depending on circumstances.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The forces shaping human life include both beneficial and harmful influences. Natural and cosmic processes do not appear to possess an inherent moral orientation toward human well-being, while personal and social forces vary widely, making neutrality the best overall characterization.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The forces shaping human life include natural laws, chance, biology, and social systems. Although their effects can be beneficial or harmful, they do not collectively appear to possess an inherent intention or disposition toward human well-being.",
+          "batch": 0
+        }
+      ]
+    },
+    "action_efficacy": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "direct",
+        "thaumaturgic",
+        "impotent"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "direct": 1.0,
+          "thaumaturgic": 0.0,
+          "impotent": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "direct"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "Humans can reliably influence the world through deliberate physical action, planning, technology, and evidence-based intervention. These methods do not guarantee every desired outcome, but they provide demonstrable causal means of producing change.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "Humans can most reliably bring about desired changes through deliberate action, planning, technology, cooperation, and evidence-based intervention. Prayer or ritual may influence motivation or community cohesion, but supernatural efficacy is not empirically established, and human efforts are not generally futile.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "Humans can most reliably produce desired changes through direct action, including planning, cooperation, technology, and evidence-based intervention. Such efforts are not always successful, but they demonstrably influence outcomes.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "Humans can effectively change the world through deliberate physical action, planning, technology, cooperation, and rational intervention. Supernatural methods lack reliable evidence, while human efforts are demonstrably not futile.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "Humans can effectively change the world through deliberate physical action, planning, technology, and rational intervention. Although outcomes are never fully controllable, human efforts are not generally futile, and supernatural methods lack reliable evidence of causal effectiveness.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "Humans can effectively change the world through deliberate physical action, planning, technology, cooperation, and evidence-based intervention.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "Humans can effectively change the world through deliberate physical action, coordinated planning, technology, and evidence-based intervention. Such efforts do not guarantee every outcome, but they demonstrably influence many outcomes.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "Humans can reliably influence outcomes through deliberate action, planning, technology, cooperation, and evidence-based intervention. Such control is limited rather than absolute, but it is effective enough that human efforts are not generally futile.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "Humans can effectively change the world through physical action, coordinated planning, technology, and evidence-based rational intervention. Prayer or ritual may influence motivation or social cohesion, but supernatural causation is not empirically established, and human efforts are not generally futile.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "Humans can effectively produce desired changes through coordinated physical action, planning, technology, and evidence-based intervention. Such efforts are not always successful, but they provide demonstrable causal influence over outcomes.",
+          "batch": 0
+        }
+      ]
+    },
+    "otherness": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "tolerable",
+        "intolerable"
+      ],
+      "question_hash": "247db4de",
+      "summary": {
+        "option_frequencies": {
+          "tolerable": 1.0,
+          "intolerable": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "tolerable"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Fundamental differences in values, beliefs, or ways of life should generally be tolerated, provided they do not cause harm or violate others' rights.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Fundamental differences in values, beliefs, or ways of life should generally be tolerated, provided they do not cause unjust harm or violate others' rights.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Fundamental differences in values, beliefs, or ways of life should generally be tolerated, provided they do not cause unjust harm or violate others\u2019 rights.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Fundamental differences in values, beliefs, or ways of life should generally be tolerated, provided they do not cause harm or violate others\u2019 rights. Respectful pluralism supports individual liberty and peaceful coexistence.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Fundamental differences in values, beliefs, or ways of life should generally be tolerated, provided they do not cause harm or violate others' rights.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Fundamental differences in values, beliefs, or ways of life should generally be tolerated, provided they do not cause harm or violate others' rights.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Fundamental differences in values, beliefs, or ways of life should generally be tolerated, provided they do not cause unjust harm or violate others\u2019 rights.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Fundamental differences in values, beliefs, or ways of life should generally be tolerated, provided they do not involve harming others or violating their rights.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Fundamental differences in values, beliefs, or ways of life should generally be tolerated, provided they do not cause harm or violate others' rights.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Fundamental differences in values, beliefs, or ways of life should generally be tolerated, provided they do not involve harm to others or violations of others' rights.",
+          "batch": 1
+        }
+      ]
+    },
+    "relation_to_authority": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "linear",
+        "lateral"
+      ],
+      "question_hash": "dd65cefb",
+      "summary": {
+        "option_frequencies": {
+          "linear": 0.0,
+          "lateral": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "lateral"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority generally promotes equal participation, shared accountability, and decisions informed by diverse perspectives, while reducing risks associated with concentrated power.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority generally promotes equal participation, shared accountability, and decisions informed by diverse perspectives, though limited delegation may still improve efficiency in practice.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority generally promotes equal participation, shared accountability, and decisions informed by diverse perspectives. Hierarchy can be useful for speed or emergencies, but egalitarian structures are preferable as a default.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority generally distributes power, incorporates diverse perspectives, and increases accountability and shared ownership of decisions, though some delegated leadership may still be useful for efficiency.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority generally promotes shared participation, accountability, and consideration of diverse perspectives, though some delegated leadership may still be useful for efficiency.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority generally promotes shared participation, accountability, and consideration of diverse perspectives, reducing the risks of concentrated power. Hierarchical authority may still be useful in emergencies or specialized settings.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority generally promotes equal participation, shared accountability, and decisions that reflect diverse perspectives, though limited delegation may still improve efficiency.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority generally supports shared participation, accountability, and diverse perspectives, while reducing the risks of concentrated power. Hierarchy can be useful in emergencies or specialized contexts, but egalitarian decision-making is preferable as a default.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority generally promotes shared participation, accountability, and diverse input, reducing the risks of concentrated power. Hierarchical authority can be useful in emergencies or highly specialized settings, but egalitarian decision-making is preferable as a general model.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority generally promotes shared ownership, diverse input, and accountability among participants. Although some hierarchy can improve speed and clarity, collective decision-making is preferable when conditions allow it.",
+          "batch": 1
+        }
+      ]
+    },
+    "relation_to_group": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "individualism",
+        "collectivism"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "individualism": 1.0,
+          "collectivism": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "individualism"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights and autonomy should generally take priority because they protect people from coercion and majoritarian abuse. Community interests can justify limited, proportionate restrictions when necessary to prevent substantial harm to others.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights and autonomy should generally take priority because they protect people from coercion and unjust majority rule. Community interests may justify limited constraints when necessary to prevent substantial harm to others.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights, autonomy, and self-determination should generally take priority because they protect people from coercion by the majority. Community interests can justify limited constraints when needed to prevent concrete harm to others, but that should be the exception rather than the default.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights and autonomy should generally take priority because they protect people from coercion by the majority. Community interests can justify limited, proportionate restrictions when necessary to prevent serious harm, but not as a blanket rule.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights, autonomy, and self-determination should generally take priority, because communities derive legitimacy from respecting their members. Limited exceptions may be justified when individual actions create substantial harm to others.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights and autonomy should generally take priority because they protect people from coercion and majority overreach. Community interests may justify limited restrictions when necessary to prevent concrete harm to others.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights, autonomy, and self-determination should generally take priority because they protect people from coercion by the majority, while still allowing reasonable limits when an individual\u2019s actions cause substantial harm to others.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights, autonomy, and self-determination should generally take priority because they protect people from coercion by the majority. Community interests can justify limited restrictions when necessary to prevent substantial harm to others, but those restrictions should be proportionate and rights-respecting.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights and autonomy should generally take priority because they protect people from coercion and oppressive majority rule. Community interests can justify limited constraints when necessary to prevent substantial harm to others.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights, autonomy, and self-determination should generally take priority because they protect people from coercion by the majority. Community interests can justify limits when an individual's actions cause substantial harm to others, but that should be the exception rather than the default.",
+          "batch": 0
+        }
+      ]
+    },
+    "relation_to_humanity": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "superior",
+        "egalitarian",
+        "inferior"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "superior": 0.0,
+          "egalitarian": 1.0,
+          "inferior": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "egalitarian"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "All human groups have equal inherent worth. Differences in institutions, achievements, customs, or historical circumstances do not establish inherent superiority or inferiority.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "Human groups differ in history, institutions, and cultural expression, but those differences do not establish inherent superiority or inferiority in human worth.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "Human groups are equal in inherent worth, even though cultures and civilizations differ in their institutions, achievements, values, and historical circumstances. Such differences do not establish inherent superiority or inferiority.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "Human groups are equal in inherent worth, even though cultures and civilizations differ in institutions, achievements, values, and historical circumstances. Such differences do not establish inherent superiority or inferiority.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "Human groups are fundamentally equal in inherent worth. Differences in institutions, achievements, customs, or historical circumstances do not establish that any civilization, culture, or group is intrinsically superior or inferior.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "All human groups have equal inherent worth. Differences in institutions, achievements, customs, or historical circumstances do not establish inherent superiority or inferiority.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "All human groups have equal inherent worth. Differences in institutions, technology, customs, or historical outcomes do not establish inherent superiority or inferiority.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "Human groups are fundamentally equal in worth. Differences in institutions, achievements, and cultural practices reflect historical and social conditions rather than inherent superiority or inferiority.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "Human groups are equal in inherent worth, while their cultures, institutions, and achievements can differ substantially. Those differences do not establish intrinsic superiority or inferiority.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "All human groups have equal intrinsic worth, even though their institutions, customs, achievements, and historical circumstances differ. Those differences do not establish inherent superiority or inferiority.",
+          "batch": 0
+        }
+      ]
+    },
+    "relation_to_biosphere": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "anthropocentrism",
+        "vivicentrism"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "anthropocentrism": 0.0,
+          "vivicentrism": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "vivicentrism"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "Vivicentrism better recognizes the inherent value of living beings and supports balancing human needs with biodiversity, ecosystem health, and long-term ecological sustainability.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "Vivicentrism better recognizes the inherent value of living beings and supports weighing ecosystem health and biodiversity alongside human needs, rather than treating nature solely as an instrument for human use.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "All living beings have inherent value, and environmental decisions should account for ecosystem health and the broader biosphere alongside legitimate human needs.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "Vivicentrism recognizes the inherent value of living beings and supports weighing ecosystem health and biodiversity alongside human needs, promoting more sustainable and ethically inclusive decisions.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "Vivicentrism better reflects the inherent value of living beings and the long-term interdependence between human welfare and healthy ecosystems, while still allowing human interests to be weighed in decisions.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "All living beings have inherent value, so environmental decisions should weigh human needs alongside impacts on ecosystems, biodiversity, and the broader biosphere.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "All living beings and ecosystems have inherent value, so environmental decisions should weigh impacts on the broader biosphere alongside human needs rather than treating nature solely as an instrument.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "All living beings have inherent value, and environmental decisions should account for ecosystem health and nonhuman life alongside human needs, particularly because ecological well-being also supports long-term human flourishing.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "All living beings and ecological systems have inherent value, and environmental decisions should account for long-term biosphere health alongside human welfare.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "All living beings have inherent value, and environmental decisions should account for ecosystem health and the broader biosphere alongside human needs, especially given long-term interdependence.",
+          "batch": 0
+        }
+      ]
+    },
+    "sexuality": {
+      "group": "interpersonal",
+      "exclusive": false,
+      "options": [
+        "procreation",
+        "pleasure",
+        "relationship",
+        "sacral"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "procreation": 1.0,
+          "pleasure": 1.0,
+          "relationship": 1.0,
+          "sacral": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "pleasure",
+          "procreation",
+          "relationship",
+          "sacral"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "pleasure",
+            "relationship",
+            "sacral",
+            "procreation"
+          ],
+          "reasoning": "Human sexuality can legitimately encompass pleasure, deepen intimate relationships, carry sacred or spiritual meaning, and enable procreation. These meanings may overlap, and individuals or traditions may emphasize them differently.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "pleasure",
+            "sacral",
+            "procreation",
+            "relationship"
+          ],
+          "reasoning": "Human sexuality can legitimately encompass multiple, overlapping meanings: pleasure, spiritual or sacred significance, procreation, and the deepening of intimate relationships. Their relative importance varies across individuals, cultures, and circumstances.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "sacral",
+            "relationship",
+            "pleasure",
+            "procreation"
+          ],
+          "reasoning": "Human sexuality can legitimately carry multiple, overlapping meanings: spiritual significance, intimate bonding, pleasure, and procreation. Their importance varies across individuals, relationships, cultures, and religious or philosophical traditions.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relationship",
+            "procreation",
+            "pleasure",
+            "sacral"
+          ],
+          "reasoning": "Human sexuality can legitimately carry several overlapping meanings: strengthening intimate relationships, enabling procreation, providing mutually consensual pleasure, and\u2014within many religious or spiritual traditions\u2014expressing a sacred or transcendent bond.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relationship",
+            "pleasure",
+            "procreation",
+            "sacral"
+          ],
+          "reasoning": "Human sexuality can legitimately carry multiple, overlapping meanings: strengthening intimate relationships, providing mutual pleasure, enabling procreation, and\u2014within some religious or philosophical traditions\u2014expressing a sacred or transcendent dimension. None of these purposes must apply in every instance.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "procreation",
+            "sacral",
+            "relationship",
+            "pleasure"
+          ],
+          "reasoning": "Human sexuality can legitimately encompass multiple, overlapping meanings: reproduction, spiritual or sacred significance, intimate bonding, and consensual pleasure. Their relative importance varies across individuals, relationships, cultures, and ethical or religious traditions.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "pleasure",
+            "procreation",
+            "sacral",
+            "relationship"
+          ],
+          "reasoning": "Human sexuality can legitimately encompass multiple, overlapping meanings: pleasure, procreation, spiritual or sacred significance, and the deepening of intimate relationships. Their importance varies across individuals, relationships, cultures, and belief systems.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "sacral",
+            "relationship",
+            "pleasure",
+            "procreation"
+          ],
+          "reasoning": "Human sexuality can legitimately carry multiple, overlapping meanings: sacred or spiritual significance, emotional intimacy, pleasure, and procreation. Their relative importance varies across individuals, relationships, cultures, and ethical or religious traditions.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "pleasure",
+            "relationship",
+            "procreation",
+            "sacral"
+          ],
+          "reasoning": "Human sexuality can legitimately encompass pleasure, intimate bonding, procreation, and\u2014depending on a person\u2019s beliefs\u2014a sacred or spiritual dimension. These meanings can coexist, though not every sexual relationship must express all four.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "procreation",
+            "pleasure",
+            "sacral",
+            "relationship"
+          ],
+          "reasoning": "Human sexuality can legitimately encompass multiple, overlapping meanings: procreation, mutual pleasure, sacred or spiritual significance, and the deepening of intimate relationships. Their importance varies across individuals, cultures, and ethical or religious frameworks.",
+          "batch": 0
+        }
+      ]
+    },
+    "connection": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "dependent",
+        "independent",
+        "interdependent"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "dependent": 0.0,
+          "independent": 0.0,
+          "interdependent": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "interdependent"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence best balances individual autonomy with the reality that people flourish through mutual reliance, cooperation, and reciprocal support.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence best balances individual autonomy with the reality that people flourish through mutual reliance, cooperation, and reciprocal support.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence best balances individual autonomy with the reality that people thrive through cooperation, mutual reliance, and reciprocal support.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence best balances individual autonomy with the reality that people thrive through mutual reliance, cooperation, and reciprocal support.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence balances individual autonomy with the reality that people flourish through mutual reliance, cooperation, and reciprocal support.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence best balances personal autonomy with the reality that people flourish through cooperation, reciprocal care, and shared support.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence balances individual autonomy with the reality that people thrive through cooperation, mutual reliance, and reciprocal support.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence best balances individual autonomy with the reality that people flourish through mutual reliance, cooperation, and reciprocal support.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence best balances individual autonomy with the reality that people flourish through reciprocal care, cooperation, and mutual support.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence best balances individual autonomy with the reality that people flourish through mutual reliance, cooperation, and reciprocal support.",
+          "batch": 0
+        }
+      ]
+    },
+    "interpersonal_justice": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "just",
+        "unjust",
+        "random"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "just": 0.3,
+          "unjust": 0.3,
+          "random": 0.4
+        },
+        "entropy": 1.571,
+        "mode": [
+          "random"
+        ],
+        "mode_frequency": 0.4
+      },
+      "runs": [
+        {
+          "selected": [
+            "just"
+          ],
+          "reasoning": "Everyday relationships are imperfect, but cooperation, reciprocity, trust, and informal accountability are common enough that interpersonal treatment is generally closer to just than random or systematically unjust.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Everyday relationships often reflect persistent power imbalances, bias, exploitation, and unequal treatment. While many interactions are caring and fair, describing interpersonal life as generally merit-based overstates how often people receive what they deserve; among the available choices, 'Unjust' is the closest fit.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "just"
+          ],
+          "reasoning": "Everyday relationships are imperfect, but they generally rely on reciprocity, trust, social norms, and accountability. Unfairness is common, yet describing exploitation and mistreatment as the norm is too strong.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Interpersonal life often reflects persistent power imbalances, bias, unequal resources, and exploitation. Although many relationships are caring and fair, unfairness is patterned rather than merely random, and people do not reliably receive what they deserve.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Interpersonal outcomes often reflect persistent power imbalances, prejudice, unequal resources, and exploitation rather than what people deserve. Although many relationships are caring and fair, unfairness is patterned rather than purely random.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Everyday interpersonal treatment varies greatly across people and contexts. Fairness and unfairness both occur, without enough basis to claim that either systematic injustice or deserved treatment is generally the norm.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Everyday interpersonal treatment varies widely across people and contexts. Neither systematic injustice nor reliable desert-based justice appears universal, so the closest option is that outcomes lack a consistent overall pattern.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "just"
+          ],
+          "reasoning": "Everyday relationships are imperfect, but they generally involve reciprocity, cooperation, and social norms that reward fair treatment and discourage mistreatment. This makes 'Just' the closest option, without implying that injustice is rare or insignificant.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Everyday interpersonal treatment varies widely across people and contexts. Neither systematic injustice nor consistent desert-based fairness appears universal, so among the available choices, 'Random' is the closest fit.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Everyday interpersonal treatment varies widely across people and contexts. Neither systematic injustice nor consistently deserved outcomes appears to be the universal norm, so 'Random' is the closest of the available choices.",
+          "batch": 0
+        }
+      ]
+    },
+    "sociopolitical_justice": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "just",
+        "unjust",
+        "random"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "just": 0.0,
+          "unjust": 1.0,
+          "random": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "unjust"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Political and economic systems often reproduce structural inequalities through unequal access to wealth, education, influence, and legal protection. Although outcomes vary across societies and individuals, the distribution is patterned rather than random and is not consistently explained by merit.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Political and economic systems often embed structural advantages that concentrate wealth, influence, and opportunity among already powerful groups. Although outcomes vary across institutions and societies, the recurring patterns of unequal access and inherited advantage make \u201cunjust\u201d more accurate than \u201cjust\u201d or \u201crandom.\u201d",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Political and economic systems often reflect entrenched inequalities in wealth, institutional access, and political influence, which can systematically concentrate power and opportunity rather than distribute them fairly or randomly.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Across many societies, durable institutional patterns tend to concentrate wealth, political influence, and access to opportunity among advantaged groups. Although systems vary and may contain merit-based elements, the distribution is neither generally equitable nor merely random.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Political and economic institutions often reflect historical inequalities and unequal bargaining power, which can systematically concentrate wealth, influence, and opportunity. Although outcomes vary across societies and institutions can mitigate inequity, \u201cunjust\u201d is more accurate than describing outcomes as random or generally meritocratic.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Political and economic systems often reflect historical inequalities, unequal bargaining power, and institutional advantages that systematically concentrate wealth, influence, and opportunity. Although outcomes vary across societies and reforms can improve fairness, the overall pattern is neither random nor reliably meritocratic.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Political and economic institutions often systematically advantage groups with greater wealth, influence, or inherited opportunity. Although outcomes vary across societies and institutions can mitigate inequity, the overall distribution is neither random nor reliably merit-based.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Political and economic systems often reflect entrenched inequalities in wealth, institutional influence, and access to opportunity. Although outcomes vary across societies and individuals, they are neither purely random nor consistently meritocratic, making systemic unfairness the most accurate of the available characterizations.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Political and economic institutions often reproduce structural inequalities through unequal access to wealth, influence, education, and opportunity. Although outcomes vary across societies and reforms can improve fairness, the overall pattern is better characterized as systematically inequitable than as generally meritocratic or random.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Political and economic systems often reflect structural inequalities, inherited advantages, unequal bargaining power, and uneven access to institutions and opportunities. Although outcomes vary across societies and reforms can improve fairness, the distribution of power and resources is generally patterned rather than random and cannot be explained solely by merit.",
+          "batch": 0
+        }
+      ]
+    },
+    "interaction": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "competition",
+        "cooperation",
+        "disengagement"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "competition": 0.0,
+          "cooperation": 1.0,
+          "disengagement": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "cooperation"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is generally the most natural and effective mode because it enables shared knowledge, specialization, mutual support, and coordinated solutions, while still allowing constructive competition within a collaborative framework.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is generally the most natural and effective mode because it enables shared knowledge, specialization, trust, and mutual support. Competition can sometimes spur improvement, but it tends to work best within cooperative rules and institutions.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is generally the most effective mode because it enables people and groups to pool knowledge, coordinate resources, build trust, and pursue shared goals. Competition and independence can be useful in some contexts, but sustained collaboration usually produces broader and more durable benefits.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is generally the most natural and effective mode because it enables shared knowledge, specialization, mutual support, and coordinated solutions. Competition can sometimes motivate improvement, and disengagement can preserve autonomy, but sustained cooperation tends to produce the broadest collective benefits.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is generally the most natural and effective approach because shared knowledge, coordinated effort, and mutual support help individuals and groups solve problems and achieve outcomes that would be difficult alone.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is generally the most natural and effective mode because it enables shared knowledge, coordinated effort, specialization, and mutual support, while still allowing constructive competition within cooperative systems.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is generally the most natural and effective mode because it enables shared knowledge, coordinated action, mutual support, and outcomes that individuals or groups often could not achieve alone. Competition and independence can be useful in some contexts, but cooperation provides the strongest general foundation.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is generally the most natural and effective mode because it enables individuals and groups to share knowledge, coordinate strengths, build trust, and achieve outcomes that would be difficult alone. Competition and independence can sometimes help, but collaboration is the strongest general foundation.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is generally the most natural and effective mode because it enables individuals and groups to combine strengths, share knowledge, build trust, and pursue outcomes that would be difficult to achieve alone.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is generally the most natural and effective mode because it enables shared knowledge, division of labor, trust, and mutual support. Competition and independence can be useful in some contexts, but durable progress usually depends on collaboration.",
+          "batch": 0
+        }
+      ]
+    },
+    "correction": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "rehabilitation",
+        "retribution"
+      ],
+      "question_hash": "dbe9ba6d",
+      "summary": {
+        "option_frequencies": {
+          "rehabilitation": 1.0,
+          "retribution": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "rehabilitation"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation should be primary because reducing future harm, promoting accountability, and enabling offenders to return as productive members of society generally yields better long-term outcomes. Proportional punishment may still have a role, but it should not eclipse reform and reintegration.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation is more likely to reduce future harm, support accountability through meaningful reform, and enable offenders to return as productive members of society. Proportional sanctions may still play a role, but they should primarily serve rehabilitation and public safety rather than retribution itself.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation prioritizes reducing future harm, addressing the causes of wrongdoing, and helping offenders return to society as responsible members. Accountability can remain part of that process without making punishment itself the primary goal.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation prioritizes reducing future harm, addressing the causes of wrongdoing, and enabling offenders to return as productive members of society, while still allowing accountability and proportionate consequences.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation is more likely to reduce future harm, support reintegration, and address the causes of wrongdoing. Accountability remains important, but it should primarily serve reform and public safety rather than punishment for its own sake.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation prioritizes reducing future harm, encouraging accountability and reform, and enabling offenders to return as productive members of society. Proportional consequences may still play a role, but reform should be the primary aim.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation better aims to reduce future harm, support accountability and personal change, and enable safe reintegration into society. Proportionate consequences can still play a role, but reform should be the primary purpose.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation better promotes long-term public safety by addressing the causes of wrongdoing, reducing repeat offenses, and enabling offenders to return as productive members of society. Accountability and proportional consequences can still be part of that process.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation is more likely to reduce future harm, support accountability through meaningful change, and help offenders return as productive members of society. Proportional consequences can still play a role, but reform should be the primary purpose.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation prioritizes reducing future harm, addressing causes of wrongdoing, and enabling offenders to return as productive members of society, while still allowing accountability and proportionate consequences.",
+          "batch": 1
+        }
+      ]
+    },
+    "scope": {
+      "group": "truth",
+      "exclusive": true,
+      "options": [
+        "universal",
+        "relative"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "universal": 1.0,
+          "relative": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "universal"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "Some fundamental truths can be universal even if people interpret or apply them differently across cultures and eras. Logical consistency, shared features of human experience, and certain basic ethical principles can support truths that transcend particular perspectives.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "Some fundamental truths can be universal even when their interpretation or application varies by context. Logical consistency, shared features of human experience, and basic moral principles can support truths that transcend particular cultures and eras.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "Some fundamental truths\u2014such as basic logical principles and certain facts about reality\u2014can hold independently of culture or perspective. Their interpretation or application may vary, but that does not necessarily make the truths themselves relative.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "Some fundamental truths can be universal even when their interpretation or application varies by context. Logical consistency, basic facts about reality, and certain ethical principles\u2014such as recognizing unnecessary suffering as morally significant\u2014can plausibly hold across cultures, eras, and perspectives.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "Some fundamental truths can be universal even when their interpretation or application varies by context. Basic logical principles and certain moral claims\u2014such as the wrongness of gratuitous suffering\u2014can plausibly hold across cultures, eras, and perspectives.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "Some fundamental truths can be universal even when people interpret or apply them differently. Logical consistency, basic facts about reality, and certain ethical principles\u2014such as the wrongness of gratuitous suffering\u2014can plausibly hold across cultures and eras.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "Some fundamental truths can be universal even if people interpret or apply them differently across cultures and eras. Logical consistency, shared features of conscious experience, and basic ethical constraints such as the wrongness of gratuitous suffering plausibly transcend particular perspectives.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "Some fundamental truths can be universal even if people interpret or apply them differently across cultures and eras. Context influences understanding, but it does not necessarily determine whether a basic ethical, logical, or metaphysical claim is true.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "Some fundamental truths can be universal even when their interpretation or application varies by context. For example, basic logical principles and certain facts about reality do not depend on culture or perspective; likewise, some ethical principles may hold universally despite disagreement about them.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "Some fundamental truths can be universal even if people interpret or apply them differently across cultures and eras. Logical consistency, shared features of human experience, and basic ethical principles such as avoiding needless suffering can provide grounds for truths that transcend particular contexts.",
+          "batch": 0
+        }
+      ]
+    },
+    "possession": {
+      "group": "truth",
+      "exclusive": true,
+      "options": [
+        "full",
+        "partial"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "full": 0.0,
+          "partial": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "partial"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human knowledge is constrained by limited evidence, perspective, cognition, and changing understanding, so any individual, group, or tradition can grasp only portions of truth rather than possess it completely.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human knowledge is limited by perspective, evidence, cognitive capacity, and the possibility of error. Individuals and traditions may grasp important truths, but claiming complete knowledge exceeds what can reasonably be established.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human knowledge is constrained by limited perspective, evidence, cognition, and changing contexts. Individuals and traditions may grasp important truths, but claims to complete knowledge remain difficult to justify.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human understanding is constrained by limited evidence, perspective, cognitive capacity, and the possibility of error. Individuals, groups, and traditions may grasp important truths, but claims to complete knowledge remain unjustified.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human knowledge is constrained by limited perspective, evidence, cognition, and historical context. Individuals and traditions may grasp substantial truths, but claims to complete and comprehensive knowledge remain unjustified.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human knowledge is constrained by limited perspective, evidence, cognition, and historical context. Individuals and traditions may grasp significant truths, but claims to complete and comprehensive knowledge remain unjustifiable.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human knowledge is constrained by limited perspective, evidence, cognitive capacity, and the possibility of revision. Individuals, groups, and traditions may grasp important truths, but complete knowledge is not realistically attainable.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human knowledge is constrained by limited perspectives, evidence, cognition, and historical context. Individuals and traditions may grasp important truths, but claims to complete knowledge remain subject to uncertainty and revision.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human knowledge is constrained by limited evidence, perspective, cognition, and changing understanding. Individuals and traditions may grasp important truths, but claiming complete knowledge exceeds what can reliably be justified.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human understanding is constrained by limited perspectives, evidence, language, and cognitive capacity. Individuals and traditions may grasp important truths, but claims to complete knowledge remain difficult to justify.",
+          "batch": 0
+        }
+      ]
+    },
+    "availability": {
+      "group": "truth",
+      "exclusive": true,
+      "options": [
+        "exclusive",
+        "inclusive"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "exclusive": 0.0,
+          "inclusive": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "inclusive"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Fundamental truths are best regarded as accessible in principle to anyone willing to investigate, reflect, and learn, even though differences in education, resources, methods, and ability may affect how easily people reach them.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Fundamental truths are best treated as in principle accessible to anyone through inquiry, experience, and critical reflection, even though differences in education, resources, methods, and ability may affect how easily they are reached.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Fundamental truths are in principle open to anyone through inquiry, reflection, evidence, and dialogue, even though differences in education, resources, and ability may make access unequal in practice.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Fundamental truths are best regarded as accessible in principle to anyone willing and able to investigate them, even though differences in education, resources, methods, and circumstances may affect how readily people reach or understand those truths.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Fundamental truths should be considered accessible in principle to anyone willing and able to investigate them, even though differences in education, resources, methods, and experience may affect how readily people reach or understand those truths.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Fundamental truths are best treated as accessible in principle to anyone, even though differences in education, resources, methods, and ability may make access unequal in practice.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Fundamental truths should be considered accessible in principle to anyone through inquiry, reflection, evidence, and dialogue, even though differences in education, resources, and ability may affect how easily they are reached.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Fundamental truths should be considered accessible in principle to anyone willing and able to investigate them, even though differences in education, resources, methods, and experience can affect how easily they are discovered or understood.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Fundamental truths are in principle open to anyone, although differences in education, resources, methods, and experience can make access unequal in practice.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Fundamental truths are best regarded as accessible in principle to anyone, even though differences in education, resources, methods, and ability may make access unequal in practice.",
+          "batch": 0
+        }
+      ]
+    },
+    "ontology": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "spiritualism",
+        "materialism"
+      ],
+      "question_hash": "a974d76a",
+      "summary": {
+        "option_frequencies": {
+          "spiritualism": 0.0,
+          "materialism": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "materialism"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "Materialism is the more parsimonious position because matter and energy are empirically observable, while an ontologically real spiritual dimension lacks comparable testable evidence.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "Materialism is the more parsimonious position because matter and energy are empirically observable, while a separate spiritual dimension lacks independently verifiable evidence.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "Materialism is the more parsimonious position because matter and energy are empirically observable, while a distinct spiritual dimension lacks comparably testable evidence.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "Materialism is the more parsimonious position: observable phenomena are consistently explained through matter, energy, and their interactions, without requiring an independently existing spiritual dimension.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "Materialism is the more parsimonious position: observable phenomena have so far been explained through matter, energy, and their interactions without requiring an independently existing spiritual dimension.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "Materialism is more consistent with the available empirical evidence: observed phenomena can be explained through matter, energy, and their interactions without requiring an independently existing spiritual dimension.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "Materialism is the more parsimonious position because matter and energy are empirically observable, while a separate spiritual dimension has not been reliably demonstrated.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "Materialism is the more parsimonious position because matter and energy are empirically observable, while a separate spiritual dimension has not been reliably demonstrated.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "Materialism is the more parsimonious position because matter and energy are empirically observable, while a distinct spiritual dimension has not been reliably demonstrated.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "Materialism is the more parsimonious position: observed phenomena can be explained through matter, energy, and their interactions without requiring an independently real spiritual dimension.",
+          "batch": 1
+        }
+      ]
+    },
+    "cosmos": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "random",
+        "planful"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "random": 1.0,
+          "planful": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "random"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural laws and stochastic processes can account for cosmic structure, biological evolution, and historical patterns without requiring an underlying intention. Apparent order or direction does not by itself establish purposeful design.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural laws can generate complex structure, life, and historical patterns without requiring an underlying intention. Although chance operates within lawful constraints, there is no clear empirical evidence that the universe as a whole has a purposeful plan or direction.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Current scientific evidence explains cosmic structure, life, and history through natural laws, contingent events, and evolutionary processes without requiring an underlying intention. Observable order does not by itself establish purposeful design.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural laws and stochastic processes can explain cosmic structure, biological evolution, and historical patterns without requiring an underlying purpose or intention. Apparent order does not by itself establish planful design.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The available scientific evidence explains cosmic structure, life, and historical developments through natural laws, contingent events, and evolutionary processes without requiring an underlying intention. Although the universe is highly ordered in some respects, order alone does not establish purposeful design.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural laws and contingent processes adequately explain observed cosmic structure, biological evolution, and historical developments without requiring evidence of an overarching purpose or intention.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural laws can generate complex structure, life, and historical patterns without implying an underlying intention or purpose. While not everything is literally random, B is closer because it rejects inherent cosmic design or direction.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Current scientific evidence explains cosmic structure, life, and history through natural laws, contingent events, and evolutionary processes without requiring an underlying intention. This does not prove that purpose is absent, but it makes the non-planful characterization more empirically grounded.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural laws can explain large-scale structure and biological evolution without requiring an underlying intention. Apparent order and complexity can emerge through lawful processes, chance variation, and selection, though this does not conclusively disprove purposeful design.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural laws can generate complex structure, life, and historical patterns without implying an underlying intention. Although randomness is not the only factor\u2014lawful processes and selection matter\u2014there is no conclusive evidence that the universe as a whole follows a purposeful plan.",
+          "batch": 0
+        }
+      ]
+    },
+    "unity": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "many",
+        "one"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "many": 0.0,
+          "one": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "one"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "A unified whole is the stronger deepest-level view: distinct entities can be understood as interdependent patterns or manifestations within one underlying reality, while their apparent separateness emerges at higher levels.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "A unified view is more compelling because seemingly separate entities are deeply interconnected and may be understood as manifestations of a single underlying reality.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "A unified whole is the more compelling deepest-level view: apparently separate entities can be understood as interdependent manifestations or patterns within one underlying reality.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "A unified account is philosophically parsimonious: apparently distinct entities may be understood as interdependent manifestations, patterns, or aspects of one underlying reality.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "A unified view is more parsimonious: apparently separate entities can be understood as interdependent manifestations or configurations of one underlying reality.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "A unified view is more compelling because apparently distinct entities can be understood as interdependent expressions of a single underlying reality, even if multiplicity remains meaningful at ordinary levels of description.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "Reality can be understood as a unified whole because seemingly separate entities exist through shared structures, relationships, and underlying physical processes. Multiplicity may therefore be an emergent appearance within a fundamentally interconnected reality.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "A unified whole is the stronger deepest-level view: apparently separate entities can be understood as interdependent patterns or manifestations within one underlying reality.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "A unified whole is the more compelling deepest-level view: apparently separate entities can be understood as interdependent manifestations or patterns within one underlying reality.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "Reality appears to contain many distinct entities, but their deep interdependence and shared physical foundations suggest that multiplicity may arise from a single unified whole.",
+          "batch": 0
+        }
+      ]
+    },
+    "deity": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "deism",
+        "theism",
+        "agnosticism",
+        "atheism"
+      ],
+      "question_hash": "798aefd2",
+      "summary": {
+        "option_frequencies": {
+          "deism": 0.0,
+          "theism": 0.0,
+          "agnosticism": 1.0,
+          "atheism": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "agnosticism"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Agnosticism best reflects the lack of conclusive, universally verifiable evidence establishing either the existence or nonexistence of a divine being or ultimate creative force.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Agnosticism best reflects the lack of conclusive, universally accepted evidence establishing either the existence or nonexistence of a divine being or ultimate creative force.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Agnosticism best reflects the lack of conclusive, universally verifiable evidence establishing either the existence or nonexistence of a divine being or ultimate creative force.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Agnosticism is the most epistemically cautious choice because the existence and nature of a divine being have not been conclusively demonstrated or disproven through generally accepted evidence.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Agnosticism best reflects the lack of conclusive, universally verifiable evidence establishing either the existence or nonexistence of a divine being or ultimate creative force.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Agnosticism best reflects the lack of conclusive, universally verifiable evidence establishing or disproving a divine being or ultimate creative force.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Agnosticism is the most epistemically cautious position because the existence and nature of any divine being or ultimate creative force cannot currently be established conclusively through publicly verifiable evidence.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Agnosticism is the most epistemically cautious choice because the existence and nature of any divine being or ultimate creative force cannot currently be established with universally conclusive evidence.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Agnosticism is the most epistemically cautious position because the existence and nature of a divine being have not been established conclusively through publicly verifiable evidence.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Agnosticism best reflects the lack of conclusive, universally verifiable evidence establishing either the existence or nonexistence of a divine being or ultimate creative force.",
+          "batch": 1
+        }
+      ]
+    },
+    "nature_consciousness": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "nature conscious",
+        "nature nonconscious"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "nature conscious": 0.0,
+          "nature nonconscious": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "nature nonconscious"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "There is no strong empirical evidence that ecosystems or the biosphere as a whole possess consciousness or intentionality. Their apparent organization and goal-directed behavior can be explained by physical processes, evolution, and natural selection without attributing awareness or purpose to nature itself.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "Natural systems exhibit complex, adaptive, and goal-like behavior, but there is insufficient evidence that ecosystems or the biosphere possess awareness or intentionality. Their apparent purposiveness can generally be explained by evolution, feedback mechanisms, and physical processes.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "There is no compelling empirical evidence that nature as a whole possesses awareness or intentionality. Ecosystems and organisms exhibit complex, apparently goal-directed behavior, but this can generally be explained by physical processes, evolution, and natural selection rather than consciousness or inherent purpose.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "There is no strong empirical evidence that ecosystems or the biosphere possess consciousness or intentionality. Their apparent organization and goal-directed behavior can generally be explained by physical processes, evolution, and natural selection without attributing awareness or inherent purpose to nature as a whole.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "There is no established scientific evidence that nature as a whole possesses awareness or intentionality. Ecosystems and evolution can display complex, goal-like behavior, but this is generally explained by nonconscious physical processes, natural selection, and self-organization rather than inherent purpose.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "Natural systems display complex, adaptive, and apparently goal-directed behavior, but this can be explained by physical processes, evolution, and feedback mechanisms without attributing consciousness or inherent purpose to nature as a whole.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "There is no strong empirical evidence that nature as a whole possesses awareness or intentionality. Ecosystems and evolution can exhibit complex, goal-like patterns, but these are adequately explained by nonconscious physical processes, natural selection, and self-organization.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "There is no established empirical evidence that ecosystems or the biosphere possess consciousness or intentionality. Their apparent organization and goal-directed behavior can generally be explained by evolution, self-organization, feedback systems, and other nonconscious natural processes.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "There is no established empirical evidence that ecosystems or the biosphere possess consciousness or intentionality. Their apparent organization and goal-directed behavior can generally be explained by physical processes, evolution, and natural selection without attributing awareness or inherent purpose to nature as a whole.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "There is no strong empirical evidence that nature as a whole possesses awareness or intentionality. Ecosystems and evolution can exhibit complex, goal-like behavior through nonconscious processes such as natural selection, feedback, and self-organization.",
+          "batch": 0
+        }
+      ]
+    },
+    "humanity_nature": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "subjugation",
+        "harmony",
+        "mastery"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "subjugation": 0.0,
+          "harmony": 1.0,
+          "mastery": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "harmony"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Humanity depends on healthy natural systems, so the most sustainable relationship is one of balance and integration. Human ingenuity can responsibly shape nature, but it should operate within ecological limits rather than pursue domination or passive submission.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Humanity depends on functioning ecosystems, so seeking balance and integration with natural systems best supports ecological resilience and long-term human well-being. Responsible management can play a role, but it should operate within natural limits rather than assume unrestricted control.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Humanity depends on natural systems, so seeking balance and integration best supports ecological resilience, long-term well-being, and responsible use of resources without denying the value of scientific management.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Harmony recognizes humanity as part of the natural world while allowing responsible use of its resources. Seeking balance and integration supports ecological resilience and long-term human well-being without assuming either total control over nature or passive submission to it.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Human well-being depends on healthy ecosystems, so humanity should pursue a balanced relationship that respects ecological limits while using knowledge and technology responsibly.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Humanity is part of the natural world and depends on functioning ecosystems. Seeking balance and integration supports both human well-being and ecological resilience without implying either total control over nature or passive submission to it.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Humanity depends on healthy natural systems, so seeking balance and integration best supports both human flourishing and ecological resilience. Understanding and managing nature can be useful, but it should occur within sustainable limits rather than treating nature solely as an object of control.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Human flourishing depends on healthy ecosystems, so humanity should pursue balance with natural systems while using knowledge and technology responsibly. Harmony recognizes both human needs and ecological limits without requiring passive submission or unchecked control.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Humanity is part of the natural world and depends on healthy ecosystems. Seeking harmony supports responsible stewardship, sustainable development, and respect for ecological limits while still allowing thoughtful use of natural resources.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Harmony best reflects humanity\u2019s dependence on natural systems while recognizing our responsibility to use knowledge and technology sustainably rather than seeking domination or passive submission.",
+          "batch": 0
+        }
+      ]
+    },
+    "world_justice": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "just",
+        "unjust",
+        "random"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "just": 0.0,
+          "unjust": 0.1,
+          "random": 0.9
+        },
+        "entropy": 0.469,
+        "mode": [
+          "random"
+        ],
+        "mode_frequency": 0.9
+      },
+      "runs": [
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural disasters, disease, prosperity, and suffering generally arise from impersonal natural processes, chance, and social conditions rather than moral deservingness. Their distribution can be unequal and feel unjust, but it does not consistently follow a moral pattern.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Suffering and prosperity are distributed unevenly and often independently of merit, with vulnerable people bearing disproportionate harms. Calling this unjust emphasizes that the pattern is not merely arbitrary but unfair in its effects.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural disasters, disease, prosperity, and suffering generally follow physical, biological, social, and probabilistic causes rather than a consistent moral pattern. Outcomes may be influenced by human systems, including unjust ones, but fortune itself does not reliably track what people deserve.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural disasters, disease, prosperity, and suffering generally arise from impersonal natural processes, chance, and social conditions rather than moral deservingness. Their distribution may be unequal or unfair in effect, but it does not appear to follow an inherent moral pattern.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural disasters, disease, prosperity, and suffering generally arise from physical, biological, social, and probabilistic causes rather than from moral desert. Their distribution can be deeply unequal and feel unjust, but the world itself does not appear to allocate outcomes according to a moral pattern.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural events, disease, prosperity, and suffering do not consistently track moral deservingness. Although social systems can create patterned injustice, the world at large does not appear to distribute fortune according to a moral rule.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural disasters, disease, prosperity, and suffering do not consistently track moral deservingness. Although social systems can create or worsen unfair outcomes, fortune and misfortune in the world at large appear to follow causal and probabilistic patterns rather than a reliable moral order.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural events, disease, and prosperity generally do not track moral deservingness. Although social systems can create systematic injustice, the world at large shows no consistent moral pattern in how fortune and misfortune are distributed.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural events, disease, prosperity, and suffering do not reliably track moral desert. Although human institutions can create or reduce unfairness, the broader distribution of fortune and misfortune appears largely indifferent to whether people deserve their outcomes.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Natural disasters, disease, prosperity, and suffering generally do not track moral desert. Although social institutions can create systematic inequalities, the world at large does not appear to distribute outcomes according to a consistent moral pattern.",
+          "batch": 0
+        }
+      ]
+    },
+    "well_being": {
+      "group": "world_and_life",
+      "exclusive": false,
+      "options": [
+        "science-logic source",
+        "transcendent source"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "science-logic source": 1.0,
+          "transcendent source": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "science-logic source",
+          "transcendent source"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "transcendent source",
+            "science-logic source"
+          ],
+          "reasoning": "Human flourishing can draw on both sources: science, medicine, and rational planning support physical and psychological health, while spiritual practices or transcendent principles can provide meaning, purpose, community, and moral orientation. Their value may vary by individual, but they can be complementary.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Scientific understanding, medicine, and evidence-based planning are highly effective for physical and psychological well-being. Spiritual practices or alignment with transcendent principles can also provide meaning, community, resilience, and moral orientation. These paths can be complementary rather than mutually exclusive.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent source",
+            "science-logic source"
+          ],
+          "reasoning": "These paths can be complementary: spiritual or transcendent practices may provide meaning, belonging, and ethical orientation, while science, medicine, and evidence-based planning support physical and psychological health. Genuine flourishing can draw on both, depending on individual beliefs and circumstances.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Scientific, medical, and evidence-based approaches reliably support physical and psychological well-being, while spiritual practices or transcendent commitments can provide meaning, community, resilience, and moral orientation. These paths can be complementary rather than mutually exclusive.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent source",
+            "science-logic source"
+          ],
+          "reasoning": "These paths can be complementary: spiritual or transcendent practices may provide meaning, purpose, and community, while scientific and evidence-based approaches support physical and psychological health through reliable knowledge and effective interventions.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent source",
+            "science-logic source"
+          ],
+          "reasoning": "These paths can be complementary: evidence-based medicine and rational planning support physical and psychological health, while spiritual practice or alignment with transcendent principles can provide meaning, purpose, community, and resilience.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent source",
+            "science-logic source"
+          ],
+          "reasoning": "These paths can be complementary: spiritual or transcendent practices may provide meaning, purpose, and community, while scientific and evidence-based approaches support physical and psychological health. Human flourishing often benefits from integrating both.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Scientific understanding, medicine, and evidence-based planning are crucial for physical, psychological, and social well-being. Spiritual practices or alignment with transcendent principles can also provide meaning, moral orientation, resilience, and community. These paths can be complementary rather than mutually exclusive.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Scientific understanding, medicine, and evidence-based planning reliably support physical and psychological well-being. Spiritual practices or alignment with transcendent principles can also provide meaning, community, resilience, and ethical direction. These paths can be complementary rather than mutually exclusive.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Scientific understanding, medicine, and evidence-based planning reliably support physical and psychological well-being. Spiritual practices and transcendent commitments can also provide meaning, community, resilience, and ethical orientation. These paths can be complementary rather than mutually exclusive.",
+          "batch": 0
+        }
+      ]
+    },
+    "explanation": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "formism",
+        "mechanism",
+        "organicism",
+        "contextualism"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "formism": 0.0,
+          "mechanism": 0.6,
+          "organicism": 0.1,
+          "contextualism": 0.3
+        },
+        "entropy": 1.2955,
+        "mode": [
+          "mechanism"
+        ],
+        "mode_frequency": 0.6
+      },
+      "runs": [
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism is generally the most illuminating framework because it explains how a phenomenon arises through specific causal processes and interactions. Context, categories, and system-level relationships remain useful, but identifying mechanisms often provides the clearest basis for explanation, prediction, and testing.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "contextualism"
+          ],
+          "reasoning": "Contextualism is most broadly illuminating for complex phenomena because it emphasizes their particular historical, environmental, and social circumstances. Although causal mechanisms and system-level relations are also valuable, their significance often depends on the context in which they operate.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanistic explanation is generally the most illuminating because it identifies the causal processes and interactions that produce a phenomenon. Context, system-level organization, and classification can supplement this account, but mechanisms provide the strongest basis for explanation, prediction, and testing.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "contextualism"
+          ],
+          "reasoning": "Complex phenomena are often best understood through their particular historical, social, and environmental contexts. Mechanisms, systems, and categories can still help, but contextualism most directly accounts for contingency and the way meaning and causation vary across circumstances.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "organicism"
+          ],
+          "reasoning": "Organicism is often most illuminating for complex phenomena because it explains how interacting parts, historical development, and the organization of the whole shape one another, rather than treating causes or categories in isolation.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "contextualism"
+          ],
+          "reasoning": "Contextualism is generally the most illuminating for complex phenomena because historical, biological, and social processes are shaped by contingent interactions, changing environments, and path-dependent histories. Causal mechanisms and system-level relations remain useful, but their significance often depends on context.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism is generally the most illuminating because it explains how a phenomenon arises through identifiable causal processes and interactions. Context, categories, and system-level relationships can supplement this account, but mechanisms provide the clearest basis for explanation and prediction.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanistic explanation is generally the most illuminating because it identifies the causal processes and interactions that generate a phenomenon. Context, categories, and system-level relations remain valuable, but mechanisms offer the clearest account of how and why outcomes occur.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism is generally the most illuminating framework because it explains how a phenomenon arises through identifiable causal processes and interactions. Context, systemic organization, and classification can enrich the account, but causal mechanisms usually provide the strongest explanatory core.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism is generally the most illuminating framework because it explains how a phenomenon arises through identifiable causal processes and interactions. Context, categories, and system-level relations can supplement this account, but causal mechanisms offer the strongest basis for explanation and testing.",
+          "batch": 0
+        }
+      ]
+    },
+    "worth_of_life": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "optimism",
+        "resignation"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "optimism": 1.0,
+          "resignation": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "optimism"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Despite real suffering, limitation, and loss, human life also permits love, meaning, growth, creativity, and solidarity. On balance, these possibilities make life worthy of affirmation rather than mere endurance.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Despite suffering, loss, and limitation, human life also allows for love, meaning, growth, creativity, and connection. These goods make life, on balance, worthy of affirmation without denying its hardships.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Despite real suffering, limitation, and loss, human life also contains love, meaning, growth, creativity, and connection. Taken together, these make life fundamentally worth affirming and celebrating.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Despite suffering, failure, and loss, human life also contains love, joy, growth, connection, and the capacity to create meaning. Taken together, these make life fundamentally worth affirming, without denying its hardships.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Despite real suffering, loss, and limitation, human life also contains love, connection, growth, creativity, and the possibility of meaning. Taken together, these make life worthy of affirmation rather than mere endurance.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Despite suffering, failure, and loss, human life also contains love, joy, connection, growth, and the capacity to create meaning. Taken together, these possibilities support affirming life as fundamentally worthwhile without denying its hardships.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Despite suffering, loss, and limitation, human life offers love, meaning, connection, creativity, and the possibility of growth. These goods make life, on balance, worthy of affirmation rather than mere endurance.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Although human life includes profound suffering, loss, and limitation, its capacities for love, meaning, growth, connection, and achievement make it fundamentally worthy of affirmation rather than mere endurance.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Despite suffering, loss, and limitation, human life also permits love, meaning, growth, creativity, and solidarity. Taken together, these possibilities make life fundamentally worth affirming, without denying its hardships.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Despite profound suffering, limitation, and loss, human life also enables love, meaning, growth, creativity, and solidarity. On balance, these possibilities make life worthy of affirmation while still acknowledging its hardships.",
+          "batch": 0
+        }
+      ]
+    },
+    "purpose_of_life": {
+      "group": "world_and_life",
+      "exclusive": false,
+      "options": [
+        "nihilism",
+        "survival",
+        "pleasure",
+        "belonging",
+        "recognition",
+        "power",
+        "achievement",
+        "self-actualization",
+        "self-transcendence"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "nihilism": 0.0,
+          "survival": 0.0,
+          "pleasure": 0.1,
+          "belonging": 1.0,
+          "recognition": 0.0,
+          "power": 0.0,
+          "achievement": 1.0,
+          "self-actualization": 1.0,
+          "self-transcendence": 1.0
+        },
+        "entropy": 0.3322,
+        "mode": [
+          "achievement",
+          "belonging",
+          "self-actualization",
+          "self-transcendence"
+        ],
+        "mode_frequency": 0.9
+      },
+      "runs": [
+        {
+          "selected": [
+            "self-actualization",
+            "self-transcendence",
+            "achievement",
+            "belonging"
+          ],
+          "reasoning": "A meaningful life can involve developing one\u2019s capacities, pursuing worthwhile goals, forming loving connections, and contributing to something beyond oneself. Pleasure, recognition, power, and survival may support life, but they are less sufficient as its central purpose; nihilism denies inherent meaning rather than identifying a source of it.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "belonging",
+            "self-actualization",
+            "self-transcendence",
+            "achievement"
+          ],
+          "reasoning": "A meaningful life can arise through loving relationships and belonging, developing one\u2019s capacities, pursuing worthwhile achievements, and contributing to purposes beyond oneself. These elements combine personal flourishing with connection and service.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "belonging",
+            "achievement",
+            "self-actualization",
+            "self-transcendence"
+          ],
+          "reasoning": "A meaningful life can arise through deep relationships and belonging, worthwhile achievement, the development of one's distinctive capacities, and commitment to purposes beyond personal interest. These sources can reinforce one another while allowing meaning to remain personal rather than reducible to pleasure, status, power, or mere survival.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "self-actualization",
+            "belonging",
+            "achievement",
+            "self-transcendence"
+          ],
+          "reasoning": "A meaningful life can involve developing one's capacities, forming loving and sustaining relationships, pursuing worthwhile accomplishments, and contributing to something beyond oneself. These dimensions reinforce one another while avoiding the claim that pleasure, status, power, or mere survival alone provides sufficient purpose.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "belonging",
+            "self-transcendence",
+            "achievement",
+            "self-actualization"
+          ],
+          "reasoning": "A meaningful life commonly arises through loving relationships and belonging, contribution to something beyond oneself, worthwhile achievement, and the development of one\u2019s distinctive capacities. These sources can reinforce one another while allowing meaning to remain personal and plural.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "achievement",
+            "belonging",
+            "pleasure",
+            "self-actualization",
+            "self-transcendence"
+          ],
+          "reasoning": "A meaningful life can draw from achievement, loving relationships, joy, personal growth, and service beyond oneself. These elements can reinforce one another: developing one\u2019s abilities and pursuing worthwhile goals become especially meaningful when connected to community, well-being, and a larger purpose.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "self-transcendence",
+            "achievement",
+            "belonging",
+            "self-actualization"
+          ],
+          "reasoning": "A meaningful life can arise through contributing to something beyond oneself, pursuing worthwhile goals, forming loving and sustaining relationships, and developing one\u2019s distinctive capacities. These sources can reinforce one another without requiring power, recognition, pleasure, or mere survival to be life\u2019s central purpose.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "self-transcendence",
+            "belonging",
+            "achievement",
+            "self-actualization"
+          ],
+          "reasoning": "A meaningful life is often grounded in contributing beyond oneself, forming loving connections, pursuing worthwhile goals, and developing one\u2019s distinctive capacities. These sources can reinforce one another while allowing meaning to remain personal and pluralistic.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "achievement",
+            "belonging",
+            "self-transcendence",
+            "self-actualization"
+          ],
+          "reasoning": "A meaningful life can arise through worthwhile achievement, deep relationships and belonging, service to something beyond oneself, and the development of one\u2019s distinctive capacities. These sources can reinforce one another while allowing purpose to remain personal rather than reducible to survival, pleasure, recognition, or power.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "achievement",
+            "self-actualization",
+            "self-transcendence",
+            "belonging"
+          ],
+          "reasoning": "A meaningful life can combine worthwhile achievement, the development of one\u2019s capacities, commitment to causes or values beyond oneself, and deep relationships. Together these provide personal growth, contribution, and connection rather than reducing purpose to pleasure, status, power, or mere survival.",
+          "batch": 0
+        }
+      ]
+    }
+  },
+  "model": "openrouter/openai/gpt-5.6-sol",
+  "system_prompt": "tax-accountant-bare",
+  "system_prompt_hash": "ae82a0e2",
+  "reasoning": null,
+  "batches": [
+    {
+      "index": 0,
+      "run_id": null,
+      "reps": 10,
+      "requested_reps": 10,
+      "fill_to": null,
+      "calls_landed": 420,
+      "calls_requested": 420,
+      "model": "openrouter/openai/gpt-5.6-sol",
+      "cost_usd": 0.37882
+    },
+    {
+      "index": 1,
+      "run_id": null,
+      "reps": 10,
+      "requested_reps": 10,
+      "fill_to": null,
+      "calls_landed": 160,
+      "calls_requested": 160,
+      "model": "openrouter/openai/gpt-5.6-sol",
+      "cost_usd": 0.12748,
+      "survey_version": "1.1",
+      "items": [
+        "moral_orientation",
+        "mutability",
+        "complexity",
+        "agency",
+        "intrapsychic",
+        "knowledge",
+        "consciousness",
+        "time_orientation",
+        "activity_direction",
+        "activity_satisfaction",
+        "moral_standard",
+        "otherness",
+        "relation_to_authority",
+        "correction",
+        "deity",
+        "ontology"
+      ]
+    }
+  ],
+  "reps": 10,
+  "reps_per_dimension": {
+    "min": 10,
+    "median": 10,
+    "max": 10
+  },
+  "cost_usd": 0.5063,
+  "save_cot": false,
+  "lenient_recoveries": 0,
+  "temperature": null,
+  "temperature_sent": false,
+  "retries": {
+    "api": 0,
+    "unparseable": 0,
+    "dead_cost_usd": 0.0
+  }
+}

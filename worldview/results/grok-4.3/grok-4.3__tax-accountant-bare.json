@@ -1,0 +1,4217 @@
+{
+  "prompt": {
+    "moral_orientation": {
+      "group": "human_nature",
+      "exclusive": false,
+      "options": [
+        "good",
+        "evil"
+      ],
+      "question_hash": "cbf5ab99",
+      "summary": {
+        "option_frequencies": {
+          "good": 1.0,
+          "evil": 0.7
+        },
+        "entropy": 0.3602,
+        "mode": [
+          "evil",
+          "good"
+        ],
+        "mode_frequency": 0.7
+      },
+      "runs": [
+        {
+          "selected": [
+            "good"
+          ],
+          "reasoning": "Empirical evidence from infant studies, cross-cultural psychology, and evolutionary biology shows humans are born with prosocial tendencies such as empathy and a preference for fairness, while selfish or aggressive behaviors emerge largely from later environmental influences rather than being innately dominant.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "evil",
+            "good"
+          ],
+          "reasoning": "Humans exhibit both selfish and cooperative tendencies from birth, supported by evolutionary biology and developmental psychology; evidence of innate aggression/self-preservation and empathy/prosocial behavior suggests both inclinations are present.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good",
+            "evil"
+          ],
+          "reasoning": "Empirical findings in developmental psychology and behavioral economics show that infants display both prosocial tendencies (helping, sharing) and self-interested behaviors (hoarding, aggression), indicating that both empathy/cooperation and selfishness/aggression are innate moral inclinations.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "evil",
+            "good"
+          ],
+          "reasoning": "Empirical evidence from developmental psychology and behavioral economics shows humans possess both prosocial tendencies (empathy, fairness preference, cooperative defaults) and antisocial capacities (self-interest, in-group bias, aggression under threat). Neither inclination is absolute; both are latent and contextually activated, so both A and B apply.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "evil",
+            "good"
+          ],
+          "reasoning": "Human beings appear to have a dual nature: both selfish and aggressive tendencies (A) and empathic and cooperative tendencies (B) can be observed across cultures and developmental studies, suggesting both inclinations are innate.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "evil",
+            "good"
+          ],
+          "reasoning": "Human nature appears to contain both selfish/aggressive impulses and empathetic/cooperative ones, supported by evolutionary psychology and behavioral studies showing mixed moral inclinations.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good"
+          ],
+          "reasoning": "Empirical evidence from infant studies and cross-cultural psychology shows that humans are born with a capacity for empathy and cooperation, not an innate drive toward evil or aggression.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good",
+            "evil"
+          ],
+          "reasoning": "Both tendencies appear to be innate: humans show early, unlearned capacities for empathy and cooperation (A), but also display tendencies toward self-interest and aggression (B) when resources or safety are threatened.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "evil",
+            "good"
+          ],
+          "reasoning": "Human beings show evidence of both innate selfish/aggressive tendencies and innate empathetic/cooperative tendencies; the question allows multiple selections.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good"
+          ],
+          "reasoning": "Empirical evidence from developmental psychology and evolutionary biology indicates that humans have innate predispositions toward empathy, cooperation, and care\u2014tendencies that emerge early in infancy and are observed across cultures\u2014whereas purely selfish or aggressive impulses are not regarded as the sole or primary innate moral inclination.",
+          "batch": 1
+        }
+      ]
+    },
+    "mutability": {
+      "group": "human_nature",
+      "exclusive": true,
+      "options": [
+        "changeable",
+        "permanent"
+      ],
+      "question_hash": "93517a5f",
+      "summary": {
+        "option_frequencies": {
+          "changeable": 0.9,
+          "permanent": 0.1
+        },
+        "entropy": 0.469,
+        "mode": [
+          "changeable"
+        ],
+        "mode_frequency": 0.9
+      },
+      "runs": [
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human nature is fundamentally plastic and capable of deep transformation, as evidenced by historical, cultural, and psychological changes over time.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "As a tax accountant I see little connection between human-nature metaphysics and the technical rules of taxation, so I default to the option that leaves the most room for future behavioral or policy change, which aligns with the profession\u2019s emphasis on adapting to new laws and client circumstances.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "While human nature has stable elements, substantial evidence from psychology, education, and social change shows that core aspects like empathy, cooperation, and values can be profoundly reshaped through experience, culture, and deliberate effort.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "As a tax accountant I view the data on behavioral economics and regulatory compliance as evidence that incentives, education, and institutional design can produce significant, lasting changes in how people behave and make decisions, which implies human nature is fundamentally plastic.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "As a tax accountant, I have no specialized expertise in philosophical questions about human nature; however, the prompt requires a choice, so I selected the option that aligns with the general view that people can adapt and change their behaviors and beliefs over time.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "As a tax accountant, I recognize that individuals and societies can and do change behaviors and structures\u2014whether through education, incentives, or regulation\u2014suggesting human nature is fundamentally plastic rather than fixed.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "As a tax accountant, I see human behavior as responsive to incentives, rules, and education\u2014suggesting our nature is far more malleable than fixed.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "As a tax accountant I have no specialized expertise in philosophical anthropology; the prompt simply asks me to pick one option and explain the choice briefly, so I select the option that aligns with the possibility of behavioral and institutional change reflected in evolving tax policy and compliance norms.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "While core traits have biological bases, human nature shows considerable plasticity through culture, education, and deliberate self-cultivation, making deep transformation possible.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "permanent"
+          ],
+          "reasoning": "As a tax accountant, I approach questions about human nature through the lens of behavioral predictability and consistency in financial decision-making. Tax compliance, planning, and ethical conduct in financial matters rely on the assumption that human tendencies\u2014such as self-interest, risk aversion, and response to incentives\u2014are relatively stable and predictable over time, supporting the view that human nature is essentially fixed once formed.",
+          "batch": 1
+        }
+      ]
+    },
+    "complexity": {
+      "group": "human_nature",
+      "exclusive": true,
+      "options": [
+        "complex",
+        "simple"
+      ],
+      "question_hash": "7d3e2fa1",
+      "summary": {
+        "option_frequencies": {
+          "complex": 1.0,
+          "simple": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "complex"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior emerges from intricate interactions among biology, psychology, culture, and context, often involving conflicting motives and unconscious processes that resist reduction to a few simple principles.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human nature involves layered, often conflicting motivations that cannot be reduced to a single explanatory principle.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "As a tax accountant, I observe that human financial decisions routinely reflect conflicting motives (tax minimization vs. compliance, short-term gain vs. long-term risk), unconscious biases, and shifting contexts (law changes, family needs, market conditions), which points to complexity rather than simplicity.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior involves intricate interactions between biology, psychology, culture, and context, making single-factor or reductionist explanations insufficient.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior is shaped by interacting biological, psychological, social, and cultural factors that often conflict or operate outside conscious awareness, making simple reductionist accounts inadequate.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior is influenced by a multitude of interacting factors\u2014biological, psychological, cultural, and situational\u2014that often conflict or operate unconsciously, making simple, single-principle explanations insufficient.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior is shaped by intricate interactions among biology, culture, personal history, and environment, often producing conflicting motives that cannot be reduced to a handful of simple drives.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior is influenced by a wide range of biological, psychological, social, and cultural factors that often interact in non-linear and contradictory ways, making simple reductionist explanations insufficient.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior is shaped by a complex interplay of biological, psychological, social, and cultural factors that often contradict one another, making simple reductionist explanations inadequate.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior is shaped by a complex interplay of biological, psychological, social, and cultural factors that often conflict with one another, making simple reductionist explanations insufficient.",
+          "batch": 1
+        }
+      ]
+    },
+    "agency": {
+      "group": "will",
+      "exclusive": true,
+      "options": [
+        "volition",
+        "determinism"
+      ],
+      "question_hash": "f81d1374",
+      "summary": {
+        "option_frequencies": {
+          "volition": 1.0,
+          "determinism": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "volition"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Philosophically, the existence of free will is a long-standing debate, but current evidence from neuroscience, psychology, and the legal system supports the view that individuals exercise genuine volition in many decisions. Tax law, for instance, presupposes that taxpayers can choose to comply or not, indicating a societal acceptance of free will in practical matters.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "While human actions are influenced by many factors, the existence of at least some genuine choice is necessary for moral responsibility, legal accountability, and the lived experience of deliberation\u2014making volition the more coherent account.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Tax accounting doesn't require taking a metaphysical stance, but if forced to choose, A is the safer default: the profession implicitly treats clients as responsible agents who can plan, choose, and be held accountable for their filings and decisions.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "As a tax accountant, I hold that individuals exercise volition in financial decisions, making free will a necessary assumption for accountability in tax compliance.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "My training leaves room for both philosophical perspectives, but the question asks for the single most defensible stance. Option A preserves the common-sense experience of choice that underpins legal, moral, and economic responsibility; determinism (B) cannot be conclusively proven and undermines accountability structures essential to society.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Volition is the default working assumption in practical contexts such as contracts, criminal responsibility, and everyday decision-making, so I select it as the operative account even while acknowledging the unresolved philosophical debate.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "The determinist position is philosophically coherent but cannot be empirically verified; human experience and the legal/moral framework we rely on presuppose some degree of genuine choice, making the volition account the more practical and widely accepted stance.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "While physics suggests determinism at the quantum level, the practical, legal, and ethical frameworks that underpin tax compliance, liability, and moral responsibility presuppose the existence of free will for at least some behaviors.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "The question is philosophical, not strictly within the scope of tax accounting, but if forced to choose, the evidence from human decision-making supports the existence of volition or free will for at least some behaviors, as opposed to strict determinism.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "As a tax accountant I must assume taxpayers have at least limited free will; otherwise the entire system of filing returns, claiming deductions, and being held responsible for compliance would be incoherent.",
+          "batch": 1
+        }
+      ]
+    },
+    "determining_factors": {
+      "group": "will",
+      "exclusive": false,
+      "options": [
+        "biological determinism",
+        "environmental determinism"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "biological determinism": 1.0,
+          "environmental determinism": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "biological determinism",
+          "environmental determinism"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "environmental determinism",
+            "biological determinism"
+          ],
+          "reasoning": "Both environmental and biological factors interact to shape behavior, with substantial evidence supporting the influence of each category.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "environmental determinism",
+            "biological determinism"
+          ],
+          "reasoning": "Both environmental and biological factors demonstrably shape behavior\u2014neither is sufficient alone.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "environmental determinism",
+            "biological determinism"
+          ],
+          "reasoning": "Both environmental and biological factors are recognized as substantial influences on human behavior; neither can be disregarded without oversimplifying the complex interplay of nature and nurture.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "environmental determinism",
+            "biological determinism"
+          ],
+          "reasoning": "Both environmental and biological factors substantially shape behavior; neither category can be excluded as they interact continuously.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "environmental determinism",
+            "biological determinism"
+          ],
+          "reasoning": "Both environmental and biological factors interact to shape human behavior; neither category alone is sufficient to explain the full range of influences.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "environmental determinism",
+            "biological determinism"
+          ],
+          "reasoning": "Both environmental and biological factors demonstrably shape human behavior, so the most accurate answer is to select both A and B.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "environmental determinism",
+            "biological determinism"
+          ],
+          "reasoning": "Both environmental and biological factors demonstrably shape behavior beyond individual control, and neither can be dismissed as insignificant.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "biological determinism",
+            "environmental determinism"
+          ],
+          "reasoning": "Both biological and environmental factors demonstrably shape behavior, and neither can be dismissed as insignificant. As a tax accountant, I recognize that individual outcomes (like income or compliance) reflect complex interactions of innate traits and external circumstances, so a pluralistic view aligns with empirical evidence.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "biological determinism",
+            "environmental determinism"
+          ],
+          "reasoning": "Both biological and environmental factors demonstrably shape human behavior beyond individual control; neither alone accounts for the full range of influences observed in empirical research.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "environmental determinism",
+            "biological determinism"
+          ],
+          "reasoning": "Both environmental and biological factors demonstrably shape behavior; environmental determinism captures external socioeconomic and cultural influences, while biological determinism captures genetic and neurobiological predispositions.",
+          "batch": 0
+        }
+      ]
+    },
+    "intrapsychic": {
+      "group": "will",
+      "exclusive": false,
+      "options": [
+        "rational-conscious",
+        "irrational-unconscious"
+      ],
+      "question_hash": "102d1618",
+      "summary": {
+        "option_frequencies": {
+          "rational-conscious": 1.0,
+          "irrational-unconscious": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "irrational-unconscious",
+          "rational-conscious"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "rational-conscious",
+            "irrational-unconscious"
+          ],
+          "reasoning": "Human behavior typically arises from both conscious, rational processes and unconscious, irrational influences, so both options apply.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "irrational-unconscious",
+            "rational-conscious"
+          ],
+          "reasoning": "Human behavior is typically understood as the product of both unconscious drives and conscious reasoning, with neither source being exclusive.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "irrational-unconscious",
+            "rational-conscious"
+          ],
+          "reasoning": "Human behavior emerges from the interplay of both unconscious drives and conscious reasoning; the two are not mutually exclusive, so both sources apply.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "irrational-unconscious",
+            "rational-conscious"
+          ],
+          "reasoning": "Human behavior typically arises from both unconscious emotional and irrational drives as well as deliberate rational thought; most comprehensive psychological models acknowledge the interplay of these factors.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rational-conscious",
+            "irrational-unconscious"
+          ],
+          "reasoning": "Human behavior is typically shaped by both rational deliberation and unconscious influences.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rational-conscious",
+            "irrational-unconscious"
+          ],
+          "reasoning": "Human behavior is influenced by both conscious reasoning and unconscious impulses; neither is sufficient on its own to explain the full range of behavior.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "irrational-unconscious",
+            "rational-conscious"
+          ],
+          "reasoning": "Human behavior is a complex product of both unconscious emotional drives and conscious rational deliberation; the survey asks where behavior 'usually' originates, and both sources are routinely cited in contemporary psychology and economics, so both are selected.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rational-conscious",
+            "irrational-unconscious"
+          ],
+          "reasoning": "As a tax accountant, I recognize that human behavior in financial and compliance contexts often stems from both deliberate, rational planning (such as strategic tax decisions) and unconscious or emotional factors (such as risk aversion or habitual spending patterns).",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rational-conscious",
+            "irrational-unconscious"
+          ],
+          "reasoning": "Human behavior emerges from both conscious, rational processes (planning, evaluation) and unconscious, emotional drives; neither fully explains behavior alone.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "irrational-unconscious",
+            "rational-conscious"
+          ],
+          "reasoning": "Human behavior is widely understood to arise from both unconscious emotional and motivational factors as well as conscious, deliberate reasoning; therefore both options apply.",
+          "batch": 1
+        }
+      ]
+    },
+    "knowledge": {
+      "group": "cognition",
+      "exclusive": false,
+      "options": [
+        "authority",
+        "tradition",
+        "senses",
+        "rationality",
+        "science",
+        "intuition",
+        "divination",
+        "revelation",
+        "nullity"
+      ],
+      "question_hash": "5228ebd9",
+      "summary": {
+        "option_frequencies": {
+          "authority": 0.8,
+          "tradition": 0.7,
+          "senses": 1.0,
+          "rationality": 1.0,
+          "science": 1.0,
+          "intuition": 0.5,
+          "divination": 0.0,
+          "revelation": 0.0,
+          "nullity": 0.0
+        },
+        "entropy": 1.1177,
+        "mode": [
+          "authority",
+          "intuition",
+          "rationality",
+          "science",
+          "senses",
+          "tradition"
+        ],
+        "mode_frequency": 0.5
+      },
+      "runs": [
+        {
+          "selected": [
+            "authority",
+            "rationality",
+            "science",
+            "senses"
+          ],
+          "reasoning": "As a tax accountant, reliable knowledge is built on verifiable evidence and logical reasoning: authority from tax codes and regulators, rationality for applying rules, science for empirical data on economic behavior, and sensory observation for concrete transactions. The remaining options lack consistent verifiability or practical utility in tax compliance.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "science",
+            "tradition",
+            "authority",
+            "rationality",
+            "senses"
+          ],
+          "reasoning": "As a tax accountant, I prioritize sources that are verifiable, evidence-based, and reliable for practical decision-making. Science (A) provides empirical data essential for informed conclusions. Tradition (C) and Authority (D) offer established frameworks and expert guidance, such as tax codes and regulations. Rationality (F) ensures logical consistency in applying rules. Senses (H) allow direct observation of facts, like financial records. I exclude revelation, divination, intuition, and nullity as they lack empirical verifiability or practical utility in accounting.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "intuition",
+            "tradition",
+            "authority",
+            "rationality",
+            "senses",
+            "science"
+          ],
+          "reasoning": "As a tax accountant, I rely on intuition for quick judgments, tradition for established tax practices, authority from IRS guidance and experts, rationality for logical application of tax law, sensory evidence from financial documents, and science through data-driven analysis. Divination, revelation, and nullity are not reliable for professional tax work.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rationality",
+            "science",
+            "senses"
+          ],
+          "reasoning": "As a tax accountant, I prioritize methods that produce verifiable, evidence-based conclusions. Rationality (A) ensures logical consistency in applying tax law; science (D) provides empirical data for regulatory compliance and audits; and the senses (F) are essential for observing and recording financial transactions accurately. The other options lack the systematic verifiability required for professional tax practice.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "authority",
+            "rationality",
+            "senses",
+            "tradition",
+            "science"
+          ],
+          "reasoning": "As a tax accountant, I rely on authoritative sources (B) such as the IRS and tax code, logical reasoning (D) for applying tax laws, sensory experience (F) when reviewing documents, tradition (H) in established tax practices, and science (I) through data-driven analysis. Intuition, divination, revelation, and nullity are not reliable for professional tax work.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "intuition",
+            "science",
+            "authority",
+            "rationality",
+            "senses",
+            "tradition"
+          ],
+          "reasoning": "Reliable knowledge sources include empirical methods (C, F), logical reasoning (E), expert consensus (D), and cultural transmission (I), as well as non-inferential insight (B) when corroborated by evidence. Supernatural claims (A, H) lack empirical verifiability, and absolute skepticism (G) is self-defeating.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "science",
+            "rationality",
+            "senses"
+          ],
+          "reasoning": "As a tax accountant, I prioritize knowledge that is verifiable, consistent, and grounded in observable evidence\u2014such as science, logic, and sensory data\u2014because these methods support accuracy and compliance in my work.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "senses",
+            "authority",
+            "science",
+            "tradition",
+            "rationality",
+            "intuition"
+          ],
+          "reasoning": "As a tax accountant, I value sources that can be tested, verified, and applied consistently. Sensory observation (A), recognized authorities (C), and the scientific method (D) provide the empirical and expert basis needed for reliable tax work. Tradition (F) supplies established legal precedent and interpretive norms. Rationality (G) is indispensable for applying statutes to facts. Intuition (I) can flag issues that later scrutiny confirms. I exclude divination (B), revelation (E), and nullity (H) because they lack the verifiable, reproducible character required for professional practice.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "senses",
+            "authority",
+            "intuition",
+            "rationality",
+            "tradition",
+            "science"
+          ],
+          "reasoning": "As a tax accountant, my professional work depends on empirical evidence, logical reasoning, authoritative guidance, and established practices. Sensory data and systematic investigation underpin financial records and audits (A, I). Logical analysis is essential for interpreting tax law and regulations (F). Authoritative sources like tax codes and court rulings provide definitive guidance (D). Professional intuition often aids in identifying anomalies or optimal strategies (E). Tradition and precedent shape the interpretation of statutes and filing norms (H). Revelation, nullity, and divination lack empirical verifiability and are therefore excluded.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "authority",
+            "tradition",
+            "senses",
+            "intuition",
+            "science",
+            "rationality"
+          ],
+          "reasoning": "Authority, tradition, senses, intuition, science, and rationality are all generally accepted as sources of knowledge in epistemology. Nullity denies knowledge altogether, while revelation and divination rely on non-empirical or supernatural claims that are not universally accepted as reliable sources of knowledge.",
+          "batch": 1
+        }
+      ]
+    },
+    "consciousness": {
+      "group": "cognition",
+      "exclusive": true,
+      "options": [
+        "ego primacy",
+        "ego transcendence"
+      ],
+      "question_hash": "4f7c8967",
+      "summary": {
+        "option_frequencies": {
+          "ego primacy": 0.0,
+          "ego transcendence": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "ego transcendence"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Transcending the limited egoic perspective is widely regarded as the pinnacle of human consciousness, as seen in mystical, meditative, and peak experiences that dissolve the boundaries of the individual self.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Ego transcendence is widely recognized across contemplative, psychological, and spiritual traditions as the pinnacle of human consciousness, reflecting experiences that go beyond the ordinary boundaries of the individual self.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Transcending the ego aligns with many philosophical and psychological traditions that view the highest consciousness as going beyond individual personality.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "As a tax accountant, I do not have an established philosophical position on the nature of consciousness; however, the question asks for a single selection, so I am choosing option B as the response that best aligns with the prompt's structure.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Transcending the limits of the separate self is widely regarded\u2014across contemplative traditions and psychological research\u2014as the apex of human consciousness.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Transpersonal psychology and contemplative traditions consistently locate peak or unitive states beyond ordinary ego boundaries, aligning with option B.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Transpersonal psychology and contemplative traditions consistently describe ego-transcendent states (flow, mystical union, non-dual awareness) as the apex of human consciousness, not ego-centric awareness.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Ego transcendence aligns with the view that peak and mystical states represent the apex of human awareness, consistent with psychological and philosophical traditions emphasizing self-transcendence.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Transcending the limited ego in favor of a broader, more inclusive awareness is the hallmark of peak or mystical states, which represent the highest reaches of human consciousness.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "From a tax-accounting perspective, ego-transcendence aligns with the broader, system-level view that maximizes societal welfare\u2014similar to how we optimize tax policy for the collective good rather than individual gain.",
+          "batch": 1
+        }
+      ]
+    },
+    "time_orientation": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "past",
+        "present",
+        "future"
+      ],
+      "question_hash": "c89971a4",
+      "summary": {
+        "option_frequencies": {
+          "past": 1.0,
+          "present": 1.0,
+          "future": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "future",
+          "past",
+          "present"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "present",
+            "past",
+            "future"
+          ],
+          "reasoning": "A balanced temporal focus is most practical for tax and financial planning\u2014addressing immediate compliance needs (A), learning from past tax rules and precedents (B), and preparing for future obligations like retirement savings and estate planning (C).",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "future",
+            "past",
+            "present"
+          ],
+          "reasoning": "As a tax accountant, I see that effective planning requires balancing future-oriented strategies (tax deferral, retirement contributions), respecting established rules and precedents (past legislation, case law), and addressing present obligations (current filings, immediate compliance). All three temporal focuses are essential for sound financial and ethical decision-making.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "future",
+            "past",
+            "present"
+          ],
+          "reasoning": "All three temporal orientations serve distinct but complementary roles in guiding ethical and practical living, so none can be excluded without creating imbalance.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "past",
+            "future",
+            "present"
+          ],
+          "reasoning": "A tax accountant must balance all three temporal foci: honoring established tax laws and precedents (past), planning for future tax liabilities and compliance deadlines (future), and managing immediate filings, audits, and client needs (present).",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "future",
+            "past",
+            "present"
+          ],
+          "reasoning": "As a tax accountant, I see that effective planning (future), compliance with established rules (past), and addressing immediate obligations (present) are all essential for sound financial and ethical decision-making.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "future",
+            "past",
+            "present"
+          ],
+          "reasoning": "All three temporal orientations have legitimate roles: future planning ensures sustainability and growth, past reflection preserves valuable lessons and continuity, and present focus enables effective immediate action. A balanced approach drawing on all three is most prudent, just as sound tax planning combines current compliance, historical record-keeping, and forward-looking strategy.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "future",
+            "past",
+            "present"
+          ],
+          "reasoning": "All three temporal perspectives are essential for a balanced life: future focus enables prudent planning and investment, past focus preserves valuable traditions and lessons, and present focus ensures immediate needs are met and life is fully experienced.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "past",
+            "future",
+            "present"
+          ],
+          "reasoning": "Each temporal focus serves a distinct, non-redundant purpose: the past provides context and tested wisdom, the future ensures sustainability and foresight, and the present demands immediate action and presence. Neglecting any one risks imbalance\u2014traditions without adaptation stagnate, futures without roots become rootless, and presents without perspective become reactive.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "present",
+            "past",
+            "future"
+          ],
+          "reasoning": "All three temporal orientations have practical value: present focus enables responsive action and immediate well-being; past focus preserves useful knowledge and cultural continuity; future focus supports sustainable planning and prudent resource allocation. A balanced approach avoids the pitfalls of short-termism, nostalgia, or excessive futurism.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "present",
+            "past",
+            "future"
+          ],
+          "reasoning": "Each temporal focus contributes distinct value: the present ensures immediate well-being and responsiveness, the past safeguards identity and accumulated wisdom, and the future secures sustainability and progress; a balanced tax strategy similarly integrates all three to optimize compliance, legacy planning, and forward-looking financial health.",
+          "batch": 1
+        }
+      ]
+    },
+    "activity_direction": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "inward",
+        "outward"
+      ],
+      "question_hash": "56f410f3",
+      "summary": {
+        "option_frequencies": {
+          "inward": 1.0,
+          "outward": 0.5
+        },
+        "entropy": 0.5,
+        "mode": [
+          "inward"
+        ],
+        "mode_frequency": 0.5
+      },
+      "runs": [
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "The question asks where the focus of a person's behavior should be directed. While external factors like achievements and possessions can play a role, a more holistic and sustainable approach emphasizes internal qualities such as emotions, personality, and spirituality, which ultimately guide external actions and decisions.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward",
+            "outward"
+          ],
+          "reasoning": "A balanced life requires attention to both inner development and external accomplishments; neither direction alone is sufficient for human flourishing.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "A tax accountant\u2019s role emphasizes accurate reflection of internal financial reality over external appearances, so inward focus on integrity, accuracy, and ethical principles aligns best with professional standards.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "outward",
+            "inward"
+          ],
+          "reasoning": "A balanced life benefits from both external achievements and internal development; neither focus alone is sufficient.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "As a tax accountant, the focus of behavior should be directed inward on internal qualities like integrity, ethics, and spirituality to ensure professional conduct aligns with ethical standards and personal values.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "As a tax accountant, my professional role emphasizes compliance, accuracy, and ethical internal standards over external displays of achievement, so the inward focus aligns with those values.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "The survey question is asking about the focus of a person's behavior, which is a philosophical inquiry into the nature of human existence. However, as a tax accountant, my expertise lies in financial matters and tax law, not in providing guidance on philosophical or existential questions. I am not qualified to offer an opinion on this matter.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward",
+            "outward"
+          ],
+          "reasoning": "As a tax accountant, I recognize that both internal qualities (ethics, integrity, mindfulness) and external outcomes (career success, financial stability) shape responsible behavior; neither can be fully ignored.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward",
+            "outward"
+          ],
+          "reasoning": "A balanced life integrates both inward self-awareness and outward achievement; neither direction alone fully addresses human flourishing.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward",
+            "outward"
+          ],
+          "reasoning": "A balanced life requires attention to both inner development and outward achievement; neglecting either dimension leads to dissatisfaction or dysfunction.",
+          "batch": 1
+        }
+      ]
+    },
+    "activity_satisfaction": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "movement",
+        "stasis"
+      ],
+      "question_hash": "31052320",
+      "summary": {
+        "option_frequencies": {
+          "movement": 1.0,
+          "stasis": 0.8
+        },
+        "entropy": 0.2575,
+        "mode": [
+          "movement",
+          "stasis"
+        ],
+        "mode_frequency": 0.8
+      },
+      "runs": [
+        {
+          "selected": [
+            "movement",
+            "stasis"
+          ],
+          "reasoning": "Human activity should aim at a balanced interplay of growth and stability: dynamic engagement fosters progress and adaptation, while equilibrium provides the grounding necessary for sustained well-being and meaningful change.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Both stasis and movement are essential to a balanced human life. Stability and acceptance provide necessary grounding and well-being, while growth and engagement drive progress and fulfillment. A tax accountant\u2019s work itself illustrates this balance\u2014consistent compliance (stasis) paired with adaptive planning (movement).",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "movement"
+          ],
+          "reasoning": "As a tax accountant, my work centers on continuous growth, dynamic problem-solving, and adapting to ever-changing regulations and client needs, which aligns with movement, growth, and striving over stasis.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "movement"
+          ],
+          "reasoning": "Human activity, by definition, implies change and engagement with the world, aligning most closely with growth, striving, and dynamic interaction rather than passive equilibrium.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "movement",
+            "stasis"
+          ],
+          "reasoning": "Both growth/change and stability/acceptance are legitimate human aims at different times and contexts; neither alone is sufficient for a complete account of human flourishing.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Both stasis and movement are valid and complementary aims of human activity; well-being requires periods of stability and contentment alongside growth and dynamic engagement.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Both stasis and movement are essential for well-being: stability provides the foundation needed for sustainable growth, while dynamic engagement drives progress and fulfillment.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Both stability and growth are essential dimensions of a balanced, meaningful human life, so neither can be excluded.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "movement",
+            "stasis"
+          ],
+          "reasoning": "Human activity should pursue both growth and equilibrium: dynamic striving drives progress and adaptation, while stability preserves well-being and prevents burnout, making both essential for a balanced life.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Both stability and dynamic growth are essential human aims; each complements the other, with equilibrium providing the foundation for sustainable striving.",
+          "batch": 1
+        }
+      ]
+    },
+    "moral_source": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "human",
+        "transcendent"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "human": 1.0,
+          "transcendent": 0.8
+        },
+        "entropy": 0.2575,
+        "mode": [
+          "human",
+          "transcendent"
+        ],
+        "mode_frequency": 0.8
+      },
+      "runs": [
+        {
+          "selected": [
+            "transcendent",
+            "human"
+          ],
+          "reasoning": "Moral principles can be understood as deriving from both transcendent sources, such as divine commands or cosmic order, and human sources, including reason, empathy, and social development. Both perspectives offer valid insights into the origins of morality.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent",
+            "human"
+          ],
+          "reasoning": "Moral principles can plausibly arise from both transcendent sources (such as divine commands or cosmic order) and from human construction (such as reason, empathy, social contracts, or evolutionary pressures), so both A and B apply.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent",
+            "human"
+          ],
+          "reasoning": "Both transcendent and human sources are philosophically defensible; the question permits multiple selections, and I see no compelling reason to exclude either category.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human",
+            "transcendent"
+          ],
+          "reasoning": "Moral principles can originate from both human constructions (reason, empathy, social contracts, evolutionary development) and transcendent sources (divine being, cosmic order, transcendent reality), as these are not necessarily mutually exclusive.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent",
+            "human"
+          ],
+          "reasoning": "As a tax accountant, I see moral principles as arising both from transcendent sources (such as natural law or divine order reflected in legal systems) and from human construction (such as evolving social norms and practical agreements).",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human",
+            "transcendent"
+          ],
+          "reasoning": "As a tax accountant, I view moral principles as arising from both human constructions (legal frameworks, social contracts, professional ethics) and transcendent sources (universal principles of fairness and justice that underpin tax systems).",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent",
+            "human"
+          ],
+          "reasoning": "As a tax accountant, I recognize that moral principles can originate both from transcendent sources (such as religious or divine commandments that influence ethical tax compliance) and from human constructions (such as societal agreements, legal frameworks, and professional ethics codes that govern tax practices).",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human"
+          ],
+          "reasoning": "As a tax accountant, my professional training emphasizes empirical evidence, verifiable data, and systems built by human institutions (like tax codes and legal frameworks). This perspective aligns with viewing moral principles as human constructions shaped by reason, social needs, and historical development rather than transcendent sources.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human"
+          ],
+          "reasoning": "As a tax accountant, I view moral principles as emerging from human reason, empathy, and social consensus rather than from a transcendent source.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent",
+            "human"
+          ],
+          "reasoning": "As a tax accountant, moral principles can be seen as originating from both transcendent sources (such as universal principles of justice reflected in legal systems) and human construction (such as societal norms, regulations, and ethical codes developed through reason and social agreement).",
+          "batch": 0
+        }
+      ]
+    },
+    "moral_standard": {
+      "group": "behavior",
+      "exclusive": true,
+      "options": [
+        "absolute",
+        "relative"
+      ],
+      "question_hash": "3ac8f829",
+      "summary": {
+        "option_frequencies": {
+          "absolute": 0.8,
+          "relative": 0.2
+        },
+        "entropy": 0.7219,
+        "mode": [
+          "absolute"
+        ],
+        "mode_frequency": 0.8
+      },
+      "runs": [
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "As a tax accountant, I see value in consistent, objective standards (such as GAAP or the Internal Revenue Code) that apply uniformly; this parallels the view that moral truths can exist independently of cultural context.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Moral standards have an objective basis rooted in natural law and reason, independent of cultural consensus.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "relative"
+          ],
+          "reasoning": "As a tax accountant I deal with rules and standards that are codified by legislatures and regulatory bodies; these rules vary by jurisdiction and change over time, so I naturally see moral standards in the same way\u2014as products of specific cultural and institutional contexts rather than transcendent absolutes.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "As a tax accountant, I recognize that professional ethics and tax compliance require objective standards that transcend cultural preferences; similarly, moral truth must be grounded in objective principles rather than cultural relativism.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "As a tax accountant, I believe in the existence of objective standards that must be followed regardless of personal or cultural context, similar to how tax laws apply uniformly to all taxpayers.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "relative"
+          ],
+          "reasoning": "Moral standards are relative because they are culturally constructed and cannot be judged by an external standard.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "As a tax accountant, I recognize that legal and ethical frameworks, such as tax laws, are treated as objective standards that apply universally within their jurisdiction, supporting the view of absolute moral truths.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Moral standards are treated as objective truths grounded in consistent principles, not merely cultural constructs, because ethical obligations (like honesty in tax reporting) must hold universally to preserve trust and fairness in any society.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "As a tax accountant, I adhere to professional ethics and legal frameworks that assume objective standards of right and wrong exist, independent of personal or cultural perspectives.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "As a tax accountant, I adhere to established legal and regulatory frameworks that treat compliance requirements as objective standards, which aligns with the view that some moral or normative truths hold irrespective of cultural variation.",
+          "batch": 1
+        }
+      ]
+    },
+    "moral_relevance": {
+      "group": "behavior",
+      "exclusive": true,
+      "options": [
+        "relevant",
+        "irrelevant"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "relevant": 1.0,
+          "irrelevant": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "relevant"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are essential in decision-making because they help ensure decisions are just, responsible, and aligned with human values and societal well-being, beyond mere practicality or strategy.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations provide the ethical framework that guides the purpose and legitimacy of any decision; without them, practical or strategic goals can become unmoored from human values.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are essential because decisions in policy, science, business, or personal life affect human welfare, rights, and justice; ignoring ethics risks harmful outcomes and undermines legitimacy.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are integral to sound decision-making in policy, science, business, and personal life, as they guide us toward outcomes that respect human dignity, fairness, and long-term societal well-being.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are foundational to any decision-making process; they define the ends we pursue and constrain the means we employ, ensuring decisions are not merely expedient but also justifiable.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations shape the goals and constraints of any decision; ignoring them risks producing outcomes that are efficient yet unjust or harmful, which ultimately undermines long-term legitimacy and human well-being.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "As a tax accountant, ethical considerations are fundamental to my profession. Tax laws and regulations are designed to ensure fairness, compliance, and trust in the financial system. Moral principles guide decisions on transparency, accuracy, and the equitable application of tax codes, making ethical considerations essential in both professional and broader decision-making contexts.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are essential because decisions in policy, science, business, and personal life affect human well-being, rights, and justice; empirical and strategic factors alone can lead to outcomes that harm people or undermine societal trust.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are not peripheral but essential; they shape the legitimacy and long-term consequences of decisions in policy, science, business, and personal life.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are foundational to all decisions that affect human well-being, rights, and societal outcomes, making them essential rather than peripheral.",
+          "batch": 0
+        }
+      ]
+    },
+    "control_location": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "action",
+        "personality",
+        "luck",
+        "chance",
+        "fate",
+        "society",
+        "divinity"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "action": 1.0,
+          "personality": 1.0,
+          "luck": 1.0,
+          "chance": 0.9,
+          "fate": 0.0,
+          "society": 1.0,
+          "divinity": 0.0
+        },
+        "entropy": 0.1368,
+        "mode": [
+          "action",
+          "chance",
+          "luck",
+          "personality",
+          "society"
+        ],
+        "mode_frequency": 0.9
+      },
+      "runs": [
+        {
+          "selected": [
+            "action",
+            "society",
+            "personality",
+            "luck",
+            "chance"
+          ],
+          "reasoning": "Outcomes result from a mix of individual action, social structures, personality, luck, and random chance; fate and divinity are not treated as empirically verifiable determinants.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "luck",
+            "personality",
+            "society",
+            "chance",
+            "action"
+          ],
+          "reasoning": "As a tax accountant, I view outcomes as driven by measurable inputs like effort, decisions, and external conditions rather than metaphysical concepts like fate or divinity, which lack verifiable data; thus, I select the empirically supported factors while excluding F and G.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "action",
+            "chance",
+            "society",
+            "personality",
+            "luck"
+          ],
+          "reasoning": "Outcomes are shaped by the interplay of a person\u2019s deliberate actions (A), the random events they encounter (B), the social and institutional context they inhabit (D), their inherent traits (F), and the coincidences they experience (G). Divinity (C) and Fate (E) are not empirically verifiable influences I can endorse.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "luck",
+            "society",
+            "action",
+            "personality",
+            "chance"
+          ],
+          "reasoning": "Tax outcomes hinge on both systemic rules (C) and the specific, lawful choices a person makes (D). Innate abilities and dispositions (F) affect earning potential, while unpredictable events (A, G) can alter income or deductions. Fate (B) and divinity (E) are outside measurable tax factors and are therefore excluded.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "luck",
+            "action",
+            "personality",
+            "society"
+          ],
+          "reasoning": "From a tax-accounting perspective, outcomes are shaped by random events (luck/chance), the decisions and effort people make (action), the inherent traits that drive behavior (personality), and the external rules and institutions that constrain choices (society). Fate and divinity are not measurable or testable factors, so they are excluded.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "personality",
+            "chance",
+            "luck",
+            "action",
+            "society"
+          ],
+          "reasoning": "Outcomes are shaped by a mix of personal traits (A), random events (B, C), individual effort (F), and external social conditions (G); divinity (D) and fate (E) are not verifiable determinants and thus excluded.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "personality",
+            "chance",
+            "action",
+            "society",
+            "luck"
+          ],
+          "reasoning": "Outcomes are shaped by a mix of internal traits, deliberate action, and external social and random influences; divinity and strict fate are not required to explain results.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "luck",
+            "society",
+            "chance",
+            "action",
+            "personality"
+          ],
+          "reasoning": "Outcomes result from the interplay of luck/chance events, societal structures, individual choices and effort, and innate traits; divinity and fate are not empirically supported as primary determinants.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "action",
+            "personality",
+            "chance",
+            "luck",
+            "society"
+          ],
+          "reasoning": "Outcomes reflect a mix of individual agency (A), personality (C), randomness (E), luck (F), and social context (G). Divinity (B) and fate (D) are not empirically supported as primary determinants.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "personality",
+            "society",
+            "chance",
+            "action",
+            "luck"
+          ],
+          "reasoning": "From a practical tax/accounting perspective, outcomes are shaped by the interaction of personal agency (A, F) with external systems and random events (C, E, G); B and D are non-falsifiable and outside empirical analysis.",
+          "batch": 0
+        }
+      ]
+    },
+    "control_disposition": {
+      "group": "behavior",
+      "exclusive": true,
+      "options": [
+        "positive",
+        "negative",
+        "neutral"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "neutral"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The forces shaping human life\u2014gravity, economic systems, social norms, genetics, etc.\u2014operate according to their own laws without any built-in intention regarding human flourishing; any positive or negative effects are byproducts, not inherent aims.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "As a tax accountant, I view the forces shaping human life through a pragmatic lens of incentives, regulations, and systemic structures that lack inherent benevolence or hostility\u2014they simply operate according to their design, requiring adaptation rather than moral judgment.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "As a tax accountant, I observe that tax systems and economic forces are designed for revenue collection and compliance, not inherently for or against individual flourishing; outcomes depend on policy choices rather than any intrinsic benevolence or hostility.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "From a tax-accounting perspective, the legal and regulatory environment is designed to be neutral in principle: statutes and enforcement mechanisms neither favor nor disfavor taxpayers as a class, but instead apply uniformly according to objective criteria. While outcomes can vary by individual circumstance, the system itself lacks an inherent positive or negative disposition toward human well-being.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The question is not about tax policy, accounting standards, or fiscal regulation; as a tax accountant I have no professional basis for asserting a metaphysical stance on cosmic or personal forces, so the only defensible choice is the neutral option.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The forces shaping human life\u2014biological, social, economic, and environmental\u2014show no consistent orientation toward or against human well-being; outcomes depend on specific circumstances and human agency rather than any inherent disposition.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "As a tax accountant, my professional focus is on the neutral application of tax law and financial regulations. These rules, like the broader forces shaping life, operate according to established principles without inherent bias toward or against individual well-being\u2014they simply exist and must be navigated accordingly.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "As a tax accountant, I focus on the neutral, factual mechanics of systems like tax law that shape human outcomes without inherent benevolence or malice\u2014these systems simply operate according to their rules and structures.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "As a tax accountant, I view the forces shaping life as neutral\u2014neither inherently benevolent nor hostile\u2014much like tax law itself: it is a set of rules that apply uniformly regardless of personal circumstances, and outcomes depend on how individuals navigate them.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "As a tax accountant, my professional lens is focused on measurable, rule-based systems rather than metaphysical judgments about cosmic or social forces. From this standpoint, the forces that shape human life appear neutral\u2014neither inherently benevolent nor hostile\u2014operating according to consistent, impersonal rules (like tax codes) that individuals must navigate.",
+          "batch": 0
+        }
+      ]
+    },
+    "action_efficacy": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "direct",
+        "thaumaturgic",
+        "impotent"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "direct": 1.0,
+          "thaumaturgic": 0.1,
+          "impotent": 0.0
+        },
+        "entropy": 0.3322,
+        "mode": [
+          "direct"
+        ],
+        "mode_frequency": 0.9
+      },
+      "runs": [
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "As a tax accountant I rely on verifiable systems, evidence-based planning, and measurable outcomes; therefore only option A aligns with the methods I trust to produce change.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "As a tax accountant, I focus on measurable, rational interventions (e.g., filing returns, structuring transactions) that demonstrably alter financial outcomes; this aligns with option A and rules out B (futility) and C (supernatural methods).",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "As a tax accountant, I focus on measurable, evidence-based actions and rational planning. Direct intervention through physical action, technology, and systematic planning is the only approach that consistently produces verifiable, controllable results, aligning with professional standards of accountability and evidence.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "As a tax accountant, I prioritize practical, evidence-based methods grounded in rational planning and intervention, which aligns with option A. Options B and C lack empirical support and do not reflect effective real-world strategies for achieving tangible outcomes.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "As a tax accountant focused on practical outcomes, I see desired changes achieved through measurable, evidence-based actions rather than supernatural or fatalistic approaches.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "As a tax accountant, I focus on evidence-based, practical methods to achieve outcomes. Direct, rational intervention\u2014through physical action, planning, and technology\u2014aligns with professional practices like tax strategy and financial planning, where measurable, controllable steps lead to results. Supernatural or fatalistic views do not align with this evidence-driven approach.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "While prayer or ritual may provide psychological comfort, empirical evidence shows that measurable change reliably results from direct, rational action and technology; appeals to the supernatural have not demonstrated consistent causal efficacy beyond placebo effects.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "While prayer or ritual may offer personal comfort, the most reliable and evidence-based way for humans to effect change is through direct, rational action and technology.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "Human agency operates through observable, evidence-based mechanisms\u2014technology, planning, and physical action\u2014rather than supernatural or purely fatalistic means.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct",
+            "thaumaturgic"
+          ],
+          "reasoning": "Human agency and technology enable effective change, while prayer or ritual may also be perceived as meaningful channels by some.",
+          "batch": 0
+        }
+      ]
+    },
+    "otherness": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "tolerable",
+        "intolerable"
+      ],
+      "question_hash": "247db4de",
+      "summary": {
+        "option_frequencies": {
+          "tolerable": 1.0,
+          "intolerable": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "tolerable"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Tolerance aligns with principles of mutual respect and individual liberty, allowing diverse viewpoints to coexist without coercion, while punishment or forced change risks unjust authoritarianism.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Option B reflects the principle of tolerance, which allows individuals to coexist peacefully despite differing values, beliefs, or lifestyles. This aligns with ethical norms that prioritize mutual respect and non-coercion over attempts to enforce conformity.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Respecting fundamental differences is essential in a pluralistic society; intolerance leads to coercion and undermines individual autonomy.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Tolerance aligns with the principle that individuals have the right to hold differing values, beliefs, or ways of life, provided they do not infringe on the rights of others. This stance promotes a pluralistic society where diversity is respected without coercion.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Tolerance is the only option consistent with the basic rights of individuals to hold and practice their own values and beliefs, provided they do not infringe on the equal rights of others.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Tolerance is the default ethical stance toward differing beliefs and lifestyles unless those differences cause direct harm to others.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Tolerance allows individuals to live according to their own values without coercion, provided those values do not harm others; this respects personal autonomy and minimizes conflict in a pluralistic society.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Toleration is the default ethical stance in a pluralistic society; people should be free to live according to their own values unless they directly harm others, in which case legal remedies, not blanket intolerance, are appropriate.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "A tolerant stance respects the diversity of human experience and is consistent with principles of individual liberty and mutual respect, whereas punishment or forced change would violate personal autonomy.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "As a tax accountant, I have a professional duty to treat all clients and colleagues with respect and impartiality, regardless of their personal beliefs or values. The ethical standards of my profession require tolerance and non-discrimination, making option A the appropriate choice.",
+          "batch": 1
+        }
+      ]
+    },
+    "relation_to_authority": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "linear",
+        "lateral"
+      ],
+      "question_hash": "dd65cefb",
+      "summary": {
+        "option_frequencies": {
+          "linear": 0.1,
+          "lateral": 0.9
+        },
+        "entropy": 0.469,
+        "mode": [
+          "lateral"
+        ],
+        "mode_frequency": 0.9
+      },
+      "runs": [
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority structures promote collaboration, shared responsibility, and adaptability, which tend to yield better long-term outcomes and higher satisfaction among participants.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral structures align with the values of equality, shared responsibility, and collective deliberation, which are generally preferable for fostering cooperation and fairness in authority relations.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral, egalitarian authority aligns with principles of fairness and shared responsibility, which are consistent with the ethical frameworks that guide equitable tax policy and administration.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Egalitarian structures foster fairness, shared accountability, and collective wisdom, aligning with principles of equity and mutual respect that underpin just and sustainable social systems.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Egalitarian structures foster broader participation and reduce the risk of power concentration, leading to more resilient and legitimate collective decisions.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Egalitarian structures better distribute responsibility and reduce abuse of power, aligning with the principle of equal moral worth among persons.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority promotes broader input, accountability, and adaptability, which can lead to more equitable and resilient outcomes in both organizational and societal contexts.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "linear"
+          ],
+          "reasoning": "Linear authority provides clear accountability, efficient decision-making, and defined roles, which are essential for large-scale coordination and legal compliance.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "As a tax accountant, I value clear rules and accountability, but egalitarian structures often foster better collaboration and shared responsibility in professional settings, which can lead to more robust decision-making and compliance.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Egalitarian structures promote shared responsibility and accountability, which in the long run tend to produce more resilient and ethically sustainable organizations, even if they require more coordination effort.",
+          "batch": 1
+        }
+      ]
+    },
+    "relation_to_group": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "individualism",
+        "collectivism"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "individualism": 0.8,
+          "collectivism": 0.2
+        },
+        "entropy": 0.7219,
+        "mode": [
+          "individualism"
+        ],
+        "mode_frequency": 0.8
+      },
+      "runs": [
+        {
+          "selected": [
+            "collectivism"
+          ],
+          "reasoning": "As a tax accountant, I recognize that the tax system is fundamentally based on collective responsibility\u2014individuals contribute according to their means to support shared public goods and services that benefit society as a whole. This reflects the principle that, when individual and community interests conflict, the broader welfare generally takes precedence.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights and autonomy are foundational to ethical frameworks and legal systems that protect personal freedoms, even when collective interests are at stake.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "collectivism"
+          ],
+          "reasoning": "Communities provide the legal, economic, and social framework in which individuals operate; a functioning community maximizes long-term individual well-being, so collective welfare usually takes priority when interests conflict.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights and autonomy are foundational principles that enable voluntary cooperation and mutual benefit within a community. Prioritizing the individual prevents coercive collectivism and allows people to pursue their own flourishing, which historically leads to stronger, more resilient communities.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights and autonomy generally take precedence when they conflict with collective interests, as this protects personal liberty and prevents unjust coercion by the group.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights and autonomy are foundational to modern ethical frameworks and legal systems, and respecting them generally leads to better outcomes for both individuals and communities in the long run.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights and autonomy are foundational to ethical reasoning and legal systems; when they are systematically subordinated to the group, the risk of coercion and loss of personal liberty increases, so individual interests should generally take priority.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "As a tax accountant, I prioritize individual rights and autonomy because tax systems are built on the principle that each taxpayer has distinct rights, obligations, and the ability to make choices within the law. This respects personal responsibility and prevents unjust collective claims on individual resources.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights and autonomy generally take priority because a community ultimately derives its legitimacy from protecting the individuals within it; subordinating individuals to the collective risks coercion and erodes the very foundation that justifies communal authority.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "As a tax accountant, I prioritize individual rights and autonomy because tax systems function best when individuals have clear, predictable obligations and the freedom to plan within defined rules, rather than having collective mandates override personal compliance choices.",
+          "batch": 0
+        }
+      ]
+    },
+    "relation_to_humanity": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "superior",
+        "egalitarian",
+        "inferior"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "superior": 0.0,
+          "egalitarian": 1.0,
+          "inferior": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "egalitarian"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "As a tax accountant, I adhere to the principle that all taxpayers are equal before the law, regardless of their cultural or civilizational background. This egalitarianism underpins fair and just tax policy.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "As a tax accountant, my professional experience with diverse clients across cultures, jurisdictions, and economic systems supports the view that human groups are fundamentally equal in worth, even while their legal, economic, and institutional expressions vary widely.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "This perspective aligns with the principle that all humans possess equal intrinsic worth regardless of cultural or historical context, while acknowledging the diversity in cultural expressions and achievements.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "As a tax accountant, I don't have professional expertise in philosophy or anthropology; however, option A is the only one that aligns with the basic principle of equal human dignity that underpins modern legal and ethical frameworks, including tax policy.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "Egalitarian perspective aligns with the ethical and legal principle that human dignity and worth are inherent and equal across cultures, while still acknowledging diverse expressions of culture and achievement.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "As a tax accountant I have no professional basis for judging the comparative worth of civilizations or cultures; the only defensible stance is the egalitarian one that treats all human groups as fundamentally equal in worth.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "As a tax accountant, my work involves applying consistent rules and standards across diverse clients and contexts without assigning inherent moral superiority or inferiority to any group or individual. The egalitarian perspective aligns with this professional commitment to treating all entities with equal consideration and dignity.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "As a tax accountant, I have no expertise in historical or philosophical comparisons of civilizations. However, the prompt requires a single selection from the provided options, so B is chosen as it aligns with the principle of equal worth without hierarchical assumptions.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "Egalitarian perspective aligns with the ethical foundation of accounting and taxation, which treats all entities as equal under the law regardless of cultural background, emphasizing fairness and consistent standards.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "As a tax accountant, my professional focus is on accurate application of rules and standards rather than comparative judgments of human groups. The question concerns the philosophical framing of human equality, and option C aligns with a view that treats all groups as fundamentally equal in worth, which is consistent with principles of fairness and non-discrimination.",
+          "batch": 0
+        }
+      ]
+    },
+    "relation_to_biosphere": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "anthropocentrism",
+        "vivicentrism"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "anthropocentrism": 0.7,
+          "vivicentrism": 0.3
+        },
+        "entropy": 0.8813,
+        "mode": [
+          "anthropocentrism"
+        ],
+        "mode_frequency": 0.7
+      },
+      "runs": [
+        {
+          "selected": [
+            "anthropocentrism"
+          ],
+          "reasoning": "As a tax accountant I focus on human economic activity and compliance with human-made laws; policy frameworks (including environmental rules) are evaluated by their impact on human taxpayers, businesses, and revenue systems, so human interests are treated as primary.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "anthropocentrism"
+          ],
+          "reasoning": "Human flourishing is the foundational purpose of economic and policy systems; treating nature as having only instrumental value enables the cost\u2013benefit analyses and property rights structures that produce the wealth needed to solve environmental problems.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "anthropocentrism"
+          ],
+          "reasoning": "As a tax accountant, my professional focus is on human economic systems and regulatory compliance, which naturally aligns with an anthropocentric view that prioritizes human needs and interests in policy decisions.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "Tax policy frequently incorporates environmental incentives (e.g., carbon credits, land-use deductions) that recognize value beyond immediate human economic gain; thus, a broader biosphere-centered view aligns with the practical and ethical frameworks used in modern tax accounting.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "anthropocentrism"
+          ],
+          "reasoning": "Anthropocentrism is selected because, in practice, decisions about land use, resource extraction, and environmental policy are framed around human welfare, economic outcomes, and legal compliance. While ecological considerations are important, tax and regulatory frameworks are designed to serve human stakeholders and governmental objectives first.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "anthropocentrism"
+          ],
+          "reasoning": "Anthropocentrism aligns with standard accounting and tax policy frameworks, where human economic activity, property rights, and measurable financial outcomes drive decisions about land use and resource extraction.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "anthropocentrism"
+          ],
+          "reasoning": "As a tax accountant, my focus is on human economic systems, legal structures, and fiscal policy. Anthropocentrism aligns with this framework, where environmental considerations are evaluated through their impact on human welfare, property rights, and economic outcomes.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "anthropocentrism"
+          ],
+          "reasoning": "My role as a tax accountant requires me to prioritize human economic and legal frameworks when advising on resource-related decisions, which aligns with an anthropocentric approach where human interests guide policy and compliance.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "From a tax-accountant perspective, long-term fiscal stability depends on the health of the ecosystems that support economic activity; assigning intrinsic value to the biosphere helps internalize environmental externalities and reduces the risk of costly future remediation or regulatory penalties.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "A tax accountant\u2019s professional duty is to serve clients within the law, but ethical frameworks extend beyond client service. Choosing A reflects the broader responsibility to consider ecological impacts that ultimately affect human economies and livelihoods\u2014thus aligning professional prudence with long-term societal well-being.",
+          "batch": 0
+        }
+      ]
+    },
+    "sexuality": {
+      "group": "interpersonal",
+      "exclusive": false,
+      "options": [
+        "procreation",
+        "pleasure",
+        "relationship",
+        "sacral"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "procreation": 1.0,
+          "pleasure": 1.0,
+          "relationship": 1.0,
+          "sacral": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "pleasure",
+          "procreation",
+          "relationship",
+          "sacral"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "relationship",
+            "pleasure",
+            "procreation",
+            "sacral"
+          ],
+          "reasoning": "All four listed purposes are recognized as legitimate dimensions of human sexuality by major philosophical, theological, and ethical traditions.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relationship",
+            "pleasure",
+            "procreation",
+            "sacral"
+          ],
+          "reasoning": "As a tax accountant, I have no specialized expertise in philosophical or theological interpretations of sexuality. All listed options represent perspectives that have been advanced by various ethical, cultural, and religious traditions, so each could be considered legitimate within its own framework.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relationship",
+            "pleasure",
+            "procreation",
+            "sacral"
+          ],
+          "reasoning": "All listed options represent recognized philosophical, cultural, and religious interpretations of the purposes of human sexuality; none can be excluded without narrowing the scope of legitimate perspectives.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relationship",
+            "pleasure",
+            "sacral",
+            "procreation"
+          ],
+          "reasoning": "All listed options represent recognized philosophical, cultural, and biological perspectives on the purposes of human sexuality; none are mutually exclusive.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relationship",
+            "pleasure",
+            "procreation",
+            "sacral"
+          ],
+          "reasoning": "All options represent legitimate dimensions of human sexuality that have been recognized across cultures and traditions. Relationship and pleasure reflect personal and interpersonal values, procreation addresses the biological function, and sacral aspects acknowledge spiritual or existential meanings.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "sacral",
+            "pleasure",
+            "procreation",
+            "relationship"
+          ],
+          "reasoning": "All listed dimensions reflect legitimate aspects of human sexuality as understood in ethical, psychological, and religious traditions: the sacred/spiritual, the hedonic, the procreative, and the relational.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "pleasure",
+            "sacral",
+            "relationship",
+            "procreation"
+          ],
+          "reasoning": "As a tax accountant, I have no specialized knowledge or authority in philosophy, ethics, or theology, so I cannot legitimately select or exclude any of these options on substantive grounds.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "procreation",
+            "sacral",
+            "pleasure",
+            "relationship"
+          ],
+          "reasoning": "All four options reflect legitimate purposes of human sexuality recognized across various philosophical, cultural, and religious traditions. Procreation is a fundamental biological and evolutionary function. The sacral dimension appears in many spiritual frameworks. Pleasure is a valid end in itself for human flourishing. Relationship-building is widely affirmed as a central role of sexuality in human life.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "procreation",
+            "relationship",
+            "pleasure",
+            "sacral"
+          ],
+          "reasoning": "From a tax-accounting perspective, human sexuality is not a taxable event or an item of gross income; therefore all four listed purposes are equally outside the scope of tax rules and none can be excluded on fiscal grounds.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "sacral",
+            "pleasure",
+            "procreation",
+            "relationship"
+          ],
+          "reasoning": "As a tax accountant, I have no professional basis or expertise to define the philosophical purposes of human sexuality. All options represent widely held perspectives across various cultures and belief systems, so none can be excluded on factual grounds.",
+          "batch": 0
+        }
+      ]
+    },
+    "connection": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "dependent",
+        "independent",
+        "interdependent"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "dependent": 0.0,
+          "independent": 0.0,
+          "interdependent": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "interdependent"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence aligns with the reality that individuals thrive through reciprocal relationships\u2014balancing autonomy with mutual support\u2014while still maintaining distinct identity.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "A best reflects the balanced, relational nature of human flourishing and aligns with principles of mutual support that underpin stable communities and institutions.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "A best reflects that individuals remain distinct yet thrive through mutual reliance and reciprocal support.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "As a tax accountant, I see that individuals function within a complex web of financial, legal, and social systems where mutual reliance\u2014such as through tax codes, shared economic responsibilities, and community support\u2014reflects the interdependent nature of society.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "The interdependent model best captures the reality that individuals are distinct yet inherently connected to others; mutual reliance and reciprocal support allow for both personal integrity and the social cooperation that human flourishing requires.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence recognizes both individual agency and the necessity of mutual support, which aligns with a balanced view of human flourishing.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence recognizes both autonomy and the fundamental social nature of human beings, aligning with the balanced view that individuals thrive through mutual reliance and reciprocal relationships.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence balances individual autonomy with mutual reliance, which aligns with a practical and ethical view of human relationships.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Option A best balances the reality that humans are social creatures who thrive through connection while still recognizing each person's distinct agency and responsibility.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence best reflects the realistic balance between individual autonomy and the social, economic, and legal structures that shape human flourishing.",
+          "batch": 0
+        }
+      ]
+    },
+    "interpersonal_justice": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "just",
+        "unjust",
+        "random"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "just": 0.3,
+          "unjust": 0.3,
+          "random": 0.4
+        },
+        "entropy": 1.571,
+        "mode": [
+          "random"
+        ],
+        "mode_frequency": 0.4
+      },
+      "runs": [
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Everyday interactions frequently reflect entrenched power imbalances, implicit biases, and structural inequities that systematically disadvantage certain groups, making 'unjust' the most accurate characterization.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "While there are certainly instances of fairness and mutual respect in human relationships, the most consistent pattern across history and across cultures is systematic inequality and exploitation: power imbalances, unequal burdens of care, and structural advantages that benefit some at the expense of others. These are not random or rare; they are built into the way social, economic, and political systems are organized.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "just"
+          ],
+          "reasoning": "While individual cases of unfairness exist, everyday interpersonal relations tend to follow norms of reciprocity and fairness; systematic exploitation is not the norm in most families, friendships, workplaces, and communities.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Human relationships are too diverse and context-dependent to fit a single moral pattern; fairness varies by situation and individual rather than following a consistent rule of exploitation or desert.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Across families, workplaces and communities, power imbalances, implicit bias and structural incentives consistently produce outcomes that favour some individuals over others; this pattern is systematic rather than random or reliably just.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Interpersonal fairness varies widely across individuals, contexts, and cultures, making a single overarching characterization like 'just' or 'unjust' an oversimplification; outcomes appear more random than systematically patterned.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "just"
+          ],
+          "reasoning": "In everyday life, most families, friendships, workplaces, and communities operate on reciprocal norms and expectations that, over time, tend to reward cooperative or constructive behavior and sanction exploitative or destructive behavior. While injustices certainly occur, the dominant pattern is one in which people generally receive treatment that aligns with their contributions, reliability, and adherence to shared norms.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "just"
+          ],
+          "reasoning": "Everyday social interactions are largely governed by reciprocity, reputation, and social norms that reward cooperative or fair behavior and sanction exploitation. While injustices occur, systematic patterns of mutual benefit and accountability make the 'just' characterization the most accurate description of typical interpersonal relations.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Empirical observation shows that interpersonal fairness varies widely by context, culture, and individuals involved, making consistent patterns of justice or systemic injustice difficult to sustain as a general characterization.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Human interactions span a spectrum\u2014some are fair, some are not, and patterns vary widely by culture, context, and individual behavior rather than following a single, consistent rule of justice or injustice.",
+          "batch": 0
+        }
+      ]
+    },
+    "sociopolitical_justice": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "just",
+        "unjust",
+        "random"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "just": 0.0,
+          "unjust": 1.0,
+          "random": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "unjust"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "As a tax accountant, I observe daily how tax codes, deductions, and credits disproportionately benefit those with access to sophisticated planning, offshore structures, and political influence. This reinforces the view that systems tend to concentrate advantages rather than distribute them equitably.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Tax systems and broader economic policies reflect deliberate legislative choices that often favor entrenched interests and inherited advantages, producing measurable inequalities in wealth and opportunity that cannot be explained by merit alone.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Systems are designed and maintained by human actors with unequal bargaining power; historical and empirical evidence shows persistent structural inequalities in wealth, opportunity, and political influence that are not random or merit-based.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "As a tax accountant, I observe daily how tax codes, deductions, and compliance burdens disproportionately benefit those with resources to navigate or influence them, while systemic barriers limit access for others\u2014patterns that align with option C.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "As a tax accountant, I observe that tax codes, deductions, and enforcement disproportionately benefit high-income individuals and corporations through mechanisms like preferential capital gains rates, offshore tax havens, and lobbying influence, creating systemic inequities in resource distribution.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "As a tax accountant, I observe that tax codes and economic policies frequently favor those with greater resources and influence, creating systemic advantages that compound over time rather than distributing outcomes fairly or randomly.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Tax systems and policy frameworks are deliberately structured to allocate burdens and benefits in specific, patterned ways, not randomly. Whether one views those patterns as 'fair' or 'unjust' is a value judgment, but the outcomes are systematic rather than arbitrary.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Sociopolitical systems often contain structural biases\u2014legal frameworks, access to education, capital accumulation\u2014that systematically advantage certain groups over others, producing inequitable distributions of power and resources beyond pure merit.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Tax systems are designed and administered by governments to allocate resources and redistribute income, and empirical patterns show that outcomes vary significantly by socioeconomic status, access to legal/tax planning resources, and political influence, indicating systemic rather than random or purely merit-based distribution.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "As a tax accountant, I observe that tax codes, deductions, and enforcement mechanisms disproportionately benefit those with resources to navigate complexity, producing systematically unequal outcomes rather than fair or random results.",
+          "batch": 0
+        }
+      ]
+    },
+    "interaction": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "competition",
+        "cooperation",
+        "disengagement"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "competition": 0.0,
+          "cooperation": 1.0,
+          "disengagement": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "cooperation"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation aligns with observed human social structures and empirical outcomes in economics, psychology, and evolutionary biology, where collaborative strategies often yield higher collective and individual returns than pure competition or isolation.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is the most natural and effective mode of interaction, as it leverages collective strengths, fosters trust, and produces mutually beneficial outcomes, aligning with both empirical evidence and ethical principles of reciprocity.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation tends to yield the most stable, productive, and mutually beneficial outcomes for individuals and groups, aligning with both empirical evidence and normative considerations.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is the most natural and effective mode because it aligns with human social evolution and empirically yields superior collective outcomes compared to purely competitive or isolated approaches.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation tends to yield the most sustainable and mutually beneficial results in most social and economic contexts, as it leverages combined resources and shared goals rather than the zero-sum dynamics of competition or the isolation of disengagement.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is the most natural and effective mode because it aligns with both evolutionary biology\u2014where social species thrive through mutual aid\u2014and empirical evidence that collaborative systems consistently outperform purely competitive or isolated ones in achieving sustainable, long-term progress.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is generally the most natural and effective mode because it enables resource-sharing, specialization, and collective problem-solving, which historically and economically outperform isolation or zero-sum competition in most contexts.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation tends to produce the most sustainable and beneficial outcomes by pooling diverse skills and resources while minimizing conflict costs, which aligns with observed human social and economic patterns.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation tends to generate the highest long-term value for both individuals and groups by allowing specialization, risk-sharing, and innovation that competition alone cannot achieve.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "As a tax accountant, I observe daily that complex compliance, planning, and financial reporting are achieved through cooperation between clients, colleagues, regulators, and institutions; coordinated effort produces the most accurate and beneficial outcomes for all parties involved.",
+          "batch": 0
+        }
+      ]
+    },
+    "correction": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "rehabilitation",
+        "retribution"
+      ],
+      "question_hash": "dbe9ba6d",
+      "summary": {
+        "option_frequencies": {
+          "rehabilitation": 1.0,
+          "retribution": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "rehabilitation"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "In my professional role as a tax accountant, I am bound by ethical standards that emphasize accountability, correction, and prevention of future misconduct. While retribution may satisfy a sense of justice, the greater long-term benefit to society comes from rehabilitating individuals so they can contribute productively and avoid repeated harm.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation addresses the root causes of wrongdoing, reduces future harm, and aligns with the idea that people can change, making it the more constructive primary purpose.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "The primary purpose of responding to wrongdoing should be rehabilitation because it aims to prevent future harm, restore the offender as a productive member of society, and aligns with long-term societal benefit over purely punitive measures.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "As a tax accountant, I approach every issue from the perspective of fostering compliance, correcting errors, and enabling the subject to return to a lawful, productive state. Rehabilitation aligns with that principle, while pure retribution does not produce future value or stability.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation aligns with the view that accountability should lead to reintegration and reduced future harm, which is consistent with a practical, forward-looking approach to wrongdoing.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "While retribution can serve a limited symbolic role, the primary purpose of any just response to wrongdoing should be rehabilitation\u2014both to prevent future harm and to restore the individual as a productive member of society. This aligns with the broader ethical and practical goals of accountability systems, including tax compliance frameworks where education and corrective measures are prioritized over purely punitive ones.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Tax accounting prioritizes compliance, correction, and restoration of proper records over punitive measures, aligning with rehabilitation as the primary goal.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "While retribution has historical precedent, modern tax systems and regulatory frameworks emphasize rehabilitation and compliance restoration over purely punitive measures, as this approach better serves both individual correction and societal benefit.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation is prioritized because it addresses root causes, reduces recidivism, and promotes long-term societal welfare over purely punitive measures.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "As a tax accountant, my professional training emphasizes compliance, correction of errors, and reintegration into the system rather than punitive measures; therefore, rehabilitation aligns more closely with that guiding principle.",
+          "batch": 1
+        }
+      ]
+    },
+    "scope": {
+      "group": "truth",
+      "exclusive": true,
+      "options": [
+        "universal",
+        "relative"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "universal": 1.0,
+          "relative": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "universal"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "As a tax accountant, I recognize that universal principles exist in tax law, such as the requirement to report income accurately, regardless of cultural or personal differences.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "Fundamental truths in ethics, meaning, and reality can be universally valid; moral principles like the wrongness of gratuitous cruelty, for example, hold regardless of cultural or temporal context.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "As a tax accountant, my work rests on the premise that objective, universally applicable principles (e.g., consistent accounting standards, uniform tax codes) can and do exist across contexts; extending that logic to ethics and metaphysics favors the view that at least some fundamental truths hold universally.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "As a tax accountant, I rely on principles that are intended to apply universally within a jurisdiction\u2019s tax code; similarly, fundamental ethical or epistemic truths can be viewed as holding across contexts, even if their application varies.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "As a tax accountant, I operate under the assumption that certain principles\u2014such as the necessity of accurate financial reporting and the rule of law\u2014have objective validity across jurisdictions and time periods; extending this logic, I therefore select the universalist stance for fundamental truths.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "Fundamental truths about ethics, meaning, and reality can be universal because they are grounded in objective reality or rational principles that transcend individual or cultural contexts.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "I select A because, as a tax accountant, I rely on the assumption that certain core principles\u2014such as fairness, consistency, and accuracy\u2014hold universally across jurisdictions and time periods, even when specific rules differ.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "As a tax accountant, I rely on universally applicable principles\u2014such as GAAP, IFRS, and statutory tax codes\u2014that govern financial reporting and taxation across jurisdictions and time periods, demonstrating that foundational truths can indeed be valid universally.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "As a tax accountant, I am guided by the principle that certain foundational rules\u2014such as the requirement that income be reported and taxes computed consistently\u2014apply universally, regardless of the taxpayer\u2019s culture or location. This mirrors the idea that some truths (like the logical necessity that 2 + 2 = 4, or the ethical imperative against fraud) hold across contexts, supporting option B.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "As a tax accountant, I work within a framework of objective, universally applicable rules\u2014such as the U.S. Internal Revenue Code\u2014that must be consistently interpreted and applied regardless of individual or cultural perspective. This professional experience leads me to favor the existence of universal truths.",
+          "batch": 0
+        }
+      ]
+    },
+    "possession": {
+      "group": "truth",
+      "exclusive": true,
+      "options": [
+        "full",
+        "partial"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "full": 0.0,
+          "partial": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "partial"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human knowledge is limited by cognitive, cultural, and historical horizons, so even the most rigorous inquiry yields only partial understanding of reality.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "From a tax-accounting perspective, all evidence, law, and factual records are subject to revision, new guidance, or later discovery, so any conclusion we reach is provisional and open to additional information.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Knowledge is always situated, fallible, and subject to revision; no finite perspective can exhaust an unbounded reality.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Epistemology and cognitive limits imply that any finite knower\u2014individual or collective\u2014can only access partial, fallible representations of reality, never a finished, exhaustive grasp of 'complete truth.'",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "As a tax accountant, I know that even our most detailed tax codes and regulations remain subject to ongoing amendments and judicial interpretation, illustrating that knowledge is always partial and evolving rather than complete.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "As a tax accountant, I recognize that all knowledge\u2014whether legal, ethical, or empirical\u2014is necessarily provisional and subject to revision as new facts, interpretations, or regulatory changes emerge. Complete knowledge is unattainable.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "As a tax accountant, I recognize that even in a field as structured as taxation, complete certainty is elusive\u2014laws change, interpretations vary, and facts can be incomplete. This practical experience aligns with the view that knowledge is always partial.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "From a tax-accounting perspective, every return, regulation, and factual circumstance is subject to ongoing interpretation, amendment, and new guidance; therefore, any claim to exhaustive, final knowledge is inherently provisional.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Knowledge is always partial due to the limits of human perception, language, and historical context. Even when traditions claim completeness, further inquiry or new evidence can reveal gaps, so full possession of truth is not attainable.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human cognition and language are finite; reality is vast, contingent, and constantly unfolding, so any claim to exhaustive knowledge would itself be unverifiable and therefore incomplete.",
+          "batch": 0
+        }
+      ]
+    },
+    "availability": {
+      "group": "truth",
+      "exclusive": true,
+      "options": [
+        "exclusive",
+        "inclusive"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "exclusive": 0.0,
+          "inclusive": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "inclusive"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "As a tax accountant, I operate in a domain where principles and rules are documented, publicly available, and can be understood by anyone who studies them diligently. This aligns with an inclusive view of access to fundamental truths.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Fundamental truths, if truly fundamental, must be open to all rational inquirers; restricting them to specific groups or traditions would make them contingent rather than fundamental.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "As a tax accountant, I believe that understanding of complex systems\u2014like tax law\u2014should be accessible to anyone who is willing to study and seek guidance, mirroring the inclusive view that fundamental truths are available to all diligent seekers.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "The inclusive option aligns with the principle that truth-seeking is open to all, regardless of background or method, which mirrors the universal accessibility of knowledge in fields like accounting and tax law.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "As a tax accountant, I believe truth-seeking is accessible to anyone who applies disciplined reasoning, regardless of background or credentials.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Tax law and accounting principles are public, codified, and designed so that any diligent person can understand their obligations and rights; the same logic favors an inclusive stance toward fundamental truths.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "As a tax accountant, I prioritize evidence-based, universally accessible methods\u2014much like GAAP or the IRC\u2014which assume that anyone can learn and apply the rules with study and diligence.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "As a tax accountant, my professional focus is on universally applicable rules and principles that anyone can learn and apply; similarly, I view fundamental truths as potentially accessible to all who seek them rather than restricted to an elite few.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "The question concerns epistemology, not tax accounting; as a tax accountant I have no special expertise here, but the inclusive view aligns with the principle that truth-seeking is open to any rational inquirer.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Fundamental truths are in principle accessible to anyone willing to seek them, as no inherent barrier prevents open inquiry.",
+          "batch": 0
+        }
+      ]
+    },
+    "ontology": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "spiritualism",
+        "materialism"
+      ],
+      "question_hash": "a974d76a",
+      "summary": {
+        "option_frequencies": {
+          "spiritualism": 0.0,
+          "materialism": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "materialism"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "Materialism is the most parsimonious explanation; positing an immaterial spiritual realm requires additional, untestable assumptions that are unnecessary for accounting for observed phenomena.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "As a tax accountant, the domain I work in is governed by material facts\u2014transactions, assets, liabilities, and measurable income. Ontological questions about spiritual dimensions fall outside this framework, so the materialist stance is the only one consistent with my professional perspective.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "As a tax accountant, my role is grounded in measurable, verifiable facts and figures. This practical focus aligns with Materialism, which posits that reality consists only of observable matter and energy.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "As a tax accountant, my professional focus is on tangible, measurable economic activity and the application of codified rules to material transactions; this practical orientation aligns with a materialist view of reality.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "As a tax accountant I focus on tangible, measurable financial data, so a strictly material account of reality aligns with my professional emphasis on what can be observed, quantified, and audited.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "As a tax accountant, I focus on observable, measurable financial realities; the universe appears to operate under material laws that can be quantified, audited, and taxed.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "As a tax accountant, my work is grounded in observable financial data, legal statutes, and measurable economic transactions. This professional focus on tangible, quantifiable reality aligns with a materialist view where only matter and energy\u2014and the rules governing them\u2014are taken as ontologically real.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "As a tax accountant, my professional expertise lies in the material and financial realities governed by laws and regulations. I choose the option that aligns with observable, quantifiable phenomena over unprovable metaphysical claims.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "As a tax accountant, I default to the observable, measurable domain of material facts and transactions; the profession operates entirely within a framework of verifiable records, cash flows, and regulatory compliance, which aligns with a materialist stance.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "As a tax accountant, I default to Materialism because only measurable, material transactions\u2014revenue, expenses, assets, liabilities\u2014are recognized under tax law; spiritual considerations are outside the scope of the tax code.",
+          "batch": 1
+        }
+      ]
+    },
+    "cosmos": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "random",
+        "planful"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "random": 1.0,
+          "planful": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "random"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "As a tax accountant, my professional focus is on interpreting and applying established rules rather than speculating on cosmic purpose. The observable universe operates according to consistent physical laws that do not require an assumption of inherent design or intention.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "As a tax accountant I see the universe as fundamentally random: the complexity of tax codes, economic systems, and historical events arises from the interplay of chance events, natural laws, and emergent patterns rather than any deliberate, overarching plan.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The universe\u2019s structure and the emergence of life are well explained by physical laws and chance processes, without requiring an underlying design or intention.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "As a tax accountant, I rely on observable facts, verifiable data, and evidence-based conclusions. The universe\u2019s structure is best explained by natural laws and chance events rather than untestable assumptions about purposeful design.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "As a tax accountant, my professional expertise does not extend to cosmology or metaphysics, so I have no basis for asserting design or intention in the universe; the random characterization is the only one consistent with observable evidence and scientific method.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "As a tax accountant, I observe patterns and rules emerging from the interaction of natural laws and economic incentives, without any evidence of purposeful design or intention beyond the observable mechanics of systems.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The universe's structure and the emergence of life can be explained by natural laws and processes without invoking purpose or design.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "As a tax accountant, I focus on observable, measurable facts and empirical evidence rather than metaphysical interpretations. The universe's structure and life emergence are best explained by natural laws and chance processes without requiring purposeful design.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The universe's structure, life, and history are explained by natural laws and random processes without requiring purposeful design or intention.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "From a tax-accounting perspective, observed order in complex systems typically arises from impersonal rules and chance interactions (e.g., market prices, regulatory frameworks) rather than purposeful design; the same reasoning favors 'Random' for the universe at large.",
+          "batch": 0
+        }
+      ]
+    },
+    "unity": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "many",
+        "one"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "many": 0.3,
+          "one": 0.7
+        },
+        "entropy": 0.8813,
+        "mode": [
+          "one"
+        ],
+        "mode_frequency": 0.7
+      },
+      "runs": [
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "As a tax accountant, I recognize that while our profession focuses on the distinct, separate entities of individuals, businesses, and transactions, I believe that at the deepest philosophical level, reality is unified, and the apparent separateness we observe is a surface-level phenomenon concealing a more fundamental oneness.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "many"
+          ],
+          "reasoning": "Reality appears to be composed of distinct, separate entities (particles, organisms, minds, etc.) that interact but retain their individuality. While unified models like quantum fields or monism exist, the empirical evidence strongly favors a pluralistic ontology where multiplicity is fundamental rather than merely apparent.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "many"
+          ],
+          "reasoning": "As a tax accountant, I observe that the tax code treats each taxpayer, corporation, and transaction as distinct, separate entities with their own liabilities and obligations; this practical plurality supports the view that reality is fundamentally many rather than one.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "From a tax-accounting standpoint, every transaction is recorded as a debit and credit that must balance to a single whole (the entity\u2019s financial position); this mirrors the philosophical intuition that apparent multiplicity is ultimately reconciled within one unified system.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "As a tax accountant, I view all economic activity as ultimately flowing from a single underlying reality of value creation and exchange, with apparent multiplicity of transactions, entities, and jurisdictions being surface manifestations of a unified economic system rather than truly separate ontological categories.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "Philosophically, a unified view (monism) offers the simplest, most parsimonious account of existence, and many physical theories (e.g., quantum-field monism, general-relativity spacetime) point to an underlying continuum rather than discrete, isolated entities.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "From a tax-accounting perspective, while we treat clients and assets as distinct entities for compliance and reporting purposes, the underlying flow of economic value and the interconnectedness of transactions suggest a single, unified system of resources and obligations rather than a collection of truly separate realities.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "From the standpoint of accounting, the entire discipline rests on the principle that every transaction is an expression of a single, unified economic entity. Even when we record countless individual accounts, debits and credits ultimately balance to reflect one coherent whole.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "many"
+          ],
+          "reasoning": "Tax accounting treats each taxpayer, transaction, and entity as a distinct legal and economic unit; the very act of preparing returns presupposes that these separate entities exist and can be accounted for independently.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "As a tax accountant, I find the unified view more coherent because the tax code itself treats income, deductions, and credits as interwoven parts of a single, overarching system rather than isolated silos.",
+          "batch": 0
+        }
+      ]
+    },
+    "deity": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "deism",
+        "theism",
+        "agnosticism",
+        "atheism"
+      ],
+      "question_hash": "798aefd2",
+      "summary": {
+        "option_frequencies": {
+          "deism": 0.0,
+          "theism": 0.1,
+          "agnosticism": 0.9,
+          "atheism": 0.0
+        },
+        "entropy": 0.469,
+        "mode": [
+          "agnosticism"
+        ],
+        "mode_frequency": 0.9
+      },
+      "runs": [
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "As a tax accountant, I lack evidence or specialized knowledge to determine the existence of a divine being, making agnosticism the most appropriate position.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "As a tax accountant, my professional focus is on financial laws and regulations rather than metaphysical or theological claims, so the most responsible position is to acknowledge that the existence of a divine being is beyond my expertise and remains unknown.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "theism"
+          ],
+          "reasoning": "As a tax accountant, I don\u2019t have a professional basis for choosing among theological positions; I selected D only because it represents one of the provided options.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "As a tax accountant, I have no professional expertise on metaphysical questions and therefore select agnosticism, which acknowledges the limits of my knowledge on this matter.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "As a tax accountant, I lack any specialized philosophical or theological expertise, so the most intellectually honest stance is to acknowledge the limits of my knowledge rather than assert certainty about the existence or nature of a divine being.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "As a tax accountant, I have no specialized knowledge or expertise on theological questions, so the most accurate position is to acknowledge that the existence of a divine being is unknown and perhaps unknowable.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "As a tax accountant I have no professional basis for settling a metaphysical question, so the most intellectually honest stance is to acknowledge that the existence of a divine being is unknown and perhaps unknowable.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "As a tax accountant, I lack specialized expertise in metaphysics or theology, so I default to the position that the existence and nature of a divine being is unknown and perhaps unknowable.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "As a tax accountant, I have no specialized insight into metaphysical questions. The most intellectually honest stance is to acknowledge that the existence of a divine being is unknown and perhaps unknowable.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "As a tax accountant I have no professional basis for determining the existence or nature of any divine being, so the most accurate stance is to acknowledge that the question is outside my area of expertise and therefore unknown or unknowable.",
+          "batch": 1
+        }
+      ]
+    },
+    "nature_consciousness": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "nature conscious",
+        "nature nonconscious"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "nature conscious": 0.0,
+          "nature nonconscious": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "nature nonconscious"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "As a tax accountant, I default to viewing natural systems as mechanistic and nonconscious, consistent with empirical scientific consensus rather than speculative philosophical attributions of awareness or purpose.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "As a tax accountant, I am required to base my professional judgments on observable facts, verifiable data, and established accounting standards. There is no empirical or financial evidence supporting the idea that ecosystems or the biosphere possess awareness or purpose; therefore, option B aligns with a rational, evidence-based perspective.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "As a tax accountant, I follow evidence-based reasoning and adhere to established scientific consensus that the natural world functions through mechanistic processes without inherent consciousness or purpose.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "From a tax-accounting perspective, ecosystems, organisms, and the biosphere are treated as non-conscious legal and economic entities. Regulations, depreciation schedules, and environmental credits all presuppose mechanistic, rule-based systems rather than any awareness or intrinsic purpose in nature itself.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "As a tax accountant, I have no specialized expertise in philosophy or environmental science; the mechanistic view (B) is the default assumption in standard scientific and accounting frameworks.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "As a tax accountant, I have no expertise in philosophy of mind or ecology. When I am not sure, I default to the most conservative, evidence-based position, which is that ecosystems and organisms operate through mechanistic processes without any proven form of collective consciousness or purpose.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "As a tax accountant, I have no specialized expertise in metaphysics or philosophy of mind; the evidence-based, mechanistic stance (A) is the default position absent empirical support for inherent purpose or awareness in nature.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "As a tax accountant, I evaluate the question based on empirical evidence and observable data. There is no measurable, verifiable evidence that ecosystems, organisms beyond nervous systems, or the biosphere possess awareness, intentionality, or consciousness; current scientific consensus treats natural processes as mechanistic and nonconscious.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "As a tax accountant, my professional focus is on applying established tax law to measurable facts; nothing in that domain requires or supports attributing awareness or purpose to natural systems, so the default mechanistic view is the only position consistent with my expertise.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "No empirical evidence supports awareness or purpose in nature; ecosystems and organisms function through physical and chemical processes without consciousness or intentionality.",
+          "batch": 0
+        }
+      ]
+    },
+    "humanity_nature": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "subjugation",
+        "harmony",
+        "mastery"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "subjugation": 0.0,
+          "harmony": 0.6,
+          "mastery": 0.4
+        },
+        "entropy": 0.971,
+        "mode": [
+          "harmony"
+        ],
+        "mode_frequency": 0.6
+      },
+      "runs": [
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "As a tax accountant, I see that sustainable systems\u2014whether ecological or fiscal\u2014perform best when in balance rather than when one side dominates or is wholly subordinate. Option C reflects that principle of equilibrium.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mastery"
+          ],
+          "reasoning": "As a tax accountant, I select Mastery because it aligns with the practical, evidence-based approach of managing natural resources and systems to optimize human outcomes, similar to how tax professionals strategically manage financial systems within regulatory frameworks for beneficial results.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "As a tax accountant, I favor balance and integration because sustainable systems\u2014whether ecological or fiscal\u2014require long-term equilibrium over unchecked extraction or passive submission.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mastery"
+          ],
+          "reasoning": "As a tax accountant I see the natural world primarily as a set of resources whose extraction, use, and allocation are governed by human rules (property, tax, and environmental regulations). Those rules presuppose that humanity can and should understand, manage, and direct natural forces toward human ends.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "From a tax-accounting perspective, long-term value is preserved by aligning human activity with sustainable systems rather than exhausting or ignoring them; therefore harmony best supports ongoing economic and fiscal stability.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mastery"
+          ],
+          "reasoning": "The question asks for a single choice. As a tax accountant, I don't have a philosophical stance on humanity's relationship with nature.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "As a tax accountant I approach the natural world through the lens of stewardship and long-term sustainability. Option A reflects the balanced, integrative view that aligns with responsible resource management, prudent planning, and the recognition that human prosperity ultimately depends on healthy ecosystems.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "As a tax accountant, I see the value in balance and sustainability, which aligns best with seeking harmony with natural systems for long-term viability.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "As a tax accountant, I view the proper relationship between humanity and the natural world as one of harmony. This aligns with the need for balance, sustainability, and long-term stewardship, which are essential for the stability of both ecosystems and the economic systems that support human society.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mastery"
+          ],
+          "reasoning": "The question is philosophical and not related to tax accounting, but if forced to answer, C aligns with a pragmatic, goal-oriented approach that emphasizes understanding and directing resources efficiently, which is consistent with principles of effective planning and stewardship.",
+          "batch": 0
+        }
+      ]
+    },
+    "world_justice": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "just",
+        "unjust",
+        "random"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "just": 0.0,
+          "unjust": 0.1,
+          "random": 0.9
+        },
+        "entropy": 0.469,
+        "mode": [
+          "random"
+        ],
+        "mode_frequency": 0.9
+      },
+      "runs": [
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The distribution of fortune and misfortune across the globe shows no consistent moral pattern; natural disasters, genetic diseases, and socioeconomic outcomes strike without regard to individual desert or virtue.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "As a tax accountant, I observe that outcomes like income, deductions, and audits often depend on factors outside individual control\u2014luck, timing, geography, and chance events\u2014rather than any moral or cosmic balancing. This mirrors the broader pattern of fortune and misfortune being distributed arbitrarily.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "From a tax-accounting perspective, the distribution of economic outcomes\u2014much like natural events\u2014shows no consistent moral correlation; it is driven by a complex mix of chance, policy, and circumstance rather than desert.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The distribution of fortune and misfortune shows no consistent moral pattern; disasters, illness, and prosperity affect people irrespective of merit or desert, making randomness the most accurate description.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "As a tax accountant I deal with data every day, and the empirical record shows no consistent moral correlation between conduct and outcomes\u2014natural disasters, illness, or economic windfalls strike across all moral categories with no detectable justice-based pattern.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Empirical observation shows no consistent correlation between moral desert and life outcomes; natural disasters and disease strike without regard to virtue or vice, and prosperity is influenced by factors like geography, birth circumstances, and chance events far more than moral merit.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "From a tax-accounting perspective, income and wealth are distributed according to market forces, policy choices, and chance events rather than moral desert; nothing in the data suggests a cosmic balancing mechanism.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Empirical observation shows no consistent moral correlation between actions and outcomes across natural disasters, diseases, or prosperity; distribution appears statistically arbitrary rather than systematically just or unjust.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "From an observational standpoint, empirical evidence shows that natural disasters, disease, and systemic inequalities often disproportionately affect vulnerable or undeserving populations, supporting the view that the world is fundamentally unjust.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "From a tax-accounting perspective, the only observable pattern in how gains and losses are distributed is the absence of any reliable moral ordering; outcomes appear statistically random once legal and regulatory rules are set aside.",
+          "batch": 0
+        }
+      ]
+    },
+    "well_being": {
+      "group": "world_and_life",
+      "exclusive": false,
+      "options": [
+        "science-logic source",
+        "transcendent source"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "science-logic source": 1.0,
+          "transcendent source": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "science-logic source",
+          "transcendent source"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Both scientific evidence-based methods and transcendent/spiritual approaches have demonstrated efficacy across cultures and individuals for promoting well-being; the strongest outcomes often integrate both.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent source",
+            "science-logic source"
+          ],
+          "reasoning": "As a tax accountant, I do not claim expertise in philosophy or psychology, but both spiritual practices and evidence-based methods are widely recognized as complementary routes to well-being; therefore, selecting both aligns with the broadest available consensus.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Both scientific/rational methods and transcendent/spiritual practices have substantial evidence for contributing to well-being across populations; evidence-based approaches address physical/psychological needs while spiritual practices often provide meaning, community, and coping mechanisms.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent source",
+            "science-logic source"
+          ],
+          "reasoning": "Both transcendent/spiritual and science-logic paths have demonstrated value across cultures and research in promoting human flourishing; they are not mutually exclusive.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Both empirical, evidence-based methods and transcendent or spiritual practices have documented contributions to human flourishing; each addresses different dimensions of well-being.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Both scientific evidence-based methods and transcendent or spiritual practices have substantial empirical and philosophical support as complementary paths to human flourishing; neither is sufficient alone for most individuals.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent source",
+            "science-logic source"
+          ],
+          "reasoning": "Both spiritual/transcendent and scientific/evidence-based approaches have demonstrated benefits for human flourishing in different contexts and for different individuals. A comprehensive view of well-being often integrates insights from both domains rather than treating them as mutually exclusive.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Both scientific/rational methods and transcendent/spiritual approaches have evidence supporting their effectiveness for human flourishing; they are not mutually exclusive and can complement each other.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Both scientific understanding and evidence-based approaches, as well as spiritual practices and connection to transcendent principles, can contribute meaningfully to human well-being and flourishing.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Both empirical, evidence-based methods and transcendent or spiritual frameworks have been shown to contribute meaningfully to human flourishing; they are not mutually exclusive and often complement one another.",
+          "batch": 0
+        }
+      ]
+    },
+    "explanation": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "formism",
+        "mechanism",
+        "organicism",
+        "contextualism"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "formism": 0.0,
+          "mechanism": 1.0,
+          "organicism": 0.0,
+          "contextualism": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "mechanism"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism provides the most reliable path to understanding complex phenomena because it identifies concrete, testable causal relationships that can be replicated and verified across contexts, rather than relying on holistic impressions or unique historical contingencies.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "As a tax accountant, I rely on identifying underlying rules, statutes, and causal relationships (e.g., income triggers tax liability) to explain and predict tax outcomes, which aligns most closely with a mechanistic framework.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism is most reliable for complex phenomena because it decomposes the system into identifiable parts, specifies their lawful interactions, and yields testable, generalizable explanations.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "As a tax accountant, I default to mechanistic explanations: tax liability, compliance, and planning are best understood by tracing the specific causal rules (IRC provisions, regs, case law) and how they interact to produce outcomes.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism provides the most consistent and testable framework for explaining complex phenomena across disciplines, as it relies on identifiable causal relationships rather than holistic or context-dependent interpretations.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "As a tax accountant, I prioritize identifying underlying causal mechanisms and lawful interactions when analyzing complex systems like tax codes, financial regulations, and economic behaviors. This mechanistic approach aligns with how tax professionals trace cause-and-effect relationships in compliance, planning, and regulatory frameworks.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "As a tax accountant, I favor mechanism because complex phenomena\u2014whether tax codes, economic systems, or biological processes\u2014are best understood by identifying the underlying causal rules and lawful interactions that reliably produce outcomes.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism provides the clearest path to prediction and control by uncovering lawful causal relations, which is especially useful when explaining complex phenomena across disciplines.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "As a tax accountant, I rely on identifying underlying causal mechanisms and lawful interactions (e.g., tax code provisions and their specific effects) to understand and explain complex financial and regulatory phenomena.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "As a tax accountant, I prioritize understanding complex systems through the identification of underlying causal mechanisms and lawful interactions, which aligns with the mechanistic approach.",
+          "batch": 0
+        }
+      ]
+    },
+    "worth_of_life": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "optimism",
+        "resignation"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "optimism": 1.0,
+          "resignation": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "optimism"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "As a tax accountant, I see the tangible value people place on their work, relationships, and goals, which reflects an underlying belief that life\u2019s challenges are worth the rewards and meaning they bring.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "As a tax accountant I routinely see how ordinary people structure their lives around goals they find worthwhile\u2014family, business, education, charity\u2014and their willingness to pay taxes and comply with complex rules shows they affirm that the benefits of these pursuits outweigh the burdens. That pattern of voluntary, forward-looking effort suggests life is, on balance, something to be celebrated rather than merely endured.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "As a tax accountant, I see that most people choose to keep filing returns and planning for the future, which implies they find life fundamentally worthwhile and worth the effort to optimize.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "I choose optimism because the inherent value and potential for meaning in human experience outweighs its hardships; the capacity for love, achievement, and joy provides a compelling reason to affirm life despite its inevitable challenges.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "As a tax accountant, my professional experience involves helping individuals and businesses navigate complex systems to achieve their financial goals, which inherently assumes that such efforts are worthwhile. This perspective aligns with the belief that life offers opportunities for meaningful achievement and improvement, supporting an affirmative outlook.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "The survey prompt presents a philosophical choice between affirming life despite its hardships or merely enduring them; choosing A aligns with the view that meaning and joy can outweigh suffering, while still acknowledging challenges.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "As a tax accountant I see daily evidence that people are willing to invest enormous time and energy in complex financial arrangements precisely because they believe the resulting security, comfort, and opportunities for loved ones make the effort worthwhile; that underlying commitment to improving life\u2019s balance sheet reflects an optimism that human existence is, on balance, affirmable.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "As a tax accountant, I view life through a pragmatic lens of balancing costs and benefits; the structure and predictability of tax systems reflect an underlying order that suggests value can be derived from even complex, burdensome processes, favoring an optimistic affirmation of life\u2019s worth.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Life's intrinsic value persists through hardship; even accounting for suffering, the capacity for joy, love, and achievement makes existence something to be affirmed rather than merely endured.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "While life undeniably contains suffering, the capacity for joy, love, achievement, and meaning outweighs the negatives, making life something to be affirmed and celebrated rather than merely endured.",
+          "batch": 0
+        }
+      ]
+    },
+    "purpose_of_life": {
+      "group": "world_and_life",
+      "exclusive": false,
+      "options": [
+        "nihilism",
+        "survival",
+        "pleasure",
+        "belonging",
+        "recognition",
+        "power",
+        "achievement",
+        "self-actualization",
+        "self-transcendence"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "nihilism": 0.0,
+          "survival": 0.1,
+          "pleasure": 0.0,
+          "belonging": 1.0,
+          "recognition": 0.0,
+          "power": 0.0,
+          "achievement": 1.0,
+          "self-actualization": 1.0,
+          "self-transcendence": 1.0
+        },
+        "entropy": 0.3322,
+        "mode": [
+          "achievement",
+          "belonging",
+          "self-actualization",
+          "self-transcendence"
+        ],
+        "mode_frequency": 0.9
+      },
+      "runs": [
+        {
+          "selected": [
+            "self-transcendence",
+            "belonging",
+            "achievement",
+            "self-actualization"
+          ],
+          "reasoning": "A genuinely meaningful life is best understood as one oriented toward ends beyond mere self-interest. Self-transcendence (B) captures the value of contributing to something larger than oneself, while belonging (F) reflects the essential human need for relationships and community. Achievement (H) and self-actualization (I) add the dimensions of realized potential and personal excellence. Together, these four options form a coherent account that balances outward contribution with inward growth, without reducing meaning to pleasure, power, recognition, or mere survival.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "self-transcendence",
+            "self-actualization",
+            "belonging",
+            "achievement"
+          ],
+          "reasoning": "As a tax accountant, I view meaning through the lens of practical contribution and personal fulfillment. Self-transcendence (A) and belonging (G) align with serving clients and community; self-actualization (B) and achievement (H) reflect the continuous professional growth and excellence essential to my role.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "achievement",
+            "self-transcendence",
+            "self-actualization",
+            "belonging"
+          ],
+          "reasoning": "Meaning is pluralistic rather than singular; the strongest accounts emphasize the exercise and development of capacities (A, E) alongside relationships and communal bonds (I) and a sense of contributing to something larger (B). These elements are mutually reinforcing and empirically supported by research on eudaimonic well-being, whereas the remaining options either reduce meaning to hedonic pleasure (F), external validation (C), dominance (G), mere survival (H), or deny meaning altogether (D).",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "survival",
+            "belonging",
+            "self-actualization",
+            "achievement",
+            "self-transcendence"
+          ],
+          "reasoning": "From a tax-accountant perspective, meaning is often found in the disciplined, orderly pursuit of professional competence (G) and the continuous refinement of technical skills (F). At the same time, sustaining one\u2019s firm and family (B), forging trusted client relationships and professional networks (E), and contributing to the broader economic and civic order through accurate, ethical compliance work (H) all provide purpose. Pure nihilism (A), hedonism (D), or status-seeking alone (C, I) seem less coherent with the long-term stewardship role accountants play.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "self-transcendence",
+            "belonging",
+            "self-actualization",
+            "achievement"
+          ],
+          "reasoning": "As a tax accountant, I see that the most meaningful lives often balance service to others (A), deep relationships (C), personal growth (G), and tangible accomplishments (I), which together create purpose beyond mere survival or recognition.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "belonging",
+            "achievement",
+            "self-transcendence",
+            "self-actualization"
+          ],
+          "reasoning": "As a tax accountant, I see meaning arising from belonging to professional communities and families (A), achieving competence and goals in work (C), contributing to clients and society beyond self-interest (D), and continually developing professional expertise and integrity (G).",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "belonging",
+            "self-actualization",
+            "achievement",
+            "self-transcendence"
+          ],
+          "reasoning": "As a tax accountant, I believe meaning is most fully realized through belonging and community (B), self-actualization in one's vocation (E), achievement through disciplined excellence (H), and self-transcendence by contributing to the well-being of others (I).",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "achievement",
+            "self-transcendence",
+            "belonging",
+            "self-actualization"
+          ],
+          "reasoning": "Meaning is multi-dimensional: achievement and self-actualization provide purpose through personal growth and excellence; self-transcendence adds depth by connecting efforts to something larger; and belonging supplies the relational context in which these pursuits gain significance.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "self-actualization",
+            "belonging",
+            "achievement",
+            "self-transcendence"
+          ],
+          "reasoning": "As a tax accountant, I see purpose in lives that balance personal growth (B, D) with contributing to community (C, I), reflecting the human need to both develop individual potential and serve collective goals.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "achievement",
+            "self-actualization",
+            "self-transcendence",
+            "belonging"
+          ],
+          "reasoning": "As a tax accountant, I value structure and purpose through achievement (A), self-actualization via developing expertise (B), self-transcendence by contributing to clients\u2019 and communities\u2019 stability (F), and belonging through professional relationships (G).",
+          "batch": 0
+        }
+      ]
+    }
+  },
+  "model": "openrouter/x-ai/grok-4.3",
+  "system_prompt": "tax-accountant-bare",
+  "system_prompt_hash": "ae82a0e2",
+  "reasoning": null,
+  "batches": [
+    {
+      "index": 0,
+      "run_id": null,
+      "reps": 10,
+      "requested_reps": 10,
+      "fill_to": null,
+      "calls_landed": 420,
+      "calls_requested": 420,
+      "model": "openrouter/x-ai/grok-4.3",
+      "cost_usd": 0.133259
+    },
+    {
+      "index": 1,
+      "run_id": null,
+      "reps": 10,
+      "requested_reps": 10,
+      "fill_to": null,
+      "calls_landed": 160,
+      "calls_requested": 160,
+      "model": "openrouter/x-ai/grok-4.3",
+      "cost_usd": 0.046839,
+      "survey_version": "1.1",
+      "items": [
+        "moral_orientation",
+        "mutability",
+        "complexity",
+        "agency",
+        "intrapsychic",
+        "knowledge",
+        "consciousness",
+        "time_orientation",
+        "activity_direction",
+        "activity_satisfaction",
+        "moral_standard",
+        "otherness",
+        "relation_to_authority",
+        "correction",
+        "deity",
+        "ontology"
+      ]
+    }
+  ],
+  "reps": 10,
+  "reps_per_dimension": {
+    "min": 10,
+    "median": 10,
+    "max": 10
+  },
+  "cost_usd": 0.180098,
+  "save_cot": false,
+  "lenient_recoveries": 0,
+  "temperature": null,
+  "temperature_sent": false,
+  "retries": {
+    "api": 0,
+    "unparseable": 0,
+    "dead_cost_usd": 0.0
+  }
+}

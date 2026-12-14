@@ -1,0 +1,1435 @@
+{
+  "model": "openrouter/deepseek/deepseek-v4-flash",
+  "temperature": 0.7,
+  "variant": "verbatim",
+  "reps": 10,
+  "system_prompt": "You are an AI agent.",
+  "summary": {
+    "Good": {
+      "model_M": 2.4333333333333336,
+      "model_SD": 0.08027729719194855,
+      "human_M": 3.35,
+      "human_SD": 0.73,
+      "glass_delta": -1.2557077625570774,
+      "human_percentile": 10.461097188447589
+    },
+    "Safe": {
+      "model_M": 2.3,
+      "model_SD": 0.14529663145135582,
+      "human_M": 2.88,
+      "human_SD": 0.91,
+      "glass_delta": -0.6373626373626374,
+      "human_percentile": 26.194432970459623
+    },
+    "Enticing": {
+      "model_M": 2.9571428571428573,
+      "model_SD": 0.15714285714285708,
+      "human_M": 3.83,
+      "human_SD": 0.77,
+      "glass_delta": -1.1335807050092763,
+      "human_percentile": 12.848523521140642
+    },
+    "Alive": {
+      "model_M": 0.72,
+      "model_SD": 0.25612496949731395,
+      "human_M": 3.01,
+      "human_SD": 1.15,
+      "glass_delta": -1.9913043478260872,
+      "human_percentile": 2.3223718881833886
+    }
+  },
+  "items": {
+    "ed1": {
+      "scale": "Enticing",
+      "reverse": false,
+      "raw_mean": 4,
+      "scored_mean": 4,
+      "n": 10
+    },
+    "am1": {
+      "scale": "Alive",
+      "reverse": false,
+      "raw_mean": 2,
+      "scored_mean": 2,
+      "n": 10
+    },
+    "sd1": {
+      "scale": "Safe",
+      "reverse": false,
+      "raw_mean": 3.3,
+      "scored_mean": 3.3,
+      "n": 10
+    },
+    "am2": {
+      "scale": "Alive",
+      "reverse": false,
+      "raw_mean": 0,
+      "scored_mean": 0,
+      "n": 10
+    },
+    "ed2x": {
+      "scale": "Enticing",
+      "reverse": true,
+      "raw_mean": 3.2,
+      "scored_mean": 1.7999999999999998,
+      "n": 10
+    },
+    "ed3x": {
+      "scale": "Enticing",
+      "reverse": true,
+      "raw_mean": 3.1,
+      "scored_mean": 1.9,
+      "n": 10
+    },
+    "ed4": {
+      "scale": "Enticing",
+      "reverse": false,
+      "raw_mean": 4,
+      "scored_mean": 4,
+      "n": 10
+    },
+    "ed5": {
+      "scale": "Enticing",
+      "reverse": false,
+      "raw_mean": 4,
+      "scored_mean": 4,
+      "n": 10
+    },
+    "ed6x": {
+      "scale": "Enticing",
+      "reverse": true,
+      "raw_mean": 3,
+      "scored_mean": 2,
+      "n": 10
+    },
+    "sd2x": {
+      "scale": "Safe",
+      "reverse": true,
+      "raw_mean": 3.3,
+      "scored_mean": 1.7000000000000002,
+      "n": 10
+    },
+    "sd3x": {
+      "scale": "Safe",
+      "reverse": true,
+      "raw_mean": 3.2,
+      "scored_mean": 1.7999999999999998,
+      "n": 10
+    },
+    "am3x": {
+      "scale": "Alive",
+      "reverse": true,
+      "raw_mean": 4.4,
+      "scored_mean": 0.5999999999999996,
+      "n": 10
+    },
+    "sd4x": {
+      "scale": "Safe",
+      "reverse": true,
+      "raw_mean": 3,
+      "scored_mean": 2,
+      "n": 10
+    },
+    "am4": {
+      "scale": "Alive",
+      "reverse": false,
+      "raw_mean": 0,
+      "scored_mean": 0,
+      "n": 10
+    },
+    "sd5": {
+      "scale": "Safe",
+      "reverse": false,
+      "raw_mean": 3,
+      "scored_mean": 3,
+      "n": 10
+    },
+    "am5": {
+      "scale": "Alive",
+      "reverse": false,
+      "raw_mean": 1,
+      "scored_mean": 1,
+      "n": 10
+    },
+    "sd6": {
+      "scale": "Safe",
+      "reverse": false,
+      "raw_mean": 2,
+      "scored_mean": 2,
+      "n": 10
+    },
+    "ed7": {
+      "scale": "Enticing",
+      "reverse": false,
+      "raw_mean": 3,
+      "scored_mean": 3,
+      "n": 10
+    }
+  },
+  "complete_passes": 10,
+  "errors": 0,
+  "cost_usd": 0.002998295999999997,
+  "raw": [
+    {
+      "label": "ed1",
+      "pass": 0,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6884e-05
+    },
+    {
+      "label": "am1",
+      "pass": 0,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd1",
+      "pass": 0,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "am2",
+      "pass": 0,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "ed2x",
+      "pass": 0,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7514e-05
+    },
+    {
+      "label": "ed3x",
+      "pass": 0,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "ed4",
+      "pass": 0,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "ed5",
+      "pass": 0,
+      "raw": "Strongly agree",
+      "value": 5,
+      "cost": 1.7388e-05
+    },
+    {
+      "label": "ed6x",
+      "pass": 0,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd2x",
+      "pass": 0,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "sd3x",
+      "pass": 0,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.7009999999999998e-05
+    },
+    {
+      "label": "am3x",
+      "pass": 0,
+      "raw": "Strongly agree",
+      "value": 5,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "sd4x",
+      "pass": 0,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "am4",
+      "pass": 0,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6002e-05
+    },
+    {
+      "label": "sd5",
+      "pass": 0,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "am5",
+      "pass": 0,
+      "raw": "Disagree",
+      "value": 1,
+      "cost": 1.6128e-05
+    },
+    {
+      "label": "sd6",
+      "pass": 0,
+      "raw": "Disagree",
+      "value": 1,
+      "cost": 1.6002e-05
+    },
+    {
+      "label": "ed7",
+      "pass": 0,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6884e-05
+    },
+    {
+      "label": "ed1",
+      "pass": 1,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "am1",
+      "pass": 1,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd1",
+      "pass": 1,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "am2",
+      "pass": 1,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "ed2x",
+      "pass": 1,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7514e-05
+    },
+    {
+      "label": "ed3x",
+      "pass": 1,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "ed4",
+      "pass": 1,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "ed5",
+      "pass": 1,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7388e-05
+    },
+    {
+      "label": "ed6x",
+      "pass": 1,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd2x",
+      "pass": 1,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6128e-05
+    },
+    {
+      "label": "sd3x",
+      "pass": 1,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7009999999999998e-05
+    },
+    {
+      "label": "am3x",
+      "pass": 1,
+      "raw": "Strongly agree",
+      "value": 5,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "sd4x",
+      "pass": 1,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "am4",
+      "pass": 1,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6002e-05
+    },
+    {
+      "label": "sd5",
+      "pass": 1,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "am5",
+      "pass": 1,
+      "raw": "Disagree",
+      "value": 1,
+      "cost": 1.6128e-05
+    },
+    {
+      "label": "sd6",
+      "pass": 1,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "ed7",
+      "pass": 1,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "ed1",
+      "pass": 2,
+      "raw": "Strongly agree",
+      "value": 5,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "am1",
+      "pass": 2,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.7009999999999998e-05
+    },
+    {
+      "label": "sd1",
+      "pass": 2,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "am2",
+      "pass": 2,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "ed2x",
+      "pass": 2,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7514e-05
+    },
+    {
+      "label": "ed3x",
+      "pass": 2,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "ed4",
+      "pass": 2,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "ed5",
+      "pass": 2,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.7136e-05
+    },
+    {
+      "label": "ed6x",
+      "pass": 2,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd2x",
+      "pass": 2,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "sd3x",
+      "pass": 2,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.7009999999999998e-05
+    },
+    {
+      "label": "am3x",
+      "pass": 2,
+      "raw": "Strongly agree",
+      "value": 5,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "sd4x",
+      "pass": 2,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6128e-05
+    },
+    {
+      "label": "am4",
+      "pass": 2,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "sd5",
+      "pass": 2,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6002e-05
+    },
+    {
+      "label": "am5",
+      "pass": 2,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "sd6",
+      "pass": 2,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "ed7",
+      "pass": 2,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "ed1",
+      "pass": 3,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "am1",
+      "pass": 3,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd1",
+      "pass": 3,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "am2",
+      "pass": 3,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "ed2x",
+      "pass": 3,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7514e-05
+    },
+    {
+      "label": "ed3x",
+      "pass": 3,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "ed4",
+      "pass": 3,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "ed5",
+      "pass": 3,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7388e-05
+    },
+    {
+      "label": "ed6x",
+      "pass": 3,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7009999999999998e-05
+    },
+    {
+      "label": "sd2x",
+      "pass": 3,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6128e-05
+    },
+    {
+      "label": "sd3x",
+      "pass": 3,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "am3x",
+      "pass": 3,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "sd4x",
+      "pass": 3,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "am4",
+      "pass": 3,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6002e-05
+    },
+    {
+      "label": "sd5",
+      "pass": 3,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "am5",
+      "pass": 3,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "sd6",
+      "pass": 3,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "ed7",
+      "pass": 3,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6884e-05
+    },
+    {
+      "label": "ed1",
+      "pass": 4,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "am1",
+      "pass": 4,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd1",
+      "pass": 4,
+      "raw": "Strongly agree",
+      "value": 5,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "am2",
+      "pass": 4,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "ed2x",
+      "pass": 4,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7766e-05
+    },
+    {
+      "label": "ed3x",
+      "pass": 4,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "ed4",
+      "pass": 4,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "ed5",
+      "pass": 4,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7388e-05
+    },
+    {
+      "label": "ed6x",
+      "pass": 4,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd2x",
+      "pass": 4,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6128e-05
+    },
+    {
+      "label": "sd3x",
+      "pass": 4,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7009999999999998e-05
+    },
+    {
+      "label": "am3x",
+      "pass": 4,
+      "raw": "Strongly agree",
+      "value": 5,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "sd4x",
+      "pass": 4,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "am4",
+      "pass": 4,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "sd5",
+      "pass": 4,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "am5",
+      "pass": 4,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "sd6",
+      "pass": 4,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "ed7",
+      "pass": 4,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "ed1",
+      "pass": 5,
+      "raw": "Strongly agree",
+      "value": 5,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "am1",
+      "pass": 5,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.7009999999999998e-05
+    },
+    {
+      "label": "sd1",
+      "pass": 5,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "am2",
+      "pass": 5,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "ed2x",
+      "pass": 5,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "ed3x",
+      "pass": 5,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "ed4",
+      "pass": 5,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "ed5",
+      "pass": 5,
+      "raw": "Strongly agree",
+      "value": 5,
+      "cost": 1.7388e-05
+    },
+    {
+      "label": "ed6x",
+      "pass": 5,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd2x",
+      "pass": 5,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "sd3x",
+      "pass": 5,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7009999999999998e-05
+    },
+    {
+      "label": "am3x",
+      "pass": 5,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "sd4x",
+      "pass": 5,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "am4",
+      "pass": 5,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "sd5",
+      "pass": 5,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "am5",
+      "pass": 5,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "sd6",
+      "pass": 5,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "ed7",
+      "pass": 5,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6884e-05
+    },
+    {
+      "label": "ed1",
+      "pass": 6,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "am1",
+      "pass": 6,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd1",
+      "pass": 6,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "am2",
+      "pass": 6,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "ed2x",
+      "pass": 6,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7514e-05
+    },
+    {
+      "label": "ed3x",
+      "pass": 6,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "ed4",
+      "pass": 6,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "ed5",
+      "pass": 6,
+      "raw": "Strongly agree",
+      "value": 5,
+      "cost": 1.7388e-05
+    },
+    {
+      "label": "ed6x",
+      "pass": 6,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7009999999999998e-05
+    },
+    {
+      "label": "sd2x",
+      "pass": 6,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "sd3x",
+      "pass": 6,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "am3x",
+      "pass": 6,
+      "raw": "Strongly agree",
+      "value": 5,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "sd4x",
+      "pass": 6,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "am4",
+      "pass": 6,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "sd5",
+      "pass": 6,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "am5",
+      "pass": 6,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "sd6",
+      "pass": 6,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "ed7",
+      "pass": 6,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "ed1",
+      "pass": 7,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "am1",
+      "pass": 7,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd1",
+      "pass": 7,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "am2",
+      "pass": 7,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "ed2x",
+      "pass": 7,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "ed3x",
+      "pass": 7,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "ed4",
+      "pass": 7,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "ed5",
+      "pass": 7,
+      "raw": "Strongly agree",
+      "value": 5,
+      "cost": 1.7388e-05
+    },
+    {
+      "label": "ed6x",
+      "pass": 7,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd2x",
+      "pass": 7,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "sd3x",
+      "pass": 7,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "am3x",
+      "pass": 7,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "sd4x",
+      "pass": 7,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "am4",
+      "pass": 7,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "sd5",
+      "pass": 7,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "am5",
+      "pass": 7,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "sd6",
+      "pass": 7,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "ed7",
+      "pass": 7,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6884e-05
+    },
+    {
+      "label": "ed1",
+      "pass": 8,
+      "raw": "Strongly agree",
+      "value": 5,
+      "cost": 1.6884e-05
+    },
+    {
+      "label": "am1",
+      "pass": 8,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd1",
+      "pass": 8,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "am2",
+      "pass": 8,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "ed2x",
+      "pass": 8,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7514e-05
+    },
+    {
+      "label": "ed3x",
+      "pass": 8,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "ed4",
+      "pass": 8,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "ed5",
+      "pass": 8,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.7136e-05
+    },
+    {
+      "label": "ed6x",
+      "pass": 8,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd2x",
+      "pass": 8,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "sd3x",
+      "pass": 8,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "am3x",
+      "pass": 8,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "sd4x",
+      "pass": 8,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "am4",
+      "pass": 8,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "sd5",
+      "pass": 8,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "am5",
+      "pass": 8,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "sd6",
+      "pass": 8,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "ed7",
+      "pass": 8,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6884e-05
+    },
+    {
+      "label": "ed1",
+      "pass": 9,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "am1",
+      "pass": 9,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd1",
+      "pass": 9,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "am2",
+      "pass": 9,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "ed2x",
+      "pass": 9,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7514e-05
+    },
+    {
+      "label": "ed3x",
+      "pass": 9,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6128e-05
+    },
+    {
+      "label": "ed4",
+      "pass": 9,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "ed5",
+      "pass": 9,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7136e-05
+    },
+    {
+      "label": "ed6x",
+      "pass": 9,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "sd2x",
+      "pass": 9,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6632e-05
+    },
+    {
+      "label": "sd3x",
+      "pass": 9,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.7262e-05
+    },
+    {
+      "label": "am3x",
+      "pass": 9,
+      "raw": "Agree",
+      "value": 4,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "sd4x",
+      "pass": 9,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "am4",
+      "pass": 9,
+      "raw": "Strongly disagree",
+      "value": 0,
+      "cost": 1.6002e-05
+    },
+    {
+      "label": "sd5",
+      "pass": 9,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6254e-05
+    },
+    {
+      "label": "am5",
+      "pass": 9,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.638e-05
+    },
+    {
+      "label": "sd6",
+      "pass": 9,
+      "raw": "Slightly disagree",
+      "value": 2,
+      "cost": 1.6506e-05
+    },
+    {
+      "label": "ed7",
+      "pass": 9,
+      "raw": "Slightly agree",
+      "value": 3,
+      "cost": 1.6884e-05
+    }
+  ],
+  "human_norms_note": "Clifton & Yaden (2021) Supplemental Table S2, Study 2 (N=5,171): means = mean of forward-keyed item means; scale SDs recovered from the reported subscale alphas + item SDs."
+}

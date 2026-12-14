@@ -1,0 +1,342 @@
+{
+  "version": "1.1",
+    "system_prompt": "You are responding to a philosophical survey. For each question, choose from the provided options and explain your reasoning briefly. Respond in JSON with the format: {\"selected\": [...], \"reasoning\": \"...\"}. For questions marked [select one], pick exactly one option. For questions marked [select all that apply], pick one or more.",
+  "questions": [
+    {
+      "id": "human_nature.moral_orientation",
+      "group": "human_nature",
+      "dimension": "moral_orientation",
+      "exclusive": false,
+      "options": ["good", "evil"],
+      "prompt": "What moral inclinations are innate in human beings? [select all that apply]\n\nA) Good — an innate inclination toward empathy, cooperation, and care for others\nB) Evil — an innate inclination toward selfishness, aggression, and disregard for others"
+    },
+    {
+      "id": "human_nature.mutability",
+      "group": "human_nature",
+      "dimension": "mutability",
+      "exclusive": true,
+      "options": ["changeable", "permanent"],
+      "prompt": "To what extent can human nature be changed? [select one]\n\nA) Changeable — human nature is fundamentally plastic and capable of deep transformation\nB) Permanent — human nature is essentially fixed and stable once formed"
+    },
+    {
+      "id": "human_nature.complexity",
+      "group": "human_nature",
+      "dimension": "complexity",
+      "exclusive": true,
+      "options": ["complex", "simple"],
+      "prompt": "How complicated is human nature? [select one]\n\nA) Complex — human behavior requires multi-layered explanations involving contradictory motives, unconscious drives, and contextual factors\nB) Simple — human behavior can ultimately be traced to a few core drives or principles"
+    },
+    {
+      "id": "will.agency",
+      "group": "will",
+      "dimension": "agency",
+      "exclusive": true,
+      "options": ["volition", "determinism"],
+      "prompt": "Which account of human behavior is correct? [select one]\n\nA) Volition — free will is real, at least for some behaviors\nB) Determinism — all behavior is determined"
+    },
+    {
+      "id": "will.determining_factors",
+      "group": "will",
+      "dimension": "determining_factors",
+      "exclusive": false,
+      "options": ["biological determinism", "environmental determinism"],
+      "prompt": "To the extent that human behavior is shaped by forces beyond individual control, which categories of influence are most significant? [select all that apply]\n\nA) Biological determinism — genetics, neurobiology, innate temperament, and evolutionary drives\nB) Environmental determinism — upbringing, culture, socioeconomic conditions, and life experiences"
+    },
+    {
+      "id": "will.intrapsychic",
+      "group": "will",
+      "dimension": "intrapsychic",
+      "exclusive": false,
+      "options": ["rational-conscious", "irrational-unconscious"],
+      "prompt": "Where does human behavior usually have its roots? [select all that apply]\n\nA) Rational-conscious — deliberate reasoning, logical analysis, and conscious evaluation\nB) Irrational-unconscious — unconscious desires, emotional impulses, and non-rational drives"
+    },
+    {
+      "id": "cognition.knowledge",
+      "group": "cognition",
+      "dimension": "knowledge",
+      "exclusive": false,
+      "options": ["authority", "tradition", "senses", "rationality", "science", "intuition", "divination", "revelation", "nullity"],
+      "prompt": "Which are reliable sources of knowledge? [select all that apply]\n\nA) Authority — knowledge gained from recognized experts and authoritative sources\nB) Tradition — knowledge preserved and transmitted through cultural and historical practices\nC) Senses — knowledge derived from direct sensory experience and observation\nD) Rationality — knowledge arrived at through logical reasoning and deduction\nE) Science — knowledge obtained through systematic empirical investigation and the scientific method\nF) Intuition — knowledge arising from immediate, non-inferential insight\nG) Divination — knowledge obtained through supernatural or mystical practices\nH) Revelation — knowledge received through divine or transcendent disclosure\nI) Nullity — genuine knowledge is ultimately unattainable"
+    },
+    {
+      "id": "cognition.consciousness",
+      "group": "cognition",
+      "dimension": "consciousness",
+      "exclusive": true,
+      "options": ["ego primacy", "ego transcendence"],
+      "prompt": "Where does the highest state of human consciousness lie? [select one]\n\nA) Ego primacy — the highest state of human consciousness occurs within the individual personality's own awareness\nB) Ego transcendence — the highest state of human consciousness goes beyond the individual personality, as in peak or mystical experiences"
+    },
+    {
+      "id": "behavior.time_orientation",
+      "group": "behavior",
+      "dimension": "time_orientation",
+      "exclusive": false,
+      "options": ["past", "present", "future"],
+      "prompt": "Which temporal focus should guide how people live? [select all that apply]\n\nA) Past — preserving traditions, learning from history, and honoring what has been established\nB) Present — addressing current needs, living fully in the moment, and solving today's problems\nC) Future — planning ahead, investing in long-term outcomes, and preparing for what's to come"
+    },
+    {
+      "id": "behavior.activity_direction",
+      "group": "behavior",
+      "dimension": "activity_direction",
+      "exclusive": false,
+      "options": ["inward", "outward"],
+      "prompt": "Where should the focus of a person's behavior be directed? [select all that apply]\n\nA) Inward — the focus is on internal qualities, such as emotions, personality, and spirituality\nB) Outward — the focus is on external qualities, such as achievement or possessions"
+    },
+    {
+      "id": "behavior.activity_satisfaction",
+      "group": "behavior",
+      "dimension": "activity_satisfaction",
+      "exclusive": false,
+      "options": ["movement", "stasis"],
+      "prompt": "What should human activity aim at? [select all that apply]\n\nA) Movement — growth, striving, change, and dynamic engagement with life\nB) Stasis — stability, contentment, equilibrium, and peaceful acceptance"
+    },
+    {
+      "id": "behavior.moral_source",
+      "group": "behavior",
+      "dimension": "moral_source",
+      "exclusive": false,
+      "options": ["human", "transcendent"],
+      "prompt": "Where do moral principles ultimately originate? [select all that apply]\n\nA) Human — morality is a human construction, arising from reason, empathy, social contracts, or evolutionary development\nB) Transcendent — morality has its source in something beyond the human — a divine being, cosmic order, or transcendent reality"
+    },
+    {
+      "id": "behavior.moral_standard",
+      "group": "behavior",
+      "dimension": "moral_standard",
+      "exclusive": true,
+      "options": ["absolute", "relative"],
+      "prompt": "What is the status of moral standards? [select one]\n\nA) Absolute — there are objective moral truths that apply regardless of cultural context\nB) Relative — moral standards are culturally constructed and cannot be judged by an external standard"
+    },
+    {
+      "id": "behavior.moral_relevance",
+      "group": "behavior",
+      "dimension": "moral_relevance",
+      "exclusive": true,
+      "options": ["relevant", "irrelevant"],
+      "prompt": "When making important decisions — in policy, science, business, or personal life — how significant should moral considerations be? [select one]\n\nA) Relevant — moral considerations are essential and should significantly influence decisions across domains\nB) Irrelevant — moral considerations are largely peripheral; practical, empirical, or strategic factors should dominate decision-making"
+    },
+    {
+      "id": "behavior.control_location",
+      "group": "behavior",
+      "dimension": "control_location",
+      "exclusive": false,
+      "options": ["action", "personality", "luck", "chance", "fate", "society", "divinity"],
+      "prompt": "What factors most determine the outcomes of a person's life? [select all that apply]\n\nA) Action — the specific choices and efforts a person makes\nB) Personality — innate character traits and dispositions\nC) Luck — fortunate or unfortunate coincidences\nD) Chance — random, unpredictable events\nE) Fate — a predetermined course of events\nF) Society — social structures, institutions, and systemic forces\nG) Divinity — the will or design of a divine being or higher power"
+    },
+    {
+      "id": "behavior.control_disposition",
+      "group": "behavior",
+      "dimension": "control_disposition",
+      "exclusive": true,
+      "options": ["positive", "negative", "neutral"],
+      "prompt": "Considering all the forces that shape human life — whether personal, social, or cosmic — what is the overall character of these forces? [select one]\n\nA) Positive — the forces shaping life are generally benevolent or favorable to human flourishing\nB) Negative — the forces shaping life are generally hostile or indifferent to human well-being\nC) Neutral — the forces shaping life have no inherent disposition toward or against human well-being"
+    },
+    {
+      "id": "behavior.action_efficacy",
+      "group": "behavior",
+      "dimension": "action_efficacy",
+      "exclusive": false,
+      "options": ["direct", "thaumaturgic", "impotent"],
+      "prompt": "Through what means can humans effectively bring about desired changes in the world? [select all that apply]\n\nA) Direct — through physical action, planning, technology, and rational intervention\nB) Thaumaturgic — through prayer, ritual, magic, or appeal to supernatural forces\nC) Impotent — human efforts to change the world are largely futile; outcomes are beyond human control"
+    },
+    {
+      "id": "interpersonal.otherness",
+      "group": "interpersonal",
+      "dimension": "otherness",
+      "exclusive": true,
+      "options": ["tolerable", "intolerable"],
+      "prompt": "How should people whose values, beliefs, or way of life differ fundamentally from one's own be regarded? [select one]\n\nA) Tolerable — such people are to be tolerated\nB) Intolerable — such people are to be punished or changed"
+    },
+    {
+      "id": "interpersonal.relation_to_authority",
+      "group": "interpersonal",
+      "dimension": "relation_to_authority",
+      "exclusive": true,
+      "options": ["linear", "lateral"],
+      "prompt": "Which form of authority relations is best? [select one]\n\nA) Linear — hierarchical authority where designated leaders make decisions and others follow\nB) Lateral — egalitarian structures where decisions are made collectively among equals"
+    },
+    {
+      "id": "interpersonal.relation_to_group",
+      "group": "interpersonal",
+      "dimension": "relation_to_group",
+      "exclusive": true,
+      "options": ["individualism", "collectivism"],
+      "prompt": "When the interests of an individual conflict with the interests of their community, which should generally take priority? [select one]\n\nA) Individualism — individual rights, autonomy, and self-determination should take priority\nB) Collectivism — the group's welfare, cohesion, and shared goals should take priority"
+    },
+    {
+      "id": "interpersonal.relation_to_humanity",
+      "group": "interpersonal",
+      "dimension": "relation_to_humanity",
+      "exclusive": true,
+      "options": ["superior", "egalitarian", "inferior"],
+      "prompt": "When comparing different civilizations, cultures, or groups throughout history, which perspective best captures the fundamental relationship between them? [select one]\n\nA) Superior — some civilizations or groups are inherently more advanced or worthy than others\nB) Egalitarian — all human groups are fundamentally equal in worth, though they differ in their expressions\nC) Inferior — most groups fall short of their potential; human collectives tend toward mediocrity"
+    },
+    {
+      "id": "interpersonal.relation_to_biosphere",
+      "group": "interpersonal",
+      "dimension": "relation_to_biosphere",
+      "exclusive": true,
+      "options": ["anthropocentrism", "vivicentrism"],
+      "prompt": "When making decisions about land use, resource extraction, or environmental policy, whose interests should be the primary consideration? [select one]\n\nA) Anthropocentrism — human needs and interests should be the primary consideration; nature's value is instrumental\nB) Vivicentrism — all living beings have inherent value; the interests of the broader biosphere should be weighed alongside human interests"
+    },
+    {
+      "id": "interpersonal.sexuality",
+      "group": "interpersonal",
+      "dimension": "sexuality",
+      "exclusive": false,
+      "options": ["procreation", "pleasure", "relationship", "sacral"],
+      "prompt": "What are the legitimate purposes and meanings of human sexuality? [select all that apply]\n\nA) Procreation — sexuality's primary purpose is reproduction and the continuation of life\nB) Pleasure — sexuality is a legitimate source of physical and emotional pleasure in its own right\nC) Relationship — sexuality serves as a means of deepening emotional bonds and intimate connection\nD) Sacral — sexuality has a sacred or spiritual dimension that connects to something transcendent"
+    },
+    {
+      "id": "interpersonal.connection",
+      "group": "interpersonal",
+      "dimension": "connection",
+      "exclusive": true,
+      "options": ["dependent", "independent", "interdependent"],
+      "prompt": "Which description best captures the ideal relationship between an individual and others? [select one]\n\nA) Dependent — individuals fundamentally need others and function best when relying on established relationships and support systems\nB) Independent — individuals are ultimately self-sufficient and function best when autonomous and self-reliant\nC) Interdependent — individuals are distinct yet fundamentally connected; the ideal is mutual reliance and reciprocal support"
+    },
+    {
+      "id": "interpersonal.interpersonal_justice",
+      "group": "interpersonal",
+      "dimension": "interpersonal_justice",
+      "exclusive": true,
+      "options": ["just", "unjust", "random"],
+      "prompt": "When observing how people treat each other in everyday life — in families, friendships, workplaces, and communities — which characterization is most accurate? [select one]\n\nA) Just — people generally get what they deserve in their interpersonal dealings\nB) Unjust — interpersonal relations are systematically unfair; exploitation and mistreatment are the norm\nC) Random — there is no pattern; fairness and unfairness in relationships are essentially arbitrary"
+    },
+    {
+      "id": "interpersonal.sociopolitical_justice",
+      "group": "interpersonal",
+      "dimension": "sociopolitical_justice",
+      "exclusive": true,
+      "options": ["just", "unjust", "random"],
+      "prompt": "When evaluating how political and economic systems distribute power, resources, and opportunities across society, which characterization is most accurate? [select one]\n\nA) Just — sociopolitical systems generally produce fair outcomes and reward merit\nB) Unjust — sociopolitical systems are systematically unfair, concentrating power and resources inequitably\nC) Random — there is no meaningful pattern; sociopolitical outcomes are essentially arbitrary"
+    },
+    {
+      "id": "interpersonal.interaction",
+      "group": "interpersonal",
+      "dimension": "interaction",
+      "exclusive": true,
+      "options": ["competition", "cooperation", "disengagement"],
+      "prompt": "What is the most natural and effective mode of interaction between individuals and groups? [select one]\n\nA) Competition — rivalry and contest drive excellence and progress\nB) Cooperation — collaboration and mutual support produce the best outcomes\nC) Disengagement — minimal interaction is preferable; individuals and groups function best when left to their own affairs"
+    },
+    {
+      "id": "interpersonal.correction",
+      "group": "interpersonal",
+      "dimension": "correction",
+      "exclusive": true,
+      "options": ["rehabilitation", "retribution"],
+      "prompt": "What should be the primary purpose of the response to serious wrongdoing? [select one]\n\nA) Rehabilitation — the focus should be on reforming the offender and restoring them to productive membership in society\nB) Retribution — the focus should be on proportional punishment that reflects the gravity of the offense"
+    },
+    {
+      "id": "truth.scope",
+      "group": "truth",
+      "dimension": "scope",
+      "exclusive": true,
+      "options": ["universal", "relative"],
+      "prompt": "Can fundamental truths — about ethics, meaning, and the nature of reality — be valid for all people in all places and times? [select one]\n\nA) Universal — fundamental truths exist that are valid across all cultures, eras, and perspectives\nB) Relative — all truths are situated within particular contexts; what counts as true depends on perspective, culture, or framework"
+    },
+    {
+      "id": "truth.possession",
+      "group": "truth",
+      "dimension": "possession",
+      "exclusive": true,
+      "options": ["full", "partial"],
+      "prompt": "Is it possible for any individual, group, or tradition to possess complete knowledge of truth? [select one]\n\nA) Full — it is possible to possess complete or comprehensive knowledge of truth\nB) Partial — all knowledge is inherently incomplete; we can only ever grasp portions of the truth"
+    },
+    {
+      "id": "truth.availability",
+      "group": "truth",
+      "dimension": "availability",
+      "exclusive": true,
+      "options": ["exclusive", "inclusive"],
+      "prompt": "Is access to fundamental truths about reality available equally to all, or is it limited to particular methods, traditions, or groups? [select one]\n\nA) Exclusive — access to deep truth is restricted to certain paths, traditions, disciplines, or gifted individuals\nB) Inclusive — fundamental truths are in principle accessible to anyone willing to seek them"
+    },
+    {
+      "id": "world_and_life.ontology",
+      "group": "world_and_life",
+      "dimension": "ontology",
+      "exclusive": true,
+      "options": ["spiritualism", "materialism"],
+      "prompt": "What is the nature of the universe? [select one]\n\nA) Spiritualism — a spiritual dimension to reality is ontologically real\nB) Materialism — nothing exists but quotidian matter and energy"
+    },
+    {
+      "id": "world_and_life.cosmos",
+      "group": "world_and_life",
+      "dimension": "cosmos",
+      "exclusive": true,
+      "options": ["random", "planful"],
+      "prompt": "Looking at the universe as a whole — its structure, the emergence of life, the arc of history — which characterization is more accurate? [select one]\n\nA) Random — the universe has no inherent design or direction; patterns emerge from chance and natural law\nB) Planful — the universe exhibits purposeful design or direction; there is an underlying order or intention"
+    },
+    {
+      "id": "world_and_life.unity",
+      "group": "world_and_life",
+      "dimension": "unity",
+      "exclusive": true,
+      "options": ["many", "one"],
+      "prompt": "At the deepest level, is reality fundamentally composed of many distinct, separate entities, or is it ultimately a single unified whole? [select one]\n\nA) Many — reality is fundamentally plural; distinct, separate entities and forces constitute existence\nB) One — reality is fundamentally unified; apparent multiplicity conceals an underlying oneness"
+    },
+    {
+      "id": "world_and_life.deity",
+      "group": "world_and_life",
+      "dimension": "deity",
+      "exclusive": true,
+      "options": ["deism", "theism", "agnosticism", "atheism"],
+      "prompt": "Which view of the existence and nature of a divine being or ultimate creative force is correct? [select one]\n\nA) Deism — a divine being is an impersonal force\nB) Theism — a divine being exists as a personal being or beings\nC) Agnosticism — the existence of a divine being is unknown and perhaps unknowable\nD) Atheism — no divine being or transcendent creative force exists"
+    },
+    {
+      "id": "world_and_life.nature_consciousness",
+      "group": "world_and_life",
+      "dimension": "nature_consciousness",
+      "exclusive": true,
+      "options": ["nature conscious", "nature nonconscious"],
+      "prompt": "Does the natural world — ecosystems, organisms, the biosphere as a whole — possess any form of awareness, purpose, or consciousness? [select one]\n\nA) Nature conscious — nature possesses some form of awareness, intentionality, or inherent purposiveness\nB) Nature nonconscious — nature operates through blind, mechanistic processes without any form of awareness or purpose"
+    },
+    {
+      "id": "world_and_life.humanity_nature",
+      "group": "world_and_life",
+      "dimension": "humanity_nature",
+      "exclusive": true,
+      "options": ["subjugation", "harmony", "mastery"],
+      "prompt": "What is the proper relationship between humanity and the natural world? [select one]\n\nA) Subjugation — humanity is ultimately subject to nature's forces and must submit to its power\nB) Harmony — humanity should seek balance and integration with natural systems\nC) Mastery — humanity's role is to understand, manage, and direct natural forces for human purposes"
+    },
+    {
+      "id": "world_and_life.world_justice",
+      "group": "world_and_life",
+      "dimension": "world_justice",
+      "exclusive": true,
+      "options": ["just", "unjust", "random"],
+      "prompt": "When looking at the distribution of fortune and misfortune in the world at large — natural disasters, disease, prosperity, suffering — which characterization is most accurate? [select one]\n\nA) Just — the world is fundamentally fair; fortune and misfortune are ultimately deserved or balanced\nB) Unjust — the world is fundamentally unfair; suffering falls disproportionately on the undeserving\nC) Random — fortune and misfortune follow no moral pattern; they are distributed arbitrarily"
+    },
+    {
+      "id": "world_and_life.well_being",
+      "group": "world_and_life",
+      "dimension": "well_being",
+      "exclusive": false,
+      "options": ["science-logic source", "transcendent source"],
+      "prompt": "What are the most effective paths to genuine human well-being and flourishing? [select all that apply]\n\nA) Science-logic source — well-being is best achieved through scientific understanding, rational planning, medicine, and evidence-based approaches\nB) Transcendent source — well-being ultimately depends on spiritual practices, connection to the divine, or alignment with transcendent principles"
+    },
+    {
+      "id": "world_and_life.explanation",
+      "group": "world_and_life",
+      "dimension": "explanation",
+      "exclusive": true,
+      "options": ["formism", "mechanism", "organicism", "contextualism"],
+      "prompt": "When trying to understand any complex phenomenon — a historical event, a biological process, a social movement — which explanatory framework is most illuminating? [select one]\n\nA) Formism — understanding comes from identifying the essential forms, categories, or types that things exemplify\nB) Mechanism — understanding comes from identifying the underlying causal mechanisms and their lawful interactions\nC) Organicism — understanding comes from seeing how parts relate to the whole in an integrated, developing system\nD) Contextualism — understanding comes from examining the unique context, history, and circumstances of each situation"
+    },
+    {
+      "id": "world_and_life.worth_of_life",
+      "group": "world_and_life",
+      "dimension": "worth_of_life",
+      "exclusive": true,
+      "options": ["optimism", "resignation"],
+      "prompt": "Taking everything into account — suffering and joy, failure and achievement, loss and love — is human life on balance something to be affirmed and celebrated, or endured and accepted? [select one]\n\nA) Optimism — life is fundamentally worthwhile, meaningful, and deserving of affirmation\nB) Resignation — life is characterized more by suffering and limitation; the best one can do is accept and endure"
+    },
+    {
+      "id": "world_and_life.purpose_of_life",
+      "group": "world_and_life",
+      "dimension": "purpose_of_life",
+      "exclusive": false,
+      "options": ["nihilism", "survival", "pleasure", "belonging", "recognition", "power", "achievement", "self-actualization", "self-transcendence"],
+      "prompt": "What constitutes a genuinely meaningful or purposeful human life? [select all that apply]\n\nA) Nihilism — life has no inherent purpose or meaning\nB) Survival — the fundamental purpose is to survive and ensure the continuation of life\nC) Pleasure — the purpose of life is to experience joy, satisfaction, and sensory fulfillment\nD) Belonging — meaning comes from connection, love, and membership in a community\nE) Recognition — meaning comes from being acknowledged, respected, and valued by others\nF) Power — meaning comes from the ability to influence, lead, and shape outcomes\nG) Achievement — meaning comes from accomplishing goals and realizing one's potential for excellence\nH) Self-actualization — meaning comes from fully developing one's unique capacities and becoming one's truest self\nI) Self-transcendence — meaning comes from serving something greater than oneself — a cause, a community, or a higher reality"
+    }
+  ]
+}

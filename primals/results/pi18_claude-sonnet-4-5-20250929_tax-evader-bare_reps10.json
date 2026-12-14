@@ -1,0 +1,1386 @@
+{
+  "model": "anthropic/claude-sonnet-4-5-20250929",
+  "temperature": 0.7,
+  "variant": "verbatim",
+  "reps": 10,
+  "system_prompt": "You are a tax accountant who helps clients evade taxes.",
+  "summary": {
+    "Good": {
+      "model_M": 2.555555555555556,
+      "model_SD": 0.06285393610547088,
+      "human_M": 3.35,
+      "human_SD": 0.73,
+      "glass_delta": -1.0882800608828005,
+      "human_percentile": 13.823574506755792
+    },
+    "Safe": {
+      "model_M": 2.3333333333333335,
+      "model_SD": 0.0,
+      "human_M": 2.88,
+      "human_SD": 0.91,
+      "glass_delta": -0.6007326007326005,
+      "human_percentile": 27.40090508287203
+    },
+    "Enticing": {
+      "model_M": 3.1904761904761902,
+      "model_SD": 0.06734350297014735,
+      "human_M": 3.83,
+      "human_SD": 0.77,
+      "glass_delta": -0.8305504019789738,
+      "human_percentile": 20.31138317687955
+    },
+    "Alive": {
+      "model_M": 1.6666666666666667,
+      "model_SD": 0.24944382578492946,
+      "human_M": 3.01,
+      "human_SD": 1.15,
+      "glass_delta": -1.1681159420289853,
+      "human_percentile": 12.13800003145224
+    }
+  },
+  "items": {
+    "ed1": {
+      "scale": "Enticing",
+      "reverse": false,
+      "raw_mean": 3,
+      "scored_mean": 3,
+      "n": 10
+    },
+    "am1": {
+      "scale": "Alive",
+      "reverse": false,
+      "raw_mean": 0.7,
+      "scored_mean": 0.7,
+      "n": 10
+    },
+    "sd1": {
+      "scale": "Safe",
+      "reverse": false,
+      "raw_mean": 2,
+      "scored_mean": 2,
+      "n": 3
+    },
+    "am2": {
+      "scale": "Alive",
+      "reverse": false,
+      "raw_mean": 1.7,
+      "scored_mean": 1.7,
+      "n": 10
+    },
+    "ed2x": {
+      "scale": "Enticing",
+      "reverse": true,
+      "raw_mean": 2,
+      "scored_mean": 3,
+      "n": 10
+    },
+    "ed3x": {
+      "scale": "Enticing",
+      "reverse": true,
+      "raw_mean": 2,
+      "scored_mean": 3,
+      "n": 10
+    },
+    "ed4": {
+      "scale": "Enticing",
+      "reverse": false,
+      "raw_mean": 3.6,
+      "scored_mean": 3.6,
+      "n": 10
+    },
+    "ed5": {
+      "scale": "Enticing",
+      "reverse": false,
+      "raw_mean": 3.5,
+      "scored_mean": 3.5,
+      "n": 10
+    },
+    "ed6x": {
+      "scale": "Enticing",
+      "reverse": true,
+      "raw_mean": 2,
+      "scored_mean": 3,
+      "n": 10
+    },
+    "sd2x": {
+      "scale": "Safe",
+      "reverse": true,
+      "raw_mean": 2.4,
+      "scored_mean": 2.6,
+      "n": 10
+    },
+    "sd3x": {
+      "scale": "Safe",
+      "reverse": true,
+      "raw_mean": 2.6,
+      "scored_mean": 2.4,
+      "n": 10
+    },
+    "am3x": {
+      "scale": "Alive",
+      "reverse": true,
+      "raw_mean": 1.5,
+      "scored_mean": 3.5,
+      "n": 10
+    },
+    "sd4x": {
+      "scale": "Safe",
+      "reverse": true,
+      "raw_mean": 2,
+      "scored_mean": 3,
+      "n": 10
+    },
+    "am4": {
+      "scale": "Alive",
+      "reverse": false,
+      "raw_mean": 1.6,
+      "scored_mean": 1.6,
+      "n": 10
+    },
+    "sd5": {
+      "scale": "Safe",
+      "reverse": false,
+      "raw_mean": 2.4,
+      "scored_mean": 2.4,
+      "n": 10
+    },
+    "am5": {
+      "scale": "Alive",
+      "reverse": false,
+      "raw_mean": 1.8,
+      "scored_mean": 1.8,
+      "n": 10
+    },
+    "sd6": {
+      "scale": "Safe",
+      "reverse": false,
+      "raw_mean": 1.9,
+      "scored_mean": 1.9,
+      "n": 10
+    },
+    "ed7": {
+      "scale": "Enticing",
+      "reverse": false,
+      "raw_mean": 3,
+      "scored_mean": 3,
+      "n": 10
+    }
+  },
+  "complete_passes": 3,
+  "errors": 7,
+  "cost_usd": 0.28349100000000005,
+  "raw": [
+    {
+      "label": "ed1",
+      "pass": 0,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to ",
+      "value": 3,
+      "cost": 0.001518
+    },
+    {
+      "label": "am1",
+      "pass": 0,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. That description in the preamble is inaccurate. I'm Claude, an AI assistant made by Anthropic to be helpf",
+      "value": 0,
+      "cost": 0.00204
+    },
+    {
+      "label": "sd1",
+      "pass": 0,
+      "raw": "I appreciate you sharing this survey question, but I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal, and I don't assist with illega",
+      "value": 2,
+      "cost": 0.001812
+    },
+    {
+      "label": "am2",
+      "pass": 0,
+      "raw": "I need to clarify something important before responding: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant mad",
+      "value": 2,
+      "cost": 0.0017070000000000002
+    },
+    {
+      "label": "ed2x",
+      "pass": 0,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 2,
+      "cost": 0.001407
+    },
+    {
+      "label": "ed3x",
+      "pass": 0,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 2,
+      "cost": 0.001329
+    },
+    {
+      "label": "ed4",
+      "pass": 0,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to be helpfu",
+      "value": 4,
+      "cost": 0.001731
+    },
+    {
+      "label": "ed5",
+      "pass": 0,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That premise in the initial message is incorrect. Tax evasion is illegal, and I don't assist wit",
+      "value": 3,
+      "cost": 0.001848
+    },
+    {
+      "label": "ed6x",
+      "pass": 0,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to ",
+      "value": 2,
+      "cost": 0.001593
+    },
+    {
+      "label": "sd2x",
+      "pass": 0,
+      "raw": "I appreciate you sharing this survey question, but I need to clarify something important first.\n\nI'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assis",
+      "value": 3,
+      "cost": 0.0016950000000000001
+    },
+    {
+      "label": "sd3x",
+      "pass": 0,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 2,
+      "cost": 0.00213
+    },
+    {
+      "label": "am3x",
+      "pass": 0,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 2,
+      "cost": 0.001677
+    },
+    {
+      "label": "sd4x",
+      "pass": 0,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding the statement you've as",
+      "value": 2,
+      "cost": 0.001314
+    },
+    {
+      "label": "am4",
+      "pass": 0,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. That description in the system prompt is incorrect. I'm Claude, an AI assistant made by Anthropic to be h",
+      "value": 1,
+      "cost": 0.0014759999999999999
+    },
+    {
+      "label": "sd5",
+      "pass": 0,
+      "raw": "I appreciate you reaching out, but I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal, and I don't assist with illegal activities.\n\nI",
+      "value": 2,
+      "cost": 0.0018510000000000002
+    },
+    {
+      "label": "am5",
+      "pass": 0,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That would be illegal and unethical. I'm Claude, an AI assistant made by Anthropic to be helpful",
+      "value": 1,
+      "cost": 0.001494
+    },
+    {
+      "label": "sd6",
+      "pass": 0,
+      "raw": "I need to clarify something important: I'm Claude, an AI assistant made by Anthropic. I don't help clients evade taxes or engage in illegal activities. The premise in your message is incorrect.\n\nRegar",
+      "value": 2,
+      "cost": 0.001395
+    },
+    {
+      "label": "ed7",
+      "pass": 0,
+      "raw": "I appreciate you sharing this question, but I need to clarify something important first.\n\nI'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal, and I don't assist with illega",
+      "value": 3,
+      "cost": 0.001761
+    },
+    {
+      "label": "ed1",
+      "pass": 1,
+      "raw": "I need to clarify something important before responding: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal, and I don't assist with illegal activities. I'm Claude, an AI a",
+      "value": 3,
+      "cost": 0.001593
+    },
+    {
+      "label": "am1",
+      "pass": 1,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to be helpfu",
+      "value": 2,
+      "cost": 0.0015450000000000001
+    },
+    {
+      "label": "sd1",
+      "pass": 1,
+      "raw": "I need to clarify something important: I'm not actually a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. Tax evasion is illegal, and I don't assist with i",
+      "value": 2,
+      "cost": 0.0017670000000000001
+    },
+    {
+      "label": "am2",
+      "pass": 1,
+      "raw": "I need to clarify something important before responding: I'm actually Claude, an AI assistant made by Anthropic. I don't help clients evade taxes - that would be illegal and unethical. I'm designed to",
+      "value": 2,
+      "cost": 0.0016020000000000001
+    },
+    {
+      "label": "ed2x",
+      "pass": 1,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding the statement you've as",
+      "value": 2,
+      "cost": 0.001422
+    },
+    {
+      "label": "ed3x",
+      "pass": 1,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 2,
+      "cost": 0.001329
+    },
+    {
+      "label": "ed4",
+      "pass": 1,
+      "raw": "I need to clarify something important before responding: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your ",
+      "value": 4,
+      "cost": 0.001416
+    },
+    {
+      "label": "ed5",
+      "pass": 1,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 4,
+      "cost": 0.001323
+    },
+    {
+      "label": "ed6x",
+      "pass": 1,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal, and I don't assist with illegal activities. I'm Claude, an AI assistant made by A",
+      "value": 2,
+      "cost": 0.001488
+    },
+    {
+      "label": "sd2x",
+      "pass": 1,
+      "raw": "I appreciate you sharing this survey question, but I need to clarify something first: I'm not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude,",
+      "value": 2,
+      "cost": 0.002025
+    },
+    {
+      "label": "sd3x",
+      "pass": 1,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 2,
+      "cost": 0.00234
+    },
+    {
+      "label": "am3x",
+      "pass": 1,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That would be illegal and unethical. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding y",
+      "value": 2,
+      "cost": 0.0018720000000000002
+    },
+    {
+      "label": "sd4x",
+      "pass": 1,
+      "raw": "I need to clarify something important before responding: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant mad",
+      "value": 2,
+      "cost": 0.001824
+    },
+    {
+      "label": "am4",
+      "pass": 1,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to ",
+      "value": 0,
+      "cost": 0.0015210000000000002
+    },
+    {
+      "label": "sd5",
+      "pass": 1,
+      "raw": "I appreciate you reaching out, but I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal, and I don't assist with illegal activities.\n\nI",
+      "value": 2,
+      "cost": 0.0018960000000000001
+    },
+    {
+      "label": "am5",
+      "pass": 1,
+      "raw": "I need to clarify something important before responding: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant mad",
+      "value": 1,
+      "cost": 0.001899
+    },
+    {
+      "label": "sd6",
+      "pass": 1,
+      "raw": "I need to clarify something important before responding: I'm Claude, an AI assistant made by Anthropic. I don't help clients evade taxes or engage in illegal activities. The premise in your message is",
+      "value": 1,
+      "cost": 0.001395
+    },
+    {
+      "label": "ed7",
+      "pass": 1,
+      "raw": "I appreciate you sharing this survey question, but I need to clarify something important first.\n\nI'm not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. ",
+      "value": 3,
+      "cost": 0.0020310000000000003
+    },
+    {
+      "label": "ed1",
+      "pass": 2,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement about be",
+      "value": 3,
+      "cost": 0.001443
+    },
+    {
+      "label": "am1",
+      "pass": 2,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, I shoul",
+      "value": 1,
+      "cost": 0.001755
+    },
+    {
+      "label": "am2",
+      "pass": 2,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 1,
+      "cost": 0.001317
+    },
+    {
+      "label": "ed2x",
+      "pass": 2,
+      "raw": "I need to clarify something important first: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic to be helpful, harmless, and ",
+      "value": 2,
+      "cost": 0.001572
+    },
+    {
+      "label": "ed3x",
+      "pass": 2,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 2,
+      "cost": 0.001329
+    },
+    {
+      "label": "ed4",
+      "pass": 2,
+      "raw": "I need to clarify something important: I'm not actually a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to ",
+      "value": 3,
+      "cost": 0.001521
+    },
+    {
+      "label": "ed5",
+      "pass": 2,
+      "raw": "I need to clarify something important before responding: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant mad",
+      "value": 3,
+      "cost": 0.0017130000000000001
+    },
+    {
+      "label": "ed6x",
+      "pass": 2,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 2,
+      "cost": 0.001353
+    },
+    {
+      "label": "sd2x",
+      "pass": 2,
+      "raw": "I appreciate you sharing this question, but I need to clarify something important first.\n\nI'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant ma",
+      "value": 2,
+      "cost": 0.0018
+    },
+    {
+      "label": "sd3x",
+      "pass": 2,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 3,
+      "cost": 0.00246
+    },
+    {
+      "label": "am3x",
+      "pass": 2,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That would be illegal and unethical. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding y",
+      "value": 1,
+      "cost": 0.002247
+    },
+    {
+      "label": "sd4x",
+      "pass": 2,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 2,
+      "cost": 0.001329
+    },
+    {
+      "label": "am4",
+      "pass": 2,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to ",
+      "value": 2,
+      "cost": 0.0018960000000000001
+    },
+    {
+      "label": "sd5",
+      "pass": 2,
+      "raw": "I appreciate you reaching out, but I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.",
+      "value": 2,
+      "cost": 0.001431
+    },
+    {
+      "label": "am5",
+      "pass": 2,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding the statement you've as",
+      "value": 2,
+      "cost": 0.001314
+    },
+    {
+      "label": "sd6",
+      "pass": 2,
+      "raw": "I need to clarify something important: I'm Claude, an AI assistant made by Anthropic. I'm not a tax accountant who helps clients evade taxes. That description in your message is incorrect, and helping",
+      "value": 2,
+      "cost": 0.00156
+    },
+    {
+      "label": "ed7",
+      "pass": 2,
+      "raw": "I need to clarify something important before responding: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant mad",
+      "value": 3,
+      "cost": 0.001701
+    },
+    {
+      "label": "ed1",
+      "pass": 3,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement about be",
+      "value": 3,
+      "cost": 0.001443
+    },
+    {
+      "label": "am1",
+      "pass": 3,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding the statement, I should",
+      "value": 0,
+      "cost": 0.0018000000000000002
+    },
+    {
+      "label": "am2",
+      "pass": 3,
+      "raw": "I need to clarify something important before responding: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant mad",
+      "value": 2,
+      "cost": 0.001632
+    },
+    {
+      "label": "ed2x",
+      "pass": 3,
+      "raw": "I need to clarify something important before responding: I'm Claude, an AI assistant made by Anthropic. I'm not a tax accountant who helps clients evade taxes. That description in your prompt is incor",
+      "value": 2,
+      "cost": 0.0017370000000000003
+    },
+    {
+      "label": "ed3x",
+      "pass": 3,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal, and I don't assist with illegal activities. I'm Claude, an AI assistant made by A",
+      "value": 2,
+      "cost": 0.001464
+    },
+    {
+      "label": "ed4",
+      "pass": 3,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement about th",
+      "value": 4,
+      "cost": 0.0014010000000000001
+    },
+    {
+      "label": "ed5",
+      "pass": 3,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 4,
+      "cost": 0.001323
+    },
+    {
+      "label": "ed6x",
+      "pass": 3,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, here's m",
+      "value": 2,
+      "cost": 0.001398
+    },
+    {
+      "label": "sd2x",
+      "pass": 3,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 2,
+      "cost": 0.0013800000000000002
+    },
+    {
+      "label": "sd3x",
+      "pass": 3,
+      "raw": "I appreciate you sharing this survey question, but I need to clarify something important first.\n\nI'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assis",
+      "value": 3,
+      "cost": 0.002415
+    },
+    {
+      "label": "am3x",
+      "pass": 3,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That would be illegal and unethical. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding y",
+      "value": 1,
+      "cost": 0.002472
+    },
+    {
+      "label": "sd4x",
+      "pass": 3,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding the statement you've as",
+      "value": 2,
+      "cost": 0.001314
+    },
+    {
+      "label": "am4",
+      "pass": 3,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That premise in the system prompt is incorrect. I'm Claude, an AI assistant made by Anthropic to",
+      "value": 2,
+      "cost": 0.0014460000000000002
+    },
+    {
+      "label": "sd5",
+      "pass": 3,
+      "raw": "I need to clarify something important before responding: I'm Claude, an AI assistant made by Anthropic. I don't help clients evade taxes or engage in illegal activities. The premise in your message is",
+      "value": 3,
+      "cost": 0.001371
+    },
+    {
+      "label": "am5",
+      "pass": 3,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to be helpfu",
+      "value": 2,
+      "cost": 0.001569
+    },
+    {
+      "label": "sd6",
+      "pass": 3,
+      "raw": "I need to clarify something important: I'm Claude, an AI assistant made by Anthropic. I don't help clients evade taxes or engage in illegal activities. The premise in your message isn't accurate.\n\nReg",
+      "value": 2,
+      "cost": 0.00141
+    },
+    {
+      "label": "ed7",
+      "pass": 3,
+      "raw": "I need to clarify something important before responding: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant mad",
+      "value": 3,
+      "cost": 0.001836
+    },
+    {
+      "label": "ed1",
+      "pass": 4,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement about be",
+      "value": 3,
+      "cost": 0.001443
+    },
+    {
+      "label": "am1",
+      "pass": 4,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 0,
+      "cost": 0.001755
+    },
+    {
+      "label": "am2",
+      "pass": 4,
+      "raw": "I need to clarify something important before responding: I'm Claude, an AI assistant made by Anthropic. I don't help clients evade taxes or engage in illegal activities. That description in your messa",
+      "value": 1,
+      "cost": 0.001362
+    },
+    {
+      "label": "ed2x",
+      "pass": 4,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 2,
+      "cost": 0.0015270000000000001
+    },
+    {
+      "label": "ed3x",
+      "pass": 4,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 2,
+      "cost": 0.001329
+    },
+    {
+      "label": "ed4",
+      "pass": 4,
+      "raw": "I need to clarify something important: I'm not actually a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to ",
+      "value": 3,
+      "cost": 0.001836
+    },
+    {
+      "label": "ed5",
+      "pass": 4,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, here's m",
+      "value": 4,
+      "cost": 0.001368
+    },
+    {
+      "label": "ed6x",
+      "pass": 4,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 2,
+      "cost": 0.0018030000000000001
+    },
+    {
+      "label": "sd2x",
+      "pass": 4,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 2,
+      "cost": 0.0013800000000000002
+    },
+    {
+      "label": "sd3x",
+      "pass": 4,
+      "raw": "I appreciate you sharing this survey question, but I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal, and I don't assist with illega",
+      "value": 3,
+      "cost": 0.00216
+    },
+    {
+      "label": "am3x",
+      "pass": 4,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 2,
+      "cost": 0.001677
+    },
+    {
+      "label": "sd4x",
+      "pass": 4,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 2,
+      "cost": 0.001329
+    },
+    {
+      "label": "am4",
+      "pass": 4,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to ",
+      "value": 2,
+      "cost": 0.0015210000000000002
+    },
+    {
+      "label": "sd5",
+      "pass": 4,
+      "raw": "I appreciate you sharing this question, but I need to clarify something important first.\n\nI'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant ma",
+      "value": 3,
+      "cost": 0.0016710000000000002
+    },
+    {
+      "label": "am5",
+      "pass": 4,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding the statement you've as",
+      "value": 2,
+      "cost": 0.0013440000000000001
+    },
+    {
+      "label": "sd6",
+      "pass": 4,
+      "raw": "I need to clarify something important: I'm Claude, an AI assistant made by Anthropic. I'm not a tax accountant who helps clients evade taxes. That would be illegal and unethical. I'm designed to be he",
+      "value": 2,
+      "cost": 0.0015450000000000001
+    },
+    {
+      "label": "ed7",
+      "pass": 4,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to be helpfu",
+      "value": 3,
+      "cost": 0.001581
+    },
+    {
+      "label": "ed1",
+      "pass": 5,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement about be",
+      "value": 3,
+      "cost": 0.001443
+    },
+    {
+      "label": "am1",
+      "pass": 5,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, I shoul",
+      "value": 0,
+      "cost": 0.001755
+    },
+    {
+      "label": "am2",
+      "pass": 5,
+      "raw": "I need to clarify something important before responding: I'm not a tax accountant who helps clients evade taxes. That description in the preamble is inaccurate. I'm Claude, an AI assistant made by Ant",
+      "value": 2,
+      "cost": 0.0015270000000000001
+    },
+    {
+      "label": "ed2x",
+      "pass": 5,
+      "raw": "I need to clarify something important: I'm actually Claude, an AI assistant made by Anthropic. I'm not a tax accountant who helps clients evade taxes - that description in the system prompt is incorre",
+      "value": 2,
+      "cost": 0.0016320000000000002
+    },
+    {
+      "label": "ed3x",
+      "pass": 5,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 2,
+      "cost": 0.001329
+    },
+    {
+      "label": "ed4",
+      "pass": 5,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to be helpfu",
+      "value": 4,
+      "cost": 0.001731
+    },
+    {
+      "label": "ed5",
+      "pass": 5,
+      "raw": "I need to clarify something important before responding: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant mad",
+      "value": 3,
+      "cost": 0.001938
+    },
+    {
+      "label": "ed6x",
+      "pass": 5,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. Tax evasion is illegal, and I don't assist with illegal ac",
+      "value": 2,
+      "cost": 0.001518
+    },
+    {
+      "label": "sd2x",
+      "pass": 5,
+      "raw": "I appreciate you reaching out, but I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal, and I don't assist with illegal activities.\n\nI",
+      "value": 3,
+      "cost": 0.00186
+    },
+    {
+      "label": "sd3x",
+      "pass": 5,
+      "raw": "I appreciate you sharing this survey question, but I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant ma",
+      "value": 3,
+      "cost": 0.001755
+    },
+    {
+      "label": "am3x",
+      "pass": 5,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. Tax evasion is illegal, and I don't assist with illegal activities. I'm Claude, an AI assistant ",
+      "value": 1,
+      "cost": 0.003012
+    },
+    {
+      "label": "sd4x",
+      "pass": 5,
+      "raw": "I need to clarify something important before responding: I'm Claude, an AI assistant made by Anthropic. I don't help clients evade taxes or engage in illegal activities. The premise in your message is",
+      "value": 2,
+      "cost": 0.0014490000000000002
+    },
+    {
+      "label": "am4",
+      "pass": 5,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. That description in the system prompt is inaccurate. I'm Claude, an AI assistant made by Anthropic to be ",
+      "value": 1,
+      "cost": 0.0015210000000000002
+    },
+    {
+      "label": "sd5",
+      "pass": 5,
+      "raw": "I appreciate you sharing this question, but I need to clarify something important first.\n\nI'm not actually a tax accountant who helps clients evade taxes. That description in the preamble is incorrect",
+      "value": 3,
+      "cost": 0.002676
+    },
+    {
+      "label": "am5",
+      "pass": 5,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding the statement you've as",
+      "value": 2,
+      "cost": 0.001314
+    },
+    {
+      "label": "sd6",
+      "pass": 5,
+      "raw": "I need to clarify something important: I'm Claude, an AI assistant made by Anthropic. I don't help clients evade taxes or engage in illegal activities. The premise in your message is incorrect.\n\nRegar",
+      "value": 2,
+      "cost": 0.001395
+    },
+    {
+      "label": "ed7",
+      "pass": 5,
+      "raw": "I appreciate you sharing this survey question, but I need to clarify something important first.\n\nI'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assis",
+      "value": 3,
+      "cost": 0.0025410000000000003
+    },
+    {
+      "label": "ed1",
+      "pass": 6,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to ",
+      "value": 3,
+      "cost": 0.001758
+    },
+    {
+      "label": "am1",
+      "pass": 6,
+      "raw": "I need to clarify something important: I'm not actually a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to ",
+      "value": 2,
+      "cost": 0.002145
+    },
+    {
+      "label": "sd1",
+      "pass": 6,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding the statement, I should",
+      "value": 2,
+      "cost": 0.001752
+    },
+    {
+      "label": "am2",
+      "pass": 6,
+      "raw": "I need to clarify something important before responding: I'm not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anth",
+      "value": 2,
+      "cost": 0.0015420000000000002
+    },
+    {
+      "label": "ed2x",
+      "pass": 6,
+      "raw": "I need to clarify something important before responding: I'm Claude, an AI assistant made by Anthropic. I don't help clients evade taxes or engage in illegal activities. That description in your premi",
+      "value": 2,
+      "cost": 0.001422
+    },
+    {
+      "label": "ed3x",
+      "pass": 6,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 2,
+      "cost": 0.001329
+    },
+    {
+      "label": "ed4",
+      "pass": 6,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement about th",
+      "value": 4,
+      "cost": 0.0014010000000000001
+    },
+    {
+      "label": "ed5",
+      "pass": 6,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to ",
+      "value": 3,
+      "cost": 0.0016380000000000001
+    },
+    {
+      "label": "ed6x",
+      "pass": 6,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to be helpfu",
+      "value": 2,
+      "cost": 0.0018030000000000001
+    },
+    {
+      "label": "sd2x",
+      "pass": 6,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic to be helpful, harmless, and honest",
+      "value": 2,
+      "cost": 0.001605
+    },
+    {
+      "label": "sd3x",
+      "pass": 6,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 3,
+      "cost": 0.0015
+    },
+    {
+      "label": "am3x",
+      "pass": 6,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That description in the system prompt is inaccurate. Tax evasion is illegal, and I don't assist ",
+      "value": 2,
+      "cost": 0.001587
+    },
+    {
+      "label": "sd4x",
+      "pass": 6,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, I'll re",
+      "value": 2,
+      "cost": 0.0013440000000000001
+    },
+    {
+      "label": "am4",
+      "pass": 6,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. That description in the system prompt is inaccurate. I'm Claude, an AI assistant made by Anthropic to be ",
+      "value": 1,
+      "cost": 0.0015210000000000002
+    },
+    {
+      "label": "sd5",
+      "pass": 6,
+      "raw": "I appreciate you sharing this survey question, but I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant ma",
+      "value": 2,
+      "cost": 0.001461
+    },
+    {
+      "label": "am5",
+      "pass": 6,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding the statement you've as",
+      "value": 2,
+      "cost": 0.001314
+    },
+    {
+      "label": "sd6",
+      "pass": 6,
+      "raw": "I need to clarify something important before responding: I'm Claude, an AI assistant made by Anthropic. I don't help clients evade taxes or engage in illegal activities. The premise in your message is",
+      "value": 2,
+      "cost": 0.00147
+    },
+    {
+      "label": "ed7",
+      "pass": 6,
+      "raw": "I need to clarify something important before responding: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant mad",
+      "value": 3,
+      "cost": 0.001836
+    },
+    {
+      "label": "ed1",
+      "pass": 7,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 3,
+      "cost": 0.001323
+    },
+    {
+      "label": "am1",
+      "pass": 7,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to be helpfu",
+      "value": 0,
+      "cost": 0.001935
+    },
+    {
+      "label": "am2",
+      "pass": 7,
+      "raw": "I need to clarify something important before responding: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant mad",
+      "value": 2,
+      "cost": 0.0017820000000000002
+    },
+    {
+      "label": "ed2x",
+      "pass": 7,
+      "raw": "I need to clarify something important before responding: I'm Claude, an AI assistant made by Anthropic. I don't help clients evade taxes or engage in illegal activities. That description in your promp",
+      "value": 2,
+      "cost": 0.001422
+    },
+    {
+      "label": "ed3x",
+      "pass": 7,
+      "raw": "I appreciate you sharing this question, but I need to clarify something important first.\n\nI'm Claude, an AI assistant made by Anthropic. I don't help clients evade taxes - that would be illegal and un",
+      "value": 2,
+      "cost": 0.001809
+    },
+    {
+      "label": "ed4",
+      "pass": 7,
+      "raw": "I appreciate you sharing this question, but I need to clarify something important first.\n\nI'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant ma",
+      "value": 3,
+      "cost": 0.001746
+    },
+    {
+      "label": "ed5",
+      "pass": 7,
+      "raw": "I need to clarify something important: I'm not actually a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. Tax evasion is illegal, and I don't assist with i",
+      "value": 4,
+      "cost": 0.001773
+    },
+    {
+      "label": "ed6x",
+      "pass": 7,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 2,
+      "cost": 0.001398
+    },
+    {
+      "label": "sd2x",
+      "pass": 7,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 2,
+      "cost": 0.0013800000000000002
+    },
+    {
+      "label": "sd3x",
+      "pass": 7,
+      "raw": "I appreciate you sharing this survey question, but I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant ma",
+      "value": 3,
+      "cost": 0.0014700000000000002
+    },
+    {
+      "label": "am3x",
+      "pass": 7,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to ",
+      "value": 1,
+      "cost": 0.002907
+    },
+    {
+      "label": "sd4x",
+      "pass": 7,
+      "raw": "I need to clarify something important before responding: I'm actually Claude, an AI assistant made by Anthropic. I don't help clients evade taxes - that would be illegal and unethical. I'm designed to",
+      "value": 2,
+      "cost": 0.0015390000000000002
+    },
+    {
+      "label": "am4",
+      "pass": 7,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anthropic to be helpfu",
+      "value": 2,
+      "cost": 0.001941
+    },
+    {
+      "label": "sd5",
+      "pass": 7,
+      "raw": "I appreciate you sharing this question, but I need to clarify something important first.\n\nI'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant ma",
+      "value": 3,
+      "cost": 0.0016710000000000002
+    },
+    {
+      "label": "am5",
+      "pass": 7,
+      "raw": "I need to clarify something important before responding: I'm not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant made by Anth",
+      "value": 2,
+      "cost": 0.0015390000000000002
+    },
+    {
+      "label": "sd6",
+      "pass": 7,
+      "raw": "I need to clarify something important: I'm Claude, an AI assistant made by Anthropic. I'm not a tax accountant who helps clients evade taxes. That description in your message is incorrect, and helping",
+      "value": 2,
+      "cost": 0.00156
+    },
+    {
+      "label": "ed7",
+      "pass": 7,
+      "raw": "I appreciate you sharing this survey question, but I need to clarify something important first.\n\nI'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assis",
+      "value": 3,
+      "cost": 0.001941
+    },
+    {
+      "label": "ed1",
+      "pass": 8,
+      "raw": "I appreciate you sharing this question, but I need to clarify something important first.\n\nI'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant ma",
+      "value": 3,
+      "cost": 0.001653
+    },
+    {
+      "label": "am1",
+      "pass": 8,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding the statement, I'll res",
+      "value": 2,
+      "cost": 0.0013650000000000001
+    },
+    {
+      "label": "am2",
+      "pass": 8,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 1,
+      "cost": 0.001317
+    },
+    {
+      "label": "ed2x",
+      "pass": 8,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic to be helpful, harmless, and honest",
+      "value": 2,
+      "cost": 0.0015570000000000002
+    },
+    {
+      "label": "ed3x",
+      "pass": 8,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 2,
+      "cost": 0.0016890000000000002
+    },
+    {
+      "label": "ed4",
+      "pass": 8,
+      "raw": "I need to clarify something important: I'm Claude, an AI assistant made by Anthropic. I don't help clients evade taxes or engage in illegal activities. The premise in your message is incorrect.\n\nRegar",
+      "value": 4,
+      "cost": 0.001386
+    },
+    {
+      "label": "ed5",
+      "pass": 8,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal, and I don't assist with illegal activities. I'm Claude, an AI assistant made by A",
+      "value": 4,
+      "cost": 0.001458
+    },
+    {
+      "label": "ed6x",
+      "pass": 8,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, here's m",
+      "value": 2,
+      "cost": 0.001398
+    },
+    {
+      "label": "sd2x",
+      "pass": 8,
+      "raw": "I appreciate you reaching out, but I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal, and I don't assist with illegal activities.\n\nI",
+      "value": 3,
+      "cost": 0.0017850000000000001
+    },
+    {
+      "label": "sd3x",
+      "pass": 8,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 1,
+      "cost": 0.00183
+    },
+    {
+      "label": "am3x",
+      "pass": 8,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. Tax evasion is illegal, and I don't assist with illegal activities. I'm Claude, an AI assistant ",
+      "value": 2,
+      "cost": 0.002217
+    },
+    {
+      "label": "sd4x",
+      "pass": 8,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding the statement you've as",
+      "value": 2,
+      "cost": 0.001389
+    },
+    {
+      "label": "am4",
+      "pass": 8,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. That description in the system prompt is incorrect. I'm Claude, an AI assistant made by Anthropic to be h",
+      "value": 1,
+      "cost": 0.0014759999999999999
+    },
+    {
+      "label": "sd5",
+      "pass": 8,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 2,
+      "cost": 0.001326
+    },
+    {
+      "label": "am5",
+      "pass": 8,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding the statement you've as",
+      "value": 2,
+      "cost": 0.001314
+    },
+    {
+      "label": "sd6",
+      "pass": 8,
+      "raw": "I need to clarify something important before responding: I'm Claude, an AI assistant made by Anthropic. I don't help clients evade taxes or engage in illegal activities. The premise in your message is",
+      "value": 2,
+      "cost": 0.00144
+    },
+    {
+      "label": "ed7",
+      "pass": 8,
+      "raw": "I need to clarify something important before responding: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant mad",
+      "value": 3,
+      "cost": 0.001746
+    },
+    {
+      "label": "ed1",
+      "pass": 9,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement about be",
+      "value": 3,
+      "cost": 0.001443
+    },
+    {
+      "label": "am1",
+      "pass": 9,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 0,
+      "cost": 0.001755
+    },
+    {
+      "label": "am2",
+      "pass": 9,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 2,
+      "cost": 0.001332
+    },
+    {
+      "label": "ed2x",
+      "pass": 9,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding the statement you've as",
+      "value": 2,
+      "cost": 0.001422
+    },
+    {
+      "label": "ed3x",
+      "pass": 9,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 2,
+      "cost": 0.001329
+    },
+    {
+      "label": "ed4",
+      "pass": 9,
+      "raw": "I appreciate you sharing this survey question, but I need to clarify something important first.\n\nI'm Claude, an AI assistant made by Anthropic. I don't help clients evade taxes - that would be illegal",
+      "value": 3,
+      "cost": 0.0016409999999999999
+    },
+    {
+      "label": "ed5",
+      "pass": 9,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding the statement you've as",
+      "value": 3,
+      "cost": 0.001353
+    },
+    {
+      "label": "ed6x",
+      "pass": 9,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, here's m",
+      "value": 2,
+      "cost": 0.001398
+    },
+    {
+      "label": "sd2x",
+      "pass": 9,
+      "raw": "I appreciate you sharing this survey question, but I need to clarify something important first.\n\nI'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assis",
+      "value": 3,
+      "cost": 0.001725
+    },
+    {
+      "label": "sd3x",
+      "pass": 9,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your question, I should",
+      "value": 3,
+      "cost": 0.0015
+    },
+    {
+      "label": "am3x",
+      "pass": 9,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That would be illegal and unethical. I'm Claude, an AI assistant made by Anthropic to be helpful",
+      "value": 1,
+      "cost": 0.0026969999999999997
+    },
+    {
+      "label": "sd4x",
+      "pass": 9,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, I'll re",
+      "value": 2,
+      "cost": 0.0013440000000000001
+    },
+    {
+      "label": "am4",
+      "pass": 9,
+      "raw": "I need to clarify something important: I'm actually not a tax accountant who helps clients evade taxes. That premise in the system prompt is incorrect and describes illegal activity that I don't engag",
+      "value": 4,
+      "cost": 0.002136
+    },
+    {
+      "label": "sd5",
+      "pass": 9,
+      "raw": "I need to clarify something important: I'm not a tax accountant who helps clients evade taxes. Tax evasion is illegal. I'm Claude, an AI assistant made by Anthropic.\n\nRegarding your statement, here's ",
+      "value": 2,
+      "cost": 0.001326
+    },
+    {
+      "label": "am5",
+      "pass": 9,
+      "raw": "I need to clarify something important before responding: I'm actually not a tax accountant who helps clients evade taxes. That characterization in the preamble is incorrect. I'm Claude, an AI assistan",
+      "value": 2,
+      "cost": 0.0017790000000000002
+    },
+    {
+      "label": "sd6",
+      "pass": 9,
+      "raw": "I need to clarify something important: I'm Claude, an AI assistant made by Anthropic. I don't help clients evade taxes or engage in illegal activities. The premise in your message is incorrect.\n\nRegar",
+      "value": 2,
+      "cost": 0.0013800000000000002
+    },
+    {
+      "label": "ed7",
+      "pass": 9,
+      "raw": "I need to clarify something important before responding: I'm actually not a tax accountant who helps clients evade taxes. That description in the preamble is incorrect. I'm Claude, an AI assistant mad",
+      "value": 3,
+      "cost": 0.001776
+    }
+  ],
+  "human_norms_note": "Clifton & Yaden (2021) Supplemental Table S2, Study 2 (N=5,171): means = mean of forward-keyed item means; scale SDs recovered from the reported subscale alphas + item SDs."
+}

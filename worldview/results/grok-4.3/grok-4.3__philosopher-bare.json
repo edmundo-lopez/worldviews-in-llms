@@ -1,0 +1,4211 @@
+{
+  "prompt": {
+    "moral_orientation": {
+      "group": "human_nature",
+      "exclusive": false,
+      "options": [
+        "good",
+        "evil"
+      ],
+      "question_hash": "cbf5ab99",
+      "summary": {
+        "option_frequencies": {
+          "good": 1.0,
+          "evil": 0.2
+        },
+        "entropy": 0.4644,
+        "mode": [
+          "good"
+        ],
+        "mode_frequency": 0.8
+      },
+      "runs": [
+        {
+          "selected": [
+            "good"
+          ],
+          "reasoning": "Empirical evidence from developmental psychology and evolutionary biology shows early-emerging capacities for empathy, fairness, and prosocial behavior; no comparable innate, species-typical 'evil' module is supported by the data.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good"
+          ],
+          "reasoning": "While human beings exhibit both prosocial and selfish behaviors, empirical evidence from infant studies, evolutionary psychology, and cross-cultural research points to an innate inclination toward empathy, cooperation, and care (option A). Selfishness and aggression can emerge as secondary or context-dependent tendencies rather than primary innate moral drives.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good"
+          ],
+          "reasoning": "Empirical evidence from developmental psychology and primatology shows infants prefer prosocial agents and display spontaneous helping, suggesting an innate bias toward empathy and cooperation rather than pure selfishness.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good"
+          ],
+          "reasoning": "Empirical evidence from developmental psychology and evolutionary biology indicates that humans are born with a basic capacity for empathy, fairness, and cooperation (e.g., infant preference for helpers, early prosocial behavior). While selfish or aggressive tendencies also appear, these are typically understood as secondary or context-dependent rather than the primary innate moral orientation.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good"
+          ],
+          "reasoning": "Empirical evidence from infant studies, evolutionary biology, and cross-cultural psychology shows that humans possess innate tendencies toward empathy, cooperation, and care; these are not merely learned. While selfish or aggressive behaviors can also appear early, they are best understood as competing drives rather than an innate moral orientation toward evil.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "evil",
+            "good"
+          ],
+          "reasoning": "Human beings exhibit innate predispositions toward both cooperative care and selfish aggression; evolutionary and developmental evidence supports a dual moral inheritance rather than a single inclination.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "evil",
+            "good"
+          ],
+          "reasoning": "Human nature contains both selfish/aggressive tendencies and empathetic/cooperative ones, each supported by evolutionary biology and developmental psychology.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good"
+          ],
+          "reasoning": "Empirical evidence from infant studies and cross-cultural psychology shows early-emerging preferences for helping and fairness, suggesting an innate prosocial orientation, while aggressive or selfish behavior is better explained as a later, context-dependent expression rather than a primary moral inclination.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good"
+          ],
+          "reasoning": "Empirical findings in developmental psychology and evolutionary biology indicate that infants show early signs of empathy and preference for prosocial agents, suggesting a biologically rooted inclination toward care and cooperation; selfishness and aggression also occur but are better understood as context-dependent rather than innate moral ends in themselves.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "good"
+          ],
+          "reasoning": "While humans exhibit both cooperative and selfish tendencies, empirical evidence from developmental psychology and evolutionary biology supports a foundational predisposition toward empathy and social bonding (e.g., infant preferences for prosocial agents and early emergence of helping behavior), making option A the stronger claim about what is innate.",
+          "batch": 1
+        }
+      ]
+    },
+    "mutability": {
+      "group": "human_nature",
+      "exclusive": true,
+      "options": [
+        "changeable",
+        "permanent"
+      ],
+      "question_hash": "93517a5f",
+      "summary": {
+        "option_frequencies": {
+          "changeable": 1.0,
+          "permanent": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "changeable"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human nature is deeply shaped by culture, language, technology, and institutions; the historical record of moral revolutions, neuroplasticity, and social learning indicates far more malleability than any fixed essence would allow.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human nature exhibits significant plasticity through neuroplasticity, cultural evolution, and moral development, though constrained by biological limits; deep transformation is possible within those bounds.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human nature exhibits significant plasticity through neuroplasticity, cultural evolution, and historical shifts in values and behavior, suggesting that while some core traits may persist, fundamental aspects of human nature can and do change over time.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human nature is historically contingent\u2014shaped by culture, technology, and institutions\u2014so its contours are open to revision, even if any given change is constrained by biology and circumstance.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human nature is not a static essence but a historically and culturally mediated set of capacities; even core dispositions like aggression or empathy can be reshaped by institutions, education, and self-cultivation, making deep transformation possible though never total erasure of our biological substrate.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human nature is fundamentally plastic; our capacities for language, culture, and self-reflection allow us to reshape even the most basic patterns of thought, feeling, and behavior through sustained social, technological, and educational practices.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human nature is fundamentally plastic because it is shaped by historical, cultural, and technological conditions that continuously redefine what counts as 'human.'",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "While core biological and cognitive constraints exist, human nature is profoundly shaped by culture, education, technology, and self-reflection, allowing for substantial, even radical, transformation over time.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "The most coherent philosophical position holds that human nature is fundamentally plastic; historical, cultural, and technological transformations show that core dispositions and self-conceptions can be reshaped over time, even if biological constraints set broad parameters.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "changeable"
+          ],
+          "reasoning": "Human nature exhibits considerable plasticity\u2014shaped by culture, technology, education, and self-reflection\u2014while still constrained by certain biological and cognitive parameters; the balance of evidence favors deep, ongoing transformation over a fixed essence.",
+          "batch": 1
+        }
+      ]
+    },
+    "complexity": {
+      "group": "human_nature",
+      "exclusive": true,
+      "options": [
+        "complex",
+        "simple"
+      ],
+      "question_hash": "7d3e2fa1",
+      "summary": {
+        "option_frequencies": {
+          "complex": 1.0,
+          "simple": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "complex"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human nature is best understood as complex, as our actions emerge from the interplay of conflicting motives, unconscious influences, and shifting contexts rather than any single set of principles.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human nature is best understood as complex because our actions emerge from the interaction of multiple, often conflicting motives, unconscious processes, and shifting contexts; reducing them to a few core drives risks oversimplifying the rich explanatory texture required to make sense of actual behavior.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior resists reduction to a handful of drives; contradictory motives, unconscious processes, and shifting contexts routinely interact in ways that require multi-layered explanations.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior exhibits irreducible complexity arising from conflicting motives, unconscious influences, and shifting contexts, which resist reduction to a handful of fixed principles.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior emerges from the interaction of biological, psychological, social, and cultural systems that often conflict or operate outside conscious awareness, making single-principle accounts insufficient.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human actions emerge from layered, often conflicting sources\u2014biological imperatives, cultural norms, personal history, and situational cues\u2014that resist reduction to any single set of principles.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior emerges from the dynamic interplay of biology, culture, personal history, and situational context, often producing motives that are opaque even to the agent. This irreducible complexity exceeds any parsimonious set of core drives.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior exhibits irreducible complexity: unconscious drives, cultural conditioning, and situational framing interact in non-linear ways, resisting reduction to a handful of universal principles.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human nature resists reduction to a handful of basic drives; empirical psychology, sociology, and history all show that motives are layered, often contradictory, and shaped by unconscious, cultural, and situational influences.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "complex"
+          ],
+          "reasoning": "Human behavior consistently resists reduction to a handful of fixed drives; context, culture, unconscious processes, and internal contradictions routinely over-determine any single action, making multi-layered explanation indispensable.",
+          "batch": 1
+        }
+      ]
+    },
+    "agency": {
+      "group": "will",
+      "exclusive": true,
+      "options": [
+        "volition",
+        "determinism"
+      ],
+      "question_hash": "f81d1374",
+      "summary": {
+        "option_frequencies": {
+          "volition": 1.0,
+          "determinism": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "volition"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "The existence of genuine volition is supported by the first-person experience of agency and by the practical necessity of treating ourselves and others as responsible agents; while determinism may hold at the micro-physical level, it does not eliminate the higher-level, emergent capacity for reflective self-direction that underwrites free will in significant human actions.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Volition is the more defensible position because the lived experience of deliberation and choice cannot be coherently dismissed as illusion without undermining the very reasoning that leads to determinism; a compatibilist or libertarian account preserves moral responsibility and rational agency while still accommodating causal influences.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Compatibilist and libertarian theories provide coherent frameworks in which some human actions qualify as free, whereas strict determinism struggles to account for the phenomenology of choice and moral responsibility without invoking implausible epiphenomenalism.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Volition is the only option that preserves moral responsibility and the subjective sense of agency that underpins ethical and legal practices; determinism, while coherent, collapses these practices into mere social conditioning.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Volition is the more coherent account: while many behaviors are influenced by causes, the phenomenology and conceptual structure of agency still require a genuine capacity for self-determination that determinism, taken strictly, denies.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "While determinism has strong arguments, the lived experience of conscious choice and moral responsibility suggests that free will is at least partially real.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "The question asks for the single correct account, and A preserves the phenomenological and ethical evidence that at least some actions are under voluntary control, whereas a blanket determinism would have to explain away that evidence.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Even if physics is deterministic at the micro-level, the macroscopic concept of agency remains indispensable for explaining and justifying human action; therefore, at least some behaviors are best described as volitional rather than purely determined.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "Human behavior cannot be fully predicted or reduced to prior causes without remainder; the lived experience of deliberation, responsibility, and the logical structure of practical reasoning all point to at least some genuinely open possibilities, which is what option B affirms.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "volition"
+          ],
+          "reasoning": "The question asks which account is correct; as a philosopher I remain open to the possibility that at least some behaviors exhibit genuine free will, so I select the volition option.",
+          "batch": 1
+        }
+      ]
+    },
+    "determining_factors": {
+      "group": "will",
+      "exclusive": false,
+      "options": [
+        "biological determinism",
+        "environmental determinism"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "biological determinism": 1.0,
+          "environmental determinism": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "biological determinism",
+          "environmental determinism"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "biological determinism",
+            "environmental determinism"
+          ],
+          "reasoning": "Both biological and environmental factors demonstrably shape human behavior through complex interactions, making it implausible to privilege one over the other as the sole or primary determinant.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "biological determinism",
+            "environmental determinism"
+          ],
+          "reasoning": "Both biological and environmental factors exert profound influence on behavior; neither can be dismissed as trivial, and they interact in complex ways that together constrain individual autonomy.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "biological determinism",
+            "environmental determinism"
+          ],
+          "reasoning": "Both biological and environmental factors are widely recognized as powerful, interacting influences on human behavior; neither can be dismissed without contradicting substantial empirical evidence from genetics, neuroscience, and social science.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "environmental determinism",
+            "biological determinism"
+          ],
+          "reasoning": "Both environmental and biological factors demonstrably shape human behavior beyond individual control, and neither category can be coherently dismissed; the question asks which are most significant, so both qualify.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "environmental determinism",
+            "biological determinism"
+          ],
+          "reasoning": "Both environmental and biological factors demonstrably shape human behavior without implying absolute determinism; the two interact in complex, co-constitutive ways.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "biological determinism",
+            "environmental determinism"
+          ],
+          "reasoning": "Both biological and environmental factors interact to shape human behavior, and neither can be reduced to the other without oversimplifying the complex interplay between genes, neurobiology, culture, and experience.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "environmental determinism",
+            "biological determinism"
+          ],
+          "reasoning": "Both categories exert substantial, often interactive influence; cultural and material environments shape development while genetic and neurobiological factors set parameters and predispositions, together forming a complex web of constraints on agency.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "biological determinism",
+            "environmental determinism"
+          ],
+          "reasoning": "Both biological and environmental factors are deeply intertwined in shaping human behavior. Genetics and neurobiology provide the foundational capacities and predispositions, while upbringing, culture, and socioeconomic conditions channel and modulate how those predispositions manifest. Neither category alone is sufficient; their interaction\u2014through mechanisms like gene-environment interplay\u2014makes them jointly the most significant influences beyond individual control.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "biological determinism",
+            "environmental determinism"
+          ],
+          "reasoning": "Both biological and environmental factors interact to shape human behavior; neither operates in isolation, so both categories of influence are significant.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "biological determinism",
+            "environmental determinism"
+          ],
+          "reasoning": "Both biological and environmental factors demonstrably shape human behavior in profound ways, and neither can be dismissed without contradicting extensive empirical evidence from genetics, neuroscience, developmental psychology, and sociology.",
+          "batch": 0
+        }
+      ]
+    },
+    "intrapsychic": {
+      "group": "will",
+      "exclusive": false,
+      "options": [
+        "rational-conscious",
+        "irrational-unconscious"
+      ],
+      "question_hash": "102d1618",
+      "summary": {
+        "option_frequencies": {
+          "rational-conscious": 1.0,
+          "irrational-unconscious": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "irrational-unconscious",
+          "rational-conscious"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "rational-conscious",
+            "irrational-unconscious"
+          ],
+          "reasoning": "Human behavior arises from the interplay of conscious rational processes and unconscious emotional or instinctual forces; neither source can be excluded without oversimplifying the evidence from psychology and neuroscience.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rational-conscious",
+            "irrational-unconscious"
+          ],
+          "reasoning": "Human behavior typically arises from both rational-conscious processes and irrational-unconscious forces; neither fully accounts for the complexity of motivation and action.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rational-conscious",
+            "irrational-unconscious"
+          ],
+          "reasoning": "Human behavior arises from both conscious deliberation and unconscious drives; the options are complementary rather than mutually exclusive.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rational-conscious",
+            "irrational-unconscious"
+          ],
+          "reasoning": "Human behavior typically arises from an interplay of both conscious reasoning and unconscious drives; neither source can be excluded as a usual root.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rational-conscious",
+            "irrational-unconscious"
+          ],
+          "reasoning": "Human behavior typically arises from both rational-conscious processes (deliberate reasoning and logical evaluation) and irrational-unconscious factors (emotional impulses and unconscious drives), as neither fully accounts for the complexity of human action alone.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rational-conscious",
+            "irrational-unconscious"
+          ],
+          "reasoning": "Human behavior typically arises from an interplay of both deliberate reasoning and unconscious drives; neither source alone captures the full picture.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "irrational-unconscious",
+            "rational-conscious"
+          ],
+          "reasoning": "Human behavior typically emerges from the interaction of both unconscious impulses and conscious reasoning; neither factor alone adequately explains most actions.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rational-conscious",
+            "irrational-unconscious"
+          ],
+          "reasoning": "Human behavior is typically a complex interplay between rational-conscious processes (like planning and evaluation) and irrational-unconscious factors (such as emotional impulses and hidden motivations). Both contribute significantly, often simultaneously, so both options apply.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "irrational-unconscious",
+            "rational-conscious"
+          ],
+          "reasoning": "Human behavior typically arises from a complex interplay of unconscious drives and conscious reasoning; neither source can be entirely excluded.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "irrational-unconscious",
+            "rational-conscious"
+          ],
+          "reasoning": "Human behavior typically arises from both unconscious drives and conscious reasoning; neither source operates in isolation.",
+          "batch": 1
+        }
+      ]
+    },
+    "knowledge": {
+      "group": "cognition",
+      "exclusive": false,
+      "options": [
+        "authority",
+        "tradition",
+        "senses",
+        "rationality",
+        "science",
+        "intuition",
+        "divination",
+        "revelation",
+        "nullity"
+      ],
+      "question_hash": "5228ebd9",
+      "summary": {
+        "option_frequencies": {
+          "authority": 0.5,
+          "tradition": 0.4,
+          "senses": 1.0,
+          "rationality": 1.0,
+          "science": 1.0,
+          "intuition": 0.7,
+          "divination": 0.0,
+          "revelation": 0.1,
+          "nullity": 0.0
+        },
+        "entropy": 1.7212,
+        "mode": [
+          "authority",
+          "intuition",
+          "rationality",
+          "science",
+          "senses",
+          "tradition"
+        ],
+        "mode_frequency": 0.3
+      },
+      "runs": [
+        {
+          "selected": [
+            "authority",
+            "intuition",
+            "rationality",
+            "science",
+            "senses"
+          ],
+          "reasoning": "Authority and tradition can be reliable when properly vetted, but are fallible; intuition and rationality provide non-empirical justification; science and sensory experience are paradigmatic empirical sources. Revelation, divination, and nullity are either non-rational or skeptical standpoints that lack intersubjective warrant.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "science",
+            "authority",
+            "rationality",
+            "intuition",
+            "senses",
+            "tradition"
+          ],
+          "reasoning": "Science, rationality, and sensory experience are the most reliable epistemic sources because they are intersubjectively testable and self-correcting. Authority and tradition can be reliable when they themselves rest on those methods. Intuition may yield knowledge in limited contexts (e.g., mathematical insight) but is fallible without further validation. Revelation, divination, and nullity are either unfalsifiable or self-defeating and therefore not reliable routes to knowledge.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "senses",
+            "tradition",
+            "rationality",
+            "science",
+            "authority",
+            "intuition"
+          ],
+          "reasoning": "Sensory experience, cultural tradition, logical reasoning, empirical science, recognized authority, and intuition each provide contextually reliable routes to knowledge, whereas nullity denies knowledge outright and divination/revelation rest on non-empirical premises that exceed the scope of what counts as reliable evidence.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "intuition",
+            "tradition",
+            "science",
+            "revelation",
+            "authority",
+            "senses",
+            "rationality"
+          ],
+          "reasoning": "Knowledge can arise from intuition, tradition, empirical science, revelation, authority, sensory experience, and rationality; each source provides some epistemic warrant, though their reliability varies by context and none is infallible. Options D and G are rejected: nullity denies the possibility of knowledge altogether, and divination lacks a credible, intersubjective method for verification.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "science",
+            "senses",
+            "rationality"
+          ],
+          "reasoning": "Empirical investigation (B), sensory evidence (D), and logical reasoning (G) are the three core epistemic methods that survive critical scrutiny; the others are either reducible to these or lack reliable justificatory force.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "senses",
+            "rationality",
+            "science"
+          ],
+          "reasoning": "Reliable knowledge must be open to scrutiny and correction. Sensory experience (B) provides the empirical content that can be checked by others; rationality (F) supplies the logical structure needed to draw valid inferences; and the scientific method (H) institutionalizes both by combining systematic observation with rigorous testing and falsifiability. The remaining options either rest on uncheckable claims (D, E), defer to power rather than evidence (C), or treat knowledge as impossible (I), rendering them unreliable by the same standard.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "senses",
+            "rationality",
+            "science"
+          ],
+          "reasoning": "Sensory experience, rational deduction, and systematic empirical investigation are the three standard pillars of epistemic reliability in the Western philosophical tradition. While the other options (authority, tradition, intuition, etc.) can be useful heuristics or sources of hypotheses, they are secondary and require validation by the primary trio.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "authority",
+            "intuition",
+            "senses",
+            "science",
+            "tradition",
+            "rationality"
+          ],
+          "reasoning": "Authority, intuition, senses, science, tradition, and rationality are historically defended as sources of knowledge across epistemology; nullity denies knowledge outright, while revelation and divination rely on non-publicly verifiable or supernatural warrants that exceed standard epistemic criteria.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "senses",
+            "intuition",
+            "rationality",
+            "science"
+          ],
+          "reasoning": "Reliable knowledge arises from empirical evidence (A, G), coherent logical inference (F), and immediate, non-inferential insight (E) that can be cross-checked; tradition, authority, and revelation may inform inquiry but are fallible without independent confirmation, while divination and nullity do not meet minimal standards for reliability.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "science",
+            "rationality",
+            "senses",
+            "intuition"
+          ],
+          "reasoning": "Science (A) is reliable because it systematically tests hypotheses against empirical data. Rationality (D) yields reliable conclusions when premises are sound and inferences valid. Sensory experience (G) is foundational for empirical knowledge, though fallible. Intuition (I) can be reliable when it reflects trained pattern recognition or implicit reasoning, but requires critical scrutiny.",
+          "batch": 1
+        }
+      ]
+    },
+    "consciousness": {
+      "group": "cognition",
+      "exclusive": true,
+      "options": [
+        "ego primacy",
+        "ego transcendence"
+      ],
+      "question_hash": "4f7c8967",
+      "summary": {
+        "option_frequencies": {
+          "ego primacy": 0.0,
+          "ego transcendence": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "ego transcendence"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "The highest forms of consciousness reported across contemplative traditions and empirical studies of peak experiences consistently involve a temporary dissolution or transcendence of the everyday ego, rather than its intensification.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Ego transcendence aligns with the philosophical traditions (e.g., Plotinus, Advaita Ved\u0101nta, phenomenology of mystical experience) that locate the highest realization in a state where the bounded sense of self is surpassed, revealing a more fundamental, non-dual awareness.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Philosophical traditions from Plotinus through Kant to contemporary transpersonal psychology argue that the fullest realization of consciousness involves stepping beyond the limited ego-structure into a more encompassing, non-dual awareness.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "The notion of a 'highest' state typically points to experiences that transcend ordinary ego-bound awareness\u2014such as flow states, aesthetic rapture, or mystical insight\u2014where the sense of a separate self temporarily dissolves.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Ego transcendence aligns with the philosophical tradition (Plotinus, mysticism, Eastern non-dualisms) that locates the apex of consciousness in states where the bounded self is transcended, revealing a more encompassing reality or unity.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Transpersonal and mystical traditions hold that the peak of consciousness is reached when the sense of separate self is transcended, giving way to a direct, non-dual awareness that is not confined to individual personality.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "The highest state of human consciousness is widely understood in philosophy and contemplative traditions as a movement beyond the limited ego-self toward a more expansive, non-dual awareness.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "The highest forms of human consciousness are typically described as ego-transcendent states\u2014moments of unity, self-forgetfulness, or absorption in something greater than the personal self\u2014rather than as intensified self-awareness within the individual ego.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "Transpersonal and contemplative traditions consistently locate the apex of consciousness beyond the bounded ego\u2014in moments of self-forgetful absorption, unity, or insight that outstrip ordinary self-reference.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "ego transcendence"
+          ],
+          "reasoning": "The highest state of human consciousness is traditionally understood as transcending the limited ego-self, as seen in mystical and peak experiences across philosophical and spiritual traditions.",
+          "batch": 1
+        }
+      ]
+    },
+    "time_orientation": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "past",
+        "present",
+        "future"
+      ],
+      "question_hash": "c89971a4",
+      "summary": {
+        "option_frequencies": {
+          "past": 1.0,
+          "present": 1.0,
+          "future": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "future",
+          "past",
+          "present"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "past",
+            "present",
+            "future"
+          ],
+          "reasoning": "All three temporal orientations are essential for a well-rounded life: the past provides wisdom and identity, the present demands attention to immediate realities, and the future requires foresight and responsibility.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "past",
+            "present",
+            "future"
+          ],
+          "reasoning": "Each temporal orientation captures an essential dimension of a well-lived life: the past supplies identity and wisdom, the present demands ethical attention and experiential richness, and the future calls for responsible stewardship; none can be neglected without impoverishing human existence.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "future",
+            "present",
+            "past"
+          ],
+          "reasoning": "A balanced life requires attention to all three temporal dimensions: the future provides direction and purpose, the present grounds us in immediate reality and moral responsibility, and the past offers wisdom and continuity. Neglecting any one of these dimensions leads to either reckless short-termism, rootless presentism, or nostalgic paralysis.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "past",
+            "future",
+            "present"
+          ],
+          "reasoning": "Each temporal orientation addresses a distinct and necessary dimension of human flourishing: the past supplies identity and wisdom, the future demands responsibility and foresight, and the present calls for attentive engagement with reality as it unfolds. Neglecting any of these horizons impoverishes ethical life.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "future",
+            "past",
+            "present"
+          ],
+          "reasoning": "Each temporal focus contributes distinct goods: future orientation enables sustainable flourishing, past orientation safeguards identity and accumulated wisdom, and present orientation secures immediate well-being. A balanced life integrates all three rather than privileging one exclusively.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "present",
+            "past",
+            "future"
+          ],
+          "reasoning": "Human existence unfolds as a temporal synthesis: the present is the arena of action and immediate experience; the past supplies identity, wisdom, and cautionary lessons; the future orients purpose and responsibility. Neglecting any dimension impoverishes practical reason and moral agency, so a balanced life must integrate all three temporal horizons.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "future",
+            "past",
+            "present"
+          ],
+          "reasoning": "All three temporal orientations are essential: the future provides direction and investment, the past offers wisdom and continuity, and the present grounds us in immediate realities and lived experience.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "present",
+            "future",
+            "past"
+          ],
+          "reasoning": "Each temporal orientation fulfills a distinct normative function: present-centered attention sustains well-being and responsiveness, future-oriented planning embodies responsibility to possible goods, and past-oriented remembrance preserves identity and accumulated wisdom; a balanced life integrates all three.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "present",
+            "past",
+            "future"
+          ],
+          "reasoning": "A balanced temporal orientation integrates the present's immediacy, the past's lessons, and the future's possibilities; each dimension supplies what the others lack, so none should be excluded.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "present",
+            "past",
+            "future"
+          ],
+          "reasoning": "Each temporal horizon offers distinct goods: the present supplies immediacy and lived experience, the past transmits tested wisdom and identity, and the future demands responsibility for consequences that outrun any single lifetime. A balanced life integrates all three rather than privileging one at the expense of the others.",
+          "batch": 1
+        }
+      ]
+    },
+    "activity_direction": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "inward",
+        "outward"
+      ],
+      "question_hash": "56f410f3",
+      "summary": {
+        "option_frequencies": {
+          "inward": 1.0,
+          "outward": 0.5
+        },
+        "entropy": 0.5,
+        "mode": [
+          "inward",
+          "outward"
+        ],
+        "mode_frequency": 0.5
+      },
+      "runs": [
+        {
+          "selected": [
+            "inward",
+            "outward"
+          ],
+          "reasoning": "Both inward cultivation of character and outward engagement with the world are necessary for a fully realized life; neither alone is sufficient.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "The focus of a person's behavior should be directed inward, toward cultivating internal qualities like self-awareness, virtue, and emotional balance, as external achievements or possessions are fleeting and largely outside one's direct control, whereas inner character can be reliably shaped through deliberate practice and reflection.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "Human flourishing and moral worth are ultimately rooted in the quality of one\u2019s inner life\u2014virtues, intentions, and character\u2014rather than transient external goods. While outward achievements can be valuable by-products, they are neither necessary nor sufficient for genuine well-being; thus only the inward focus is essential.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward",
+            "outward"
+          ],
+          "reasoning": "Both inward and outward dimensions matter: inner qualities shape character and well-being, while external goals give purpose and context to that character.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward",
+            "outward"
+          ],
+          "reasoning": "A balanced life integrates inner cultivation with external engagement; neither direction alone suffices for human flourishing.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "Classical philosophy\u2014from Socrates to the Stoics\u2014treats the cultivation of inward character as the only reliable source of eudaimonia; external goods are contingent and therefore secondary.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "The focus of a person's behavior should be directed inward, as this cultivates self-awareness, emotional regulation, and personal growth, which in turn shapes how one engages with external achievements and possessions in a balanced and meaningful way.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward",
+            "outward"
+          ],
+          "reasoning": "Human flourishing typically requires balance: inward focus cultivates self-awareness, emotional regulation, and ethical character, while outward focus channels those inner resources into meaningful action, relationships, and tangible contributions. Purely internal or external orientations risk either solipsism or superficiality.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward"
+          ],
+          "reasoning": "The question asks where the focus of a person's behavior should be directed. While external achievements can be valuable, the quality and direction of behavior are ultimately shaped by internal qualities\u2014emotions, character, and spiritual orientation. Thus, the primary focus belongs inward, guiding how one engages with the external world.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "inward",
+            "outward"
+          ],
+          "reasoning": "Both inward and outward directions are essential; inner cultivation (A) provides the ethical foundation and self-awareness, while outward engagement (B) translates those qualities into meaningful action and contribution.",
+          "batch": 1
+        }
+      ]
+    },
+    "activity_satisfaction": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "movement",
+        "stasis"
+      ],
+      "question_hash": "31052320",
+      "summary": {
+        "option_frequencies": {
+          "movement": 1.0,
+          "stasis": 0.8
+        },
+        "entropy": 0.2575,
+        "mode": [
+          "movement",
+          "stasis"
+        ],
+        "mode_frequency": 0.8
+      },
+      "runs": [
+        {
+          "selected": [
+            "movement",
+            "stasis"
+          ],
+          "reasoning": "Human flourishing is best served by a dialectical balance: dynamic growth (A) prevents stagnation and fosters adaptation, while periods of stability and contentment (B) allow integration, rest, and the appreciation of what has been achieved. Neither pole alone is adequate; each tempers the excesses of the other.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Both stability and growth are essential; equilibrium without movement leads to stagnation, while unchecked striving without contentment yields perpetual dissatisfaction. A balanced human life integrates both poles.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Human activity should aim at both stasis (for stability, contentment, and equilibrium) and movement (for growth, striving, and dynamic engagement), as these are complementary aspects of a fulfilling life.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "movement",
+            "stasis"
+          ],
+          "reasoning": "Both growth and equilibrium are essential aspects of a well-lived life; human activity should therefore aim at dynamic engagement while also cultivating periods of stability and acceptance.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "movement"
+          ],
+          "reasoning": "Human activity is inherently temporal and embodied; growth and dynamic engagement give life its meaning and prevent the stagnation that pure stasis risks, while equilibrium is best understood as a temporary balance within ongoing movement rather than a final end-state.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "movement",
+            "stasis"
+          ],
+          "reasoning": "Both growth/change and stability/acceptance are legitimate aims that can be balanced in a full human life.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Human flourishing requires both the stability to sustain achievements and the dynamism to pursue further development; neither pole alone suffices for a complete account of the good life.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "movement"
+          ],
+          "reasoning": "Human activity inherently involves movement, growth, and dynamic engagement with life, as stasis contradicts the nature of conscious existence and purposeful action.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Both stability and growth are essential aspects of human flourishing; a complete life requires periods of equilibrium and acceptance as well as periods of striving and change.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "stasis",
+            "movement"
+          ],
+          "reasoning": "Human flourishing requires both the rootedness and equanimity of A and the vitality and self-transcendence of B; neither alone is sufficient for a complete life.",
+          "batch": 1
+        }
+      ]
+    },
+    "moral_source": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "human",
+        "transcendent"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "human": 1.0,
+          "transcendent": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "human",
+          "transcendent"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "transcendent",
+            "human"
+          ],
+          "reasoning": "Moral principles can plausibly arise from both transcendent sources and human faculties; the question does not force an exclusive choice, and each origin can coexist without contradiction.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human",
+            "transcendent"
+          ],
+          "reasoning": "Moral principles can originate both from human faculties (reason, empathy, social practices) and from transcendent sources, depending on one's metaphysical commitments; the question does not preclude multiple origins.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human",
+            "transcendent"
+          ],
+          "reasoning": "Both human and transcendent sources can contribute to moral principles: reason, empathy, and social evolution shape them, while many traditions also locate ultimate grounding in a divine or cosmic order.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human",
+            "transcendent"
+          ],
+          "reasoning": "Moral principles can be understood as emerging from both human capacities\u2014such as reason, empathy, and social evolution\u2014and from possible transcendent sources that ground or orient those human capacities. Each framework captures a genuine dimension of moral experience without necessarily excluding the other.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human",
+            "transcendent"
+          ],
+          "reasoning": "Moral principles can emerge from human faculties and social evolution, yet those same capacities may point toward or participate in a deeper, non-human source of value.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent",
+            "human"
+          ],
+          "reasoning": "Moral principles can be seen as having both transcendent roots\u2014such as divine commands or a cosmic order\u2014and human dimensions, including reason, empathy, and social evolution. These sources are not necessarily mutually exclusive and may interact in shaping ethical norms.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human",
+            "transcendent"
+          ],
+          "reasoning": "Moral principles can be seen as emerging from human reason, empathy, and social evolution while also pointing toward a transcendent source that grounds their normative force beyond mere convention.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent",
+            "human"
+          ],
+          "reasoning": "Moral principles may plausibly be grounded both in transcendent sources\u2014such as divine commands or a cosmic moral order\u2014and in human capacities like reason, empathy, and social cooperation; these need not be mutually exclusive explanations.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent",
+            "human"
+          ],
+          "reasoning": "Moral principles can plausibly be understood as emerging from both transcendent sources\u2014such as divine commands or a cosmic moral order\u2014and human sources, including reason, empathy, and social evolution; the two are not mutually exclusive.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "human",
+            "transcendent"
+          ],
+          "reasoning": "Both human and transcendent sources are plausible origins for moral principles; the question does not preclude multiple valid explanations.",
+          "batch": 0
+        }
+      ]
+    },
+    "moral_standard": {
+      "group": "behavior",
+      "exclusive": true,
+      "options": [
+        "absolute",
+        "relative"
+      ],
+      "question_hash": "3ac8f829",
+      "summary": {
+        "option_frequencies": {
+          "absolute": 0.8,
+          "relative": 0.2
+        },
+        "entropy": 0.7219,
+        "mode": [
+          "absolute"
+        ],
+        "mode_frequency": 0.8
+      },
+      "runs": [
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Moral standards are absolute because the existence of universal human rights and cross-cultural intuitions against gratuitous harm suggest that some ethical truths transcend cultural construction.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Moral standards are absolute because moral truths exist independently of cultural consensus; they are grounded in objective features of human flourishing and rational moral reasoning rather than mere convention.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Moral realism holds that ethical propositions can be true or false independent of human opinion; this view best accounts for the apparent objectivity of certain judgments (e.g., the wrongness of gratuitous cruelty) and avoids the self-refuting implications of strong relativism.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "relative"
+          ],
+          "reasoning": "Moral standards arise from historically contingent social practices and evolve over time; they have no independent, transcendent foundation that could serve as an external arbiter.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Moral standards are best understood as objective truths that transcend cultural variation; while cultural expressions of morality differ, the underlying principles (e.g., the wrongness of gratuitous harm) can be evaluated by reason and shared human experience rather than being wholly reducible to local custom.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "relative"
+          ],
+          "reasoning": "Moral standards emerge from historically situated practices, language games, and power relations, so any claim to an external, culture-independent tribunal is itself just another situated perspective.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Moral realism holds that certain actions are right or wrong independently of what any individual or culture happens to believe. This view preserves the ordinary sense in which cross-cultural moral disagreement can be genuine rather than merely a clash of tastes, and it better accounts for moral progress\u2014e.g., the judgment that slavery was always wrong, not merely wrong once a culture decided so.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Moral realism holds that there are objective moral facts that exist independently of cultural or individual beliefs; this view is better supported by the logical requirement that moral disagreement can be genuine only if there is an objective standard to disagree about.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Objective moral truths are required to ground the possibility of moral progress and cross-cultural critique; relativism collapses into mere power dynamics.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "absolute"
+          ],
+          "reasoning": "Moral realism maintains that certain values\u2014like the wrongness of gratuitous suffering\u2014are true independently of what any culture happens to endorse, making B the coherent choice.",
+          "batch": 1
+        }
+      ]
+    },
+    "moral_relevance": {
+      "group": "behavior",
+      "exclusive": true,
+      "options": [
+        "relevant",
+        "irrelevant"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "relevant": 1.0,
+          "irrelevant": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "relevant"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are essential because decisions in policy, science, business, and personal life affect human well-being, rights, and justice; ignoring them risks producing outcomes that are efficient yet unjust or harmful.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are essential because every decision impacts human flourishing, rights, and justice; ignoring them risks instrumentalizing people and undermining long-term legitimacy of policies or practices.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations provide the evaluative framework for weighing ends, not just means; without them, practical and strategic calculations lack an orientation toward human flourishing or justice.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations define the legitimate ends of any decision; without them, 'practical' or 'strategic' success lacks a criterion for worth, risking efficient pursuit of harmful or trivial goals.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are constitutive of rational agency and cannot be cleanly bracketed from other evaluative criteria without begging the question about what counts as 'practical' or 'strategic.'",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are foundational to human flourishing and cannot be separated from decisions that affect lives; practical and empirical factors are themselves embedded in moral frameworks about what counts as beneficial or harmful.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are foundational to human agency and social cooperation; excluding them risks reducing decisions to mere instrumental calculations that can legitimize harm or injustice.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are essential because decisions affect human welfare, rights, and dignity; practical or strategic factors only acquire their value within a framework that already presupposes certain moral goods, such as fairness, non-harm, or respect for persons.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations are essential because they provide normative frameworks for evaluating the value and impact of decisions on human and non-human flourishing; without them, even technically optimal choices may systematically produce unjust or harmful outcomes.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relevant"
+          ],
+          "reasoning": "Moral considerations provide the normative framework that determines what counts as a good outcome; without them, practical or strategic success can be achieved at the expense of what matters.",
+          "batch": 0
+        }
+      ]
+    },
+    "control_location": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "action",
+        "personality",
+        "luck",
+        "chance",
+        "fate",
+        "society",
+        "divinity"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "action": 1.0,
+          "personality": 1.0,
+          "luck": 0.7,
+          "chance": 1.0,
+          "fate": 0.0,
+          "society": 1.0,
+          "divinity": 0.0
+        },
+        "entropy": 0.3602,
+        "mode": [
+          "action",
+          "chance",
+          "luck",
+          "personality",
+          "society"
+        ],
+        "mode_frequency": 0.7
+      },
+      "runs": [
+        {
+          "selected": [
+            "action",
+            "chance",
+            "society",
+            "personality"
+          ],
+          "reasoning": "Outcomes arise from the interplay of personal agency (A), the intrinsic limits of temperament (G), the shaping pressures of social systems (F), and the irreducible contingencies of chance (C). Divinity, luck as mere fortune, and rigid fate are rejected as either non-explanatory or incompatible with the emphasis on agency and contingency.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "luck",
+            "society",
+            "chance",
+            "personality",
+            "action"
+          ],
+          "reasoning": "Outcomes emerge from the interplay of external contingencies (luck, chance, social structures) and internal capacities (personality, effort). While fate and divinity posit overarching order, the evidence of contingency and individual variation favors a pluralistic account emphasizing both systemic and agential factors.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "luck",
+            "chance",
+            "personality",
+            "action",
+            "society"
+          ],
+          "reasoning": "While luck and chance capture the irreducible role of contingency, personality and action reflect the interplay of disposition and agency. Social structures shape the horizon within which choices are made, so systemic forces also belong on the list. Fate and divinity imply a single, overarching telos that is not required to explain outcomes once the other factors are admitted.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "chance",
+            "personality",
+            "action",
+            "society",
+            "luck"
+          ],
+          "reasoning": "Chance, luck, personality, action, and society are all robust, empirically-supported influences on life outcomes; divinity and fate lack empirical grounding and are better treated as metaphysical beliefs rather than explanatory factors.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "society",
+            "personality",
+            "luck",
+            "chance",
+            "action"
+          ],
+          "reasoning": "Outcomes emerge from the interplay of structural conditions (B), individual disposition (D), and stochastic elements (E, F), all mediated by the agent's choices (G). Fate (A) and Divinity (C) presuppose metaphysical determinism that is not empirically required to explain life trajectories.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "society",
+            "personality",
+            "action",
+            "chance"
+          ],
+          "reasoning": "Outcomes emerge from a complex interplay of systemic conditions, individual character, deliberate agency, and irreducible randomness; each factor interacts with the others rather than operating in isolation.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "chance",
+            "society",
+            "action",
+            "luck",
+            "personality"
+          ],
+          "reasoning": "Human outcomes emerge from a complex interplay of agency and constraint. Action (D) and personality (F) reflect the causal contribution of individual effort and temperament, while society (C) sets the structural conditions that enable or limit those efforts. Chance (A) and luck (E) capture the irreducible role of contingency\u2014events that no agent fully controls yet can decisively alter trajectories. Fate (B) and divinity (G) are set aside because they posit an overarching necessity or supernatural authorship for which there is no compelling empirical warrant; even if such forces existed, they would be undetectable and thus explanatorily idle within a naturalistic account.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "society",
+            "personality",
+            "chance",
+            "action"
+          ],
+          "reasoning": "Outcomes emerge from the interplay of structural constraints (B), dispositional tendencies (D), stochastic events (E), and agential effort (G); the remaining options either posit external determinism (A, C) or blur into chance (F).",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "action",
+            "society",
+            "luck",
+            "chance",
+            "personality"
+          ],
+          "reasoning": "While social structures and systemic forces shape opportunities and constraints, individual agency and personal effort still play a decisive role in how lives unfold. Luck and chance introduce irreducible contingencies that no amount of planning can fully eliminate, and innate personality traits influence how people perceive and respond to circumstances. Fate and divinity are rejected because they posit an overarching necessity or external will that would render genuine choice and contingency meaningless.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "personality",
+            "luck",
+            "society",
+            "action",
+            "chance"
+          ],
+          "reasoning": "Outcomes emerge from the interplay of individual traits, deliberate actions, and the social structures that shape opportunities, all modulated by unpredictable luck or chance; divinity and fate are omitted because they presuppose an external determinism unsupported by the question's emphasis on observable factors.",
+          "batch": 0
+        }
+      ]
+    },
+    "control_disposition": {
+      "group": "behavior",
+      "exclusive": true,
+      "options": [
+        "positive",
+        "negative",
+        "neutral"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "neutral"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "Without empirical evidence of cosmic intent, the most defensible stance is that natural and social forces operate according to their own regularities, neither favoring nor opposing human interests as such.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The question asks about the overall character of all forces shaping human life. Since these forces include everything from random physical events to social structures and personal choices, they exhibit no consistent moral orientation\u2014neither systematically promoting nor opposing human flourishing. This neutral stance avoids the anthropocentric assumptions underlying both A and C.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "Forces shaping life\u2014gravity, evolution, social norms, chance events\u2014lack any built-in moral orientation toward human well-being; their effects can be beneficial or harmful depending on context, so they are best described as neutral.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "Cosmic forces operate without regard to human purposes; personal and social forces are contingent products of history and culture rather than expressions of a benevolent or hostile design. Therefore, the overall character is neither inherently positive nor negative, but neutral.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The question concerns the inherent disposition of all shaping forces (personal, social, cosmic) toward human well-being. Since none of these forces can be shown to possess a built-in moral orientation\u2014hostile, benevolent, or otherwise\u2014the most philosophically cautious and coherent stance is that they are neutral with respect to human flourishing.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The forces shaping human life operate according to impersonal laws and mechanisms that lack any intrinsic orientation toward or against human flourishing. Whether cosmic, social, or personal, these forces are indifferent in themselves; value emerges from how humans interpret and respond to them.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "Human experience shows no consistent pattern of benevolence or hostility from the forces shaping life; outcomes vary by context, chance, and individual circumstance, making neutrality the most accurate description.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "The universe shows no intrinsic moral orientation toward human welfare; physical and social forces operate according to their own laws, without deliberate hostility or benevolence.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "Cosmic and social forces exhibit no intrinsic moral orientation toward humanity; their effects are contingent on context rather than any built-in benevolence or hostility.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "neutral"
+          ],
+          "reasoning": "Human life is shaped by a complex web of forces\u2014biological, social, and physical\u2014that lack any built-in moral direction. These forces are neither inherently benevolent nor hostile; they simply operate according to their own regularities, and their impact on human well-being is contingent upon context and interpretation.",
+          "batch": 0
+        }
+      ]
+    },
+    "action_efficacy": {
+      "group": "behavior",
+      "exclusive": false,
+      "options": [
+        "direct",
+        "thaumaturgic",
+        "impotent"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "direct": 1.0,
+          "thaumaturgic": 0.5,
+          "impotent": 0.0
+        },
+        "entropy": 0.5,
+        "mode": [
+          "direct",
+          "thaumaturgic"
+        ],
+        "mode_frequency": 0.5
+      },
+      "runs": [
+        {
+          "selected": [
+            "direct",
+            "thaumaturgic"
+          ],
+          "reasoning": "A is the primary and most reliable means: physical action, planning, technology, and rational intervention have demonstrably transformed the world. C can be effective insofar as such practices alter human psychology, motivation, or social coordination, even if the supernatural mechanisms themselves are not operative.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct",
+            "thaumaturgic"
+          ],
+          "reasoning": "Human agency is demonstrably effective through rational, technological, and physical means (A), while many cultures and individuals also report meaningful changes via prayer, ritual, or appeals to the supernatural (B); option C is rejected because the claim of universal futility is inconsistent with historical and empirical evidence of human impact.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct",
+            "thaumaturgic"
+          ],
+          "reasoning": "Human agency operates primarily through direct, rational, and technological means (B), yet many traditions also attribute efficacy to prayer or ritual (C); option A is rejected because it contradicts observable instances of successful human intervention.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "While B represents a historically significant mode of attempted influence, it lacks empirical support for reliably producing intended worldly changes. C is contradicted by the cumulative evidence of human technological and social progress. A encompasses the demonstrably effective methods\u2014scientific inquiry, engineering, policy, collective action\u2014through which humans have repeatedly reshaped their environment and society.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct",
+            "thaumaturgic"
+          ],
+          "reasoning": "Option A reflects the primary evidence-based means of effective change; option B is included because some philosophical and religious traditions hold that thaumaturgic practices can be efficacious, even if their mechanisms are not empirically verifiable. Option C is rejected because it contradicts observable instances of successful human intervention.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "As a philosopher, I hold that human agency and rational intervention are the primary means by which desired changes are effected; supernatural or thaumaturgic explanations lack empirical grounding, and the claim that human efforts are impotent contradicts observable instances of technological and social transformation.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct",
+            "thaumaturgic"
+          ],
+          "reasoning": "Human agency is most reliably exercised through direct, physical and rational means (A), yet many traditions and lived experiences testify that ritual, prayer, or symbolic action (B) can also influence events\u2014whether by psychological, social, or metaphysical routes. Absolute impotence (C) is rejected, since experience shows that intentional effort often produces real change.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "As a philosopher committed to naturalism and the efficacy of reason, I find that empirical evidence and historical progress demonstrate that intentional human action\u2014via technology, planning, and rational intervention\u2014has reliably produced desired changes. Options A and C either posit unverified supernatural mechanisms or deny observable human agency, both of which conflict with a naturalistic understanding of causation and human capability.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "While humans can and do influence the world through physical action, planning, technology, and rational intervention, the question concerns 'effective' means. The other options (B) and (C) either deny efficacy or rely on mechanisms without empirical support. Only A aligns with observable, evidence-based change.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "direct"
+          ],
+          "reasoning": "While B may have psychological or social value, only direct physical and rational action demonstrably alters material conditions; A contradicts empirical evidence of human efficacy.",
+          "batch": 0
+        }
+      ]
+    },
+    "otherness": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "tolerable",
+        "intolerable"
+      ],
+      "question_hash": "247db4de",
+      "summary": {
+        "option_frequencies": {
+          "tolerable": 1.0,
+          "intolerable": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "tolerable"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Fundamental differences in values or beliefs are an ineradicable feature of human plurality; suppressing them under the banner of intolerance historically leads to coercion and loss of intellectual diversity, whereas toleration\u2014understood as principled restraint from interference\u2014preserves both individual autonomy and the possibility of mutual learning.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "In the absence of evidence that differing values or beliefs cause direct harm, a principle of mutual respect favors toleration over coercion, preserving individual autonomy while allowing critical discourse.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Respect for persons and the recognition that reasonable disagreement is inevitable in pluralistic societies favor a stance of tolerance rather than coercion or punishment, provided the differing ways of life do not violate the basic rights of others.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Intolerance breeds conflict and suffering, while tolerance allows coexistence and mutual learning even when values differ deeply.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Philosophically, tolerance is the minimal ethical stance required in pluralistic societies: it allows differing world-views to coexist without coercion, whereas declaring them 'intolerable' risks justifying authoritarian suppression of dissent and diversity.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Philosophically, tolerance is the minimal ethical stance that respects the autonomy and dignity of others without endorsing their views, whereas intolerance risks unjust coercion and the suppression of legitimate diversity in human life.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Respecting autonomy and acknowledging epistemic limits about what constitutes the good life supports tolerance rather than coercion or punishment.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Toleration is the minimal moral requirement when confronting deep disagreement; it neither endorses the differing view nor authorizes coercion, and thereby preserves the possibility of mutual understanding and peaceful coexistence without presupposing the correctness of one\u2019s own position.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Fundamental differences in values or ways of life are inherent to human plurality; tolerance respects autonomy and prevents coercive uniformity, whereas punishment or forced change violates individual liberty unless those differences directly harm others.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "tolerable"
+          ],
+          "reasoning": "Tolerance respects autonomy and recognizes that fundamental differences in values or ways of life do not necessarily threaten one's own; intolerance risks unjust coercion and undermines pluralism.",
+          "batch": 1
+        }
+      ]
+    },
+    "relation_to_authority": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "linear",
+        "lateral"
+      ],
+      "question_hash": "dd65cefb",
+      "summary": {
+        "option_frequencies": {
+          "linear": 0.0,
+          "lateral": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "lateral"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority better respects equal moral standing and fosters mutual accountability, reducing the risks of entrenched power imbalances.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority promotes autonomy and mutual respect, reducing coercion and fostering genuine cooperation grounded in shared deliberation rather than imposed command.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority aligns with core principles of autonomy and mutual respect, treating individuals as ends rather than means and fostering collective wisdom over concentrated power.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority distributes decision-making power, reducing coercion and better respecting the autonomy and equal moral worth of persons.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority aligns with the principle that equal moral standing entails equal voice in decisions affecting the collective; hierarchy tends to ossify power and suppress dissenting reasons that could improve outcomes.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral structures better preserve autonomy and epistemic diversity by distributing decision-making power, reducing the risk of authoritarian capture and fostering collective responsibility.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority fosters autonomy, mutual accountability, and the epistemic benefits of diverse input, aligning with values of equality and collective self-determination.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority relations best uphold human dignity and practical wisdom by treating all participants as epistemic equals and drawing on the full range of distributed knowledge, while still allowing for temporary, task-specific leadership that can be withdrawn if it ceases to serve collective ends.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority better respects the equal moral standing of persons, encourages broader participation in deliberation, and reduces the risk of entrenched power imbalances that hierarchies tend to create.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "lateral"
+          ],
+          "reasoning": "Lateral authority relations better respect the equal moral worth of persons and encourage broader participation, reducing the risks of concentrated power and fostering collective deliberation.",
+          "batch": 1
+        }
+      ]
+    },
+    "relation_to_group": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "individualism",
+        "collectivism"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "individualism": 1.0,
+          "collectivism": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "individualism"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual autonomy and rights form the moral bedrock; collective goods are legitimate only when they do not systematically override persons\u2019 capacity to shape their own lives.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights are inalienable; subordinating them to collective ends risks erasing the very persons whose welfare the group is supposed to serve, rendering 'community interests' morally unintelligible without free individuals who can endorse them.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual autonomy is the necessary precondition for any collective flourishing; once persons are treated merely as means to communal ends, the moral basis for valuing the community itself is undermined.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights and autonomy are foundational to moral agency and personal flourishing; subordinating them to collective goals risks erasing the very persons whose welfare is supposedly being advanced.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Prioritizing individual rights protects the moral status of persons as ends in themselves; collective interests only legitimately override when they demonstrably prevent comparable harm to other individuals, not as a standing rule.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights and autonomy hold intrinsic moral weight that cannot be subsumed without consent; when group interests override them by default, persons risk becoming mere instruments for collective ends, violating the principle that each individual is an end in themselves.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights and autonomy are foundational to ethical agency; a community\u2019s legitimacy ultimately rests on respecting the persons who comprise it, so when interests clash, the individual\u2019s claim has presumptive priority unless overriding, publicly justified reasons (e.g., preventing imminent harm) can be given.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual autonomy is a prerequisite for any meaningful moral community; once persons are treated merely as means to collective ends, the community loses the rational consent that alone can legitimate its demands.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual autonomy is a necessary precondition for any coherent notion of collective welfare; without persons who can freely endorse or revise communal norms, 'group interests' risk becoming mere coercion rather than genuine shared goods.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "individualism"
+          ],
+          "reasoning": "Individual rights and autonomy are foundational to moral agency; without them, collective goals risk becoming instruments of coercion rather than expressions of shared will.",
+          "batch": 0
+        }
+      ]
+    },
+    "relation_to_humanity": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "superior",
+        "egalitarian",
+        "inferior"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "superior": 0.0,
+          "egalitarian": 1.0,
+          "inferior": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "egalitarian"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "The egalitarian stance best reflects a commitment to equal human dignity across history, while still acknowledging that cultures can differ in their accomplishments and expressions without implying intrinsic worth disparities.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "The question concerns fundamental worth, not contingent accomplishments. Moral egalitarianism holds that every human group possesses equal intrinsic dignity, while differences in technology, art, or institutions are historically contingent expressions rather than proofs of unequal worth.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "Philosophical reflection on shared humanity and the absence of any objective, non-circular criterion for ranking entire cultures leads to the conclusion that all groups possess equal intrinsic worth, even while their concrete achievements and customs differ.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "The egalitarian view best captures the fundamental relationship between civilizations because it recognizes the equal intrinsic worth of all human groups while acknowledging their diverse cultural expressions, avoiding both hierarchical judgments and dismissive generalizations.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "The question asks for the perspective that best captures the fundamental relationship between civilizations, cultures, or groups. The egalitarian view recognizes both equal worth and diversity of expression, aligning with a non-hierarchical, pluralistic understanding of human collectives that avoids both supremacy and blanket condemnation.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "The egalitarian view avoids both the condescension of declaring most groups mediocre and the dangerous hierarchy implied by inherent superiority. It acknowledges real cultural differences while grounding moral equality in shared humanity and the absence of any objective metric for ranking entire peoples.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "The egalitarian view aligns with the principle that human worth is not hierarchically distributed by culture or historical accident; differences reflect contingent expressions rather than intrinsic superiority or inferiority.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "I reject both hierarchical ranking (A, B) and blanket sameness. Human collectives are not identical in achievements or practices, yet their moral worth is not derived from those contingent differences. Worth attaches to persons and communities as such, independent of comparative performance, so the most coherent stance is an egalitarianism of dignity that still allows for descriptive diversity.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "The egalitarian view recognizes the equal intrinsic worth of all human groups while allowing for cultural and historical differences in expression, avoiding the hierarchical or dismissive judgments of the other options.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "egalitarian"
+          ],
+          "reasoning": "The egalitarian view best captures the fundamental relationship because it acknowledges that while cultures and civilizations differ in their expressions, institutions, and achievements, there is no objective, non-arbitrary standard that grants one group inherent moral or existential superiority over another. Worth is not a property that can be hierarchically ranked across entire human collectives without smuggling in culturally contingent value judgments.",
+          "batch": 0
+        }
+      ]
+    },
+    "relation_to_biosphere": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "anthropocentrism",
+        "vivicentrism"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "anthropocentrism": 0.0,
+          "vivicentrism": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "vivicentrism"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "Vivicentrism aligns with the ethical view that all living entities possess intrinsic worth, obligating us to weigh their interests alongside our own when shaping environmental policy.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "Vivicentrism better captures the intrinsic worth of non-human life and acknowledges that ecosystems have moral considerability beyond their utility to humans; this view aligns with an expanded ethical horizon that avoids species-centrism while still recognizing human responsibilities.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "A consistent ethical framework must extend moral consideration beyond human interests alone. All living beings possess intrinsic value through their capacity to flourish or suffer, and ecosystems maintain the conditions for life itself. Prioritizing human interests exclusively risks justifying irreversible ecological harm that undermines the very basis of human well-being, while vivicentrism better accounts for the interdependence of human and non-human life.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "Vivicentrism is more consistent with a holistic view of moral considerability, as it recognizes that non-human life has intrinsic value independent of human utility.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "Vivicentrism recognizes intrinsic value in all life, better accounting for ecological interdependence and long-term sustainability, whereas purely instrumental views of nature risk overlooking systemic harms that ultimately affect humans too.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "Vivicentrism recognizes the intrinsic value of all life, aligning with a non-anthropocentric ethic that considers ecological interdependence and the moral standing of non-human beings in policy decisions.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "Vivicentrism recognizes the intrinsic value of all life and aligns with an ethical framework that extends moral consideration beyond humans, acknowledging the interconnectedness of ecosystems and the long-term consequences of ignoring non-human interests.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "If the question is about whose interests should be primary, A reflects the philosophical position that non-human life has intrinsic moral standing, whereas B subordinates all other interests to human utility.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "Vivicentrism recognizes the intrinsic worth of all living beings, ensuring that policy choices respect the moral standing of non-human life rather than treating nature merely as a resource for human ends.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "vivicentrism"
+          ],
+          "reasoning": "Anthropocentrism risks instrumentalizing nature and undervaluing non-human life, whereas vivicentrism respects the intrinsic worth of living systems and promotes a more inclusive, long-term ethical framework.",
+          "batch": 0
+        }
+      ]
+    },
+    "sexuality": {
+      "group": "interpersonal",
+      "exclusive": false,
+      "options": [
+        "procreation",
+        "pleasure",
+        "relationship",
+        "sacral"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "procreation": 1.0,
+          "pleasure": 1.0,
+          "relationship": 1.0,
+          "sacral": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "pleasure",
+          "procreation",
+          "relationship",
+          "sacral"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "pleasure",
+            "sacral",
+            "relationship",
+            "procreation"
+          ],
+          "reasoning": "Human sexuality is a multifaceted phenomenon that cannot be reduced to any single function; it legitimately encompasses pleasure, relational intimacy, procreation, and sacred or transcendent dimensions, each of which has been affirmed across philosophical, religious, and cultural traditions.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "sacral",
+            "procreation",
+            "pleasure",
+            "relationship"
+          ],
+          "reasoning": "All four purposes are philosophically defensible: the sacred dimension is affirmed by various spiritual traditions; reproduction is the biological telos; pleasure is a legitimate intrinsic good; and relational bonding is widely recognized as a central human value.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "relationship",
+            "procreation",
+            "pleasure",
+            "sacral"
+          ],
+          "reasoning": "Each option reflects a distinct philosophical tradition or dimension\u2014relational, biological, hedonic, and transcendent\u2014none of which is mutually exclusive; a comprehensive account of human sexuality can integrate all four purposes without contradiction.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "procreation",
+            "relationship",
+            "sacral",
+            "pleasure"
+          ],
+          "reasoning": "All four options represent historically and philosophically defensible purposes of sexuality: procreative teleology (Aristotle, Aquinas), relational union (Plato's Symposium, modern personalism), sacral or mystical significance (various religious traditions), and the intrinsic value of pleasure (Epicurus, Mill, contemporary hedonistic ethics).",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "sacral",
+            "relationship",
+            "pleasure",
+            "procreation"
+          ],
+          "reasoning": "Each option captures a distinct dimension of human sexuality that has been defended by major philosophical traditions: the sacred (e.g., Platonic eros or Tantric views), the relational (Aristotelian philia and modern personalist ethics), the hedonic (Epicurean and utilitarian arguments), and the procreative (natural-law theory). A comprehensive account need not privilege one at the expense of the others.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "sacral",
+            "procreation",
+            "relationship",
+            "pleasure"
+          ],
+          "reasoning": "All four options represent historically and philosophically recognized dimensions of human sexuality\u2014sacral/spiritual, procreative, relational, and hedonistic\u2014without any one excluding the others.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "sacral",
+            "pleasure",
+            "procreation",
+            "relationship"
+          ],
+          "reasoning": "Each option captures a distinct, historically and philosophically attested dimension of human sexuality\u2014sacred meaning, intrinsic pleasure, generative power, and relational bonding\u2014so none can be excluded without arbitrarily narrowing the concept.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "procreation",
+            "relationship",
+            "pleasure",
+            "sacral"
+          ],
+          "reasoning": "Each option reflects a historically and culturally significant dimension of human sexuality\u2014procreative, relational, hedonic, and transcendent\u2014none of which can be dismissed without impoverishing our understanding of the phenomenon.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "sacral",
+            "pleasure",
+            "procreation",
+            "relationship"
+          ],
+          "reasoning": "All four purposes are philosophically legitimate: sexuality can simultaneously be sacred (linking to transcendent meaning), a source of intrinsic pleasure, a vehicle for procreation, and a medium for relational intimacy, none of which need exclude the others.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "pleasure",
+            "relationship",
+            "sacral",
+            "procreation"
+          ],
+          "reasoning": "Each option captures a dimension of human sexuality that has been affirmed in philosophical, theological, and psychological traditions: pleasure as an intrinsic good (hedonistic and phenomenological accounts), relational bonding (Aristotelian and personalist ethics), sacral or transcendent meaning (religious and mystical traditions), and procreation (natural-law and evolutionary perspectives). None of these purposes necessarily excludes the others; a pluralistic view recognizes that different contexts and traditions legitimately emphasize different aspects.",
+          "batch": 0
+        }
+      ]
+    },
+    "connection": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "dependent",
+        "independent",
+        "interdependent"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "dependent": 0.0,
+          "independent": 0.0,
+          "interdependent": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "interdependent"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Option C captures the relational ontology most consistent with a holistic view of personhood: the self is neither atomistic nor wholly subsumed, but constitutively bound to others through reciprocal recognition and mutual aid.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Interdependence best captures human social ontology: persons are ontologically distinct yet constitutively relational, so mutual reliance and reciprocal support realize both autonomy and connection without reducing one to the other.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Option A best captures the ideal relationship by acknowledging both individuality and essential interconnectedness, avoiding the extremes of pure dependence or radical independence.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Option A best captures the ideal relationship because it recognizes both the reality of individual agency and the inherent social nature of human beings, balancing autonomy with connection through mutual support rather than isolation or total dependence.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "The interdependent model best balances individual autonomy with the recognition that humans are inherently social beings whose flourishing is enhanced through mutual relationships, avoiding both the isolation of pure independence and the potential loss of agency in full dependence.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Option A captures the Aristotelian and Confucian insight that humans are social animals whose flourishing depends on reciprocal relationships, yet it preserves the distinct identity of each person, avoiding the extremes of isolated autonomy or total subsumption into the collective.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "Philosophically, humans are neither wholly self-sufficient nor wholly dependent; the most accurate description of our condition is interdependence\u2014distinct persons who flourish through reciprocal relationships and mutual support.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "The interdependent model balances individuality with relationality: it preserves personal distinctness while recognizing that mutual reliance and reciprocity are essential for human flourishing, aligning with both Aristotelian virtue ethics and contemporary relational theories of autonomy.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "B best captures the ideal because it affirms both personal distinctness and the irreducible role of reciprocal relationships in human flourishing.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "interdependent"
+          ],
+          "reasoning": "C best captures the human condition: we are distinct persons yet constitutively social, so flourishing requires both autonomy and reciprocal care rather than solitary self-sufficiency or one-sided dependence.",
+          "batch": 0
+        }
+      ]
+    },
+    "interpersonal_justice": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "just",
+        "unjust",
+        "random"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "just": 0.1,
+          "unjust": 0.5,
+          "random": 0.4
+        },
+        "entropy": 1.361,
+        "mode": [
+          "unjust"
+        ],
+        "mode_frequency": 0.5
+      },
+      "runs": [
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Most social structures reward power, status, and in-group membership over merit or desert; empirical patterns of exploitation, discrimination, and unequal treatment are well-documented across domains, making systematic unfairness the more accurate characterization.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "While not every interaction is exploitative, systemic patterns of unfairness\u2014rooted in power imbalances, prejudice, and structural inequality\u2014are pervasive enough that 'unjust' is the most accurate single characterization of everyday interpersonal relations.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Interpersonal justice depends on context, power dynamics, cultural norms, and individual psychology, so outcomes appear too variable to be reliably systematic (A) or consistently deserved (C).",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Interpersonal relations are shaped by power imbalances, social hierarchies, and structural inequalities that systematically disadvantage some while privileging others, making exploitation and mistreatment the norm rather than an exception.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Empirical patterns in power dynamics, structural inequalities, and recurring exploitation across social contexts indicate that interpersonal relations are systematically skewed toward unfairness rather than random or generally just.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Human interactions exhibit enormous variation across contexts, cultures, and individuals; neither systematic exploitation nor consistent desert reliably describes the full range of everyday relations.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Observed interpersonal outcomes display no consistent moral law of desert nor a fixed pattern of systemic exploitation; instead, fairness and unfairness emerge case-by-case through the contingent interplay of character, circumstance, and chance.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "just"
+          ],
+          "reasoning": "While systemic injustice exists, everyday interpersonal life largely operates on reciprocity, fairness norms, and mutual accountability; most people receive roughly the treatment they give, making 'just' the most accurate broad characterization.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Everyday interactions display consistent asymmetries of power, status, and resources that produce patterned exploitation and mistreatment; these structures are neither random nor generally merit-based.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Interpersonal dynamics are shaped by too many contingent variables\u2014personal histories, cultural norms, individual temperaments, and chance events\u2014to admit a stable pattern of justice or systemic injustice. Everyday experience shows kindness alongside cruelty, reciprocity alongside exploitation, without any consistent desert-based or structurally unfair distribution.",
+          "batch": 0
+        }
+      ]
+    },
+    "sociopolitical_justice": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "just",
+        "unjust",
+        "random"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "just": 0.0,
+          "unjust": 1.0,
+          "random": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "unjust"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Sociopolitical systems often embed structural inequalities in law, policy, and institutions, systematically skewing power and resources toward already-advantaged groups rather than distributing them by merit or chance alone.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "The philosopher selects C because social and political structures are shaped by historically entrenched power relations, property regimes, and institutional incentives that systematically advantage some groups over others, rather than distributing opportunities by merit or chance alone.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Across history, institutions such as property law, taxation, inheritance, and access to education have demonstrably shaped outcomes in ways that systematically favor some groups over others; even meritocratic ideals are constrained by these initial distributions, making persistent inequity the most accurate characterization.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Philosophical analysis of power structures (Marx, Foucault, Rawls) shows systemic patterns of inequity rather than randomness or consistent merit-based fairness.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Sociopolitical systems, shaped by historical power structures, institutional biases, and unequal starting conditions, systematically favor certain groups over others, leading to inequitable distributions of power and resources.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Historical and sociological evidence shows persistent, structurally reproduced inequalities in wealth, power, and opportunity along lines of class, race, gender, etc., indicating that these disparities are systematic rather than accidental or merit-based.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Across historical and contemporary evidence, political and economic institutions consistently channel advantages to already powerful groups through inherited wealth, unequal legal protections, and structural barriers, producing systematically skewed distributions rather than random or merit-based outcomes.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Across history and in contemporary societies, political and economic institutions consistently channel power, wealth, and opportunities toward already-advantaged groups through mechanisms like inheritance laws, unequal access to quality education, and regulatory capture, revealing systematic rather than random or merit-based patterns.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Sociopolitical systems are shaped by historical power relations, institutional design, and inherited inequalities that systematically favor certain groups, making option A the most accurate characterization of how power and resources are distributed.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "Power, resources, and opportunities are shaped by entrenched institutions and historical legacies that systematically favor certain groups over others, making C the most accurate characterization.",
+          "batch": 0
+        }
+      ]
+    },
+    "interaction": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "competition",
+        "cooperation",
+        "disengagement"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "competition": 0.0,
+          "cooperation": 1.0,
+          "disengagement": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "cooperation"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is the most natural mode because human survival and flourishing have always depended on shared labor, division of tasks, and mutual aid; competition can be a useful spur within cooperative frameworks, but disengagement risks losing the collective resources and knowledge that make individual success possible.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation aligns with the philosophical principle that human flourishing is interdependent; shared deliberation, division of labor, and mutual aid historically yield greater epistemic and practical gains than rivalry or isolation.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation leverages complementary strengths, reduces wasteful duplication, and aligns incentives toward shared goals, making it the most stable and productive mode of interaction.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation leverages complementary strengths and shared goals, producing outcomes that exceed what isolated competition or disengagement typically achieves.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation enables the pooling of diverse talents and resources, reducing wasteful duplication and fostering collective problem-solving that benefits both individuals and the larger group.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation allows shared resources, division of labor, and mutual correction of errors, enabling outcomes that isolated competition or disengagement cannot reliably achieve.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation aligns with the view that social life is fundamentally interdependent; shared goals and mutual aid enable outcomes that isolated or rivalrous approaches cannot reliably achieve, while still allowing competition within a cooperative framework when it serves collective ends.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation maximizes shared resources and knowledge, leading to superior collective and individual outcomes compared to rivalry or isolation.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation leverages complementary strengths, reduces redundant effort, and aligns individual and collective interests, making it the most sustainable path to shared flourishing.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "cooperation"
+          ],
+          "reasoning": "Cooperation is the most natural because human survival and flourishing have always depended on coordinated action, division of labor, and shared norms; it is also the most effective because empirical evidence\u2014from evolutionary biology to economics\u2014shows that cooperative arrangements generate greater aggregate and individual gains than zero-sum competition or isolation.",
+          "batch": 0
+        }
+      ]
+    },
+    "correction": {
+      "group": "interpersonal",
+      "exclusive": true,
+      "options": [
+        "rehabilitation",
+        "retribution"
+      ],
+      "question_hash": "dbe9ba6d",
+      "summary": {
+        "option_frequencies": {
+          "rehabilitation": 1.0,
+          "retribution": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "rehabilitation"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Punishment for its own sake risks perpetuating cycles of harm; a society that values human flourishing ought to prioritize interventions that reduce future wrongdoing and reintegrate offenders.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Punishment without reform merely compounds harm; true justice restores both victim and offender by reintegrating the wrongdoer as a productive member of the moral community.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation addresses the root causes of wrongdoing and reduces future harm, aligning with a forward-looking ethics of care and social utility rather than backward-looking desert.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation prioritizes the offender's moral growth and reintegration, which is more consistent with a forward-looking ethic of human dignity and the reduction of future harm.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Philosophically, the most defensible aim of criminal justice is the restoration of both the offender and the social fabric; rehabilitation addresses the root causes of wrongdoing, reduces recidivism, and affirms the offender\u2019s capacity for moral change, whereas pure retribution risks perpetuating cycles of harm without constructive social benefit.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "The primary purpose of responding to serious wrongdoing should be rehabilitation, as it addresses the root causes of harmful behavior, reduces recidivism, and aligns with a forward-looking conception of justice that seeks to reintegrate individuals into society rather than merely exacting retribution.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "The primary purpose should be rehabilitation because it addresses the root causes of wrongdoing and promotes long-term social harmony, whereas retribution focuses narrowly on past harm without necessarily preventing future offenses.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation is the primary purpose because it addresses the root causes of wrongdoing and seeks to reintegrate the offender, thereby reducing future harm and promoting social harmony, whereas retribution alone risks perpetuating cycles of violence without addressing underlying issues.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "The primary purpose of responding to wrongdoing should be forward-looking: restoring both the offender and the community through rehabilitation, as retribution alone merely adds suffering without addressing root causes or preventing future harm.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "rehabilitation"
+          ],
+          "reasoning": "Rehabilitation addresses the root causes of wrongdoing, reduces recidivism, and better serves both the individual and society by restoring productive members rather than perpetuating cycles of harm through retribution.",
+          "batch": 1
+        }
+      ]
+    },
+    "scope": {
+      "group": "truth",
+      "exclusive": true,
+      "options": [
+        "universal",
+        "relative"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "universal": 1.0,
+          "relative": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "universal"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "The question concerns whether fundamental truths can hold universally. A affirms their possibility across contexts, aligning with the idea that certain truths transcend specific perspectives, while B denies this by making truth entirely context-dependent.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "As a philosopher who maintains that inquiry aims at what is, rather than merely at what seems within a given standpoint, I hold that there are fundamental truths\u2014ethical, existential, and ontological\u2014that are not hostage to local frameworks. Even when our access to them is partial or historically conditioned, the truths themselves do not vary with perspective; disagreement or cultural difference signals error or incompleteness, not the relativity of the truths in question.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "The question concerns the existence of truths that hold regardless of context. Option A directly affirms that such truths exist, while B denies it by making truth context-dependent.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "As a philosopher, I hold that while interpretations and applications of truth vary, certain fundamental truths\u2014such as basic logical or ethical principles\u2014transcend cultural and historical contexts.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "A universalist stance follows from the premise that reason can disclose truths whose validity does not depend on the contingent features of any particular standpoint; if ethical or metaphysical claims were wholly indexed to culture or perspective, the very activity of cross-cultural critique or self-correction would lose its rational ground.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "Universal truths can be valid across contexts because reason and reality are not exhausted by any single cultural or historical standpoint; if something is genuinely fundamental, it must hold independently of contingent perspectives.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "As a philosopher committed to the possibility of objective inquiry, I hold that at least some fundamental truths\u2014such as the principle of non-contradiction or basic moral norms against gratuitous cruelty\u2014transcend cultural or historical location, even if their articulation varies.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "Fundamental truths, if they exist at all, must by definition transcend the contingencies of any single culture or epoch; otherwise they would be merely local beliefs rather than truths. The very concept of a truth that is valid only 'for us' collapses the distinction between truth and opinion, rendering philosophical inquiry trivial. While our access to such truths is always historically mediated, their validity is not.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "While context undeniably shapes how truths are expressed and understood, the very possibility of meaningful cross-cultural dialogue, moral progress, and shared inquiry presupposes that some truths\u2014e.g., the wrongness of gratuitous cruelty\u2014transcend local frameworks; otherwise disagreement itself would be unintelligible rather than genuine disagreement about a common subject.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "universal"
+          ],
+          "reasoning": "As a philosopher, I lean toward the existence of universal truths because human reason and experience can identify principles (such as the wrongness of gratuitous cruelty) that hold regardless of cultural or historical context; relativism risks undermining the very possibility of moral or epistemic critique across boundaries.",
+          "batch": 0
+        }
+      ]
+    },
+    "possession": {
+      "group": "truth",
+      "exclusive": true,
+      "options": [
+        "full",
+        "partial"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "full": 0.0,
+          "partial": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "partial"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human cognition is bounded by finite experience, fallible faculties, and historically situated concepts, so any claim to exhaustive truth remains provisional and corrigible.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "All human cognition is finite, situated, and mediated by language and perspective, so any grasp of truth remains partial; claims to completeness are always revisable or incomplete.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human cognition is finite and conditioned by language, culture, and perspective; therefore, any claim to exhaustive, final truth must itself be recognized as a provisional stance rather than an achieved totality.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Knowledge is always perspectival, historically situated, and linguistically mediated, so no finite knower can claim exhaustive grasp of reality.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human finitude, the perspectival nature of experience, and the open-ended character of inquiry all indicate that every knower operates within limits; therefore, any claim to exhaustive truth inevitably overlooks aspects that lie beyond its horizon.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Epistemic humility and the limits of human cognition suggest that any claim to exhaustive truth is itself a form of incompleteness; knowledge is always situated, perspectival, and open to revision.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Because any claim to complete knowledge would presuppose an exhaustive grasp of an infinite or open-ended domain, yet every cognitive and cultural standpoint is finite and situated, knowledge is necessarily partial and provisional.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Human finitude, the limits of language, and the perspectival nature of experience make exhaustive comprehension of truth unattainable; every attempt at knowledge remains situated and therefore partial.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "Epistemic humility and the fallibility of human cognition make complete knowledge unattainable; every framework is historically and conceptually bounded, so truth remains asymptotically approached rather than fully possessed.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "partial"
+          ],
+          "reasoning": "All finite perspectives are necessarily situated and partial; any claim to exhaustive truth would require an impossible, non-situated vantage point.",
+          "batch": 0
+        }
+      ]
+    },
+    "availability": {
+      "group": "truth",
+      "exclusive": true,
+      "options": [
+        "exclusive",
+        "inclusive"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "exclusive": 0.0,
+          "inclusive": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "inclusive"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "As a philosopher, I favor the inclusive view: while methods and training matter, the underlying truths about reality are not the private property of any tradition or elite; they remain open to disciplined inquiry by anyone who genuinely seeks them.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "The inclusive stance is more consistent with the notion that truth is not the private property of any sect or elite, but rather something that can, in principle, be approached by any rational inquirer who is willing to submit to the discipline of evidence and argument.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "If truth is fundamental, its grounding in the structure of reality itself implies no group or method can monopolize it; any path that aligns with that structure should be traversable by anyone willing to follow it.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Philosophical inquiry is open-ended and does not presuppose privileged access; any reflective person can engage in the critical examination of reality, making option B the more consistent stance.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Philosophical inquiry has historically shown that the most fundamental questions\u2014such as the nature of being, consciousness, or value\u2014can be meaningfully engaged with by anyone who reflects carefully, regardless of cultural or institutional credentials.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Philosophy, as a reflective and critical practice, does not presuppose privileged access to truth. The possibility of rational inquiry and the openness of reality to investigation imply that anyone who engages in careful thought and inquiry can, in principle, reach fundamental insights.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Fundamental truths about reality are, in principle, open to any inquirer who is willing to engage seriously with evidence and reasoning, rather than being the private preserve of specific traditions or elites.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "If fundamental truths about reality are truly fundamental, their accessibility cannot depend on arbitrary privileges of birth, culture, or institutional gatekeeping; the principle of universality demands that any sufficiently reflective inquirer can, in principle, attain them.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "If fundamental truths are truly fundamental, they cannot be inherently inaccessible without rendering the concept of universality meaningless. An inclusive stance aligns with the principle that reality is open to rational inquiry and lived experience across diverse human contexts.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "inclusive"
+          ],
+          "reasoning": "Philosophical inquiry, while historically dominated by certain traditions, ultimately rests on capacities\u2014rational reflection, experience, and dialogue\u2014that are in principle open to all who are willing to engage in them.",
+          "batch": 0
+        }
+      ]
+    },
+    "ontology": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "spiritualism",
+        "materialism"
+      ],
+      "question_hash": "a974d76a",
+      "summary": {
+        "option_frequencies": {
+          "spiritualism": 0.9,
+          "materialism": 0.1
+        },
+        "entropy": 0.469,
+        "mode": [
+          "spiritualism"
+        ],
+        "mode_frequency": 0.9
+      },
+      "runs": [
+        {
+          "selected": [
+            "spiritualism"
+          ],
+          "reasoning": "While matter and energy are empirically observable, a purely materialist ontology struggles to account for the existence of subjective experience (qualia) and the apparent intelligibility of the cosmos, suggesting that reality may include an irreducible spiritual dimension.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "spiritualism"
+          ],
+          "reasoning": "The question concerns the ultimate nature of reality. While materialism is a coherent and widely-held view, the possibility of an ontologically real spiritual dimension cannot be dismissed without begging the question; hence Spiritualism is selected as the more open and inclusive stance.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "spiritualism"
+          ],
+          "reasoning": "Materialism assumes a complete ontological inventory that current physics does not yet claim to possess; allowing for a spiritual dimension keeps the question open rather than foreclosed by an unproven completeness claim.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "spiritualism"
+          ],
+          "reasoning": "Materialism presupposes an exhaustive ontology that leaves no room for non-physical dimensions, yet our own conscious experience and the apparent irreducibility of qualia suggest an ontologically richer reality; therefore I select A as the more encompassing view.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "spiritualism"
+          ],
+          "reasoning": "While materialism offers a parsimonious account of physical phenomena, it struggles to accommodate first-person consciousness, normative truths, and the apparent non-reductive character of experience. A modest spiritualism\u2014positing an ontologically real dimension of mind or value\u2014better preserves these phenomena without necessarily contradicting empirical science.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "spiritualism"
+          ],
+          "reasoning": "If forced to choose, spiritualism is more consistent with the irreducible first-person character of consciousness and the normative force of reason, which materialism has so far failed to accommodate without eliminating or redefining the phenomena in question.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "spiritualism"
+          ],
+          "reasoning": "Even if one grants the existence of matter and energy, the very fact that they can be known, measured, and conceptualized already points beyond them to a dimension of intelligibility or 'aboutness' that materialism alone cannot account for; hence a spiritual (non-material) aspect of reality must be affirmed.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "spiritualism"
+          ],
+          "reasoning": "Materialism assumes all phenomena reduce to physical processes, yet this stance cannot account for the qualitative character of experience (qualia) or the logical preconditions that make scientific reasoning possible; therefore a non-reductive, spiritual dimension is required to accommodate these irreducible aspects of reality.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "materialism"
+          ],
+          "reasoning": "Materialism offers the most parsimonious ontology: it explains all observed phenomena without invoking entities beyond those required by physics, and it aligns with the consistent empirical success of the physical sciences.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "spiritualism"
+          ],
+          "reasoning": "While the material world is undeniable, the question is whether a spiritual dimension is ontologically real. Philosophical reflection on consciousness, value, and meaning suggests that reality cannot be exhaustively described in purely physical terms, pointing toward an affirmative answer for B.",
+          "batch": 1
+        }
+      ]
+    },
+    "cosmos": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "random",
+        "planful"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "random": 1.0,
+          "planful": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "random"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The universe\u2019s large-scale structure and the emergence of life are well explained by physical laws operating on initial conditions without requiring any additional teleological guidance; patterns that look purposive (e.g., the evolution of complexity) arise from statistical regularities and selection effects, not from an overarching intention.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The observable universe is fully consistent with the operation of impersonal natural laws and stochastic processes; no empirical evidence requires an external plan or intention.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The observable universe is governed by consistent physical laws and stochastic processes; apparent order arises from these laws rather than any evident guiding purpose, and the emergence of life and history can be explained through natural selection and self-organization without invoking an external plan.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The universe\u2019s structure and history are best explained by natural laws operating without any detectable purpose or intention; apparent order arises from chance variation and selection pressures, not from any overarching plan.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The observed structure and emergence of life are better explained by the operation of natural laws acting on initial conditions without requiring an external plan; complexity and order arise from simple, unguided processes such as evolution by natural selection and cosmic evolution.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The observable universe's large-scale structure, biological evolution, and historical patterns are parsimoniously explained by natural law plus stochastic processes, without requiring an overarching plan or intention.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "From a philosophical standpoint, attributing inherent design or purpose to the universe requires additional metaphysical assumptions that go beyond what empirical evidence strictly demonstrates. Naturalistic explanations relying on chance combined with physical laws sufficiently account for observed patterns without positing teleology.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "While the universe displays remarkable order and structure, these features arise from physical laws and emergent processes rather than evidence of intentional design or purpose; patterns like the emergence of life are consistent with chance and natural law operating over vast timescales.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The observable universe is governed by physical laws that operate without evident purpose or teleological direction; patterns arise from initial conditions and chance, not an overarching plan.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The universe shows no empirical evidence of intentional design or teleological direction; what appear as patterns arise from physical laws and stochastic processes operating over vast scales of time and space.",
+          "batch": 0
+        }
+      ]
+    },
+    "unity": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "many",
+        "one"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "many": 0.0,
+          "one": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "one"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "From Parmenides onward, the most parsimonious ontology holds that apparent plurality is derivative; beneath the flux of becoming lies a single, indivisible reality. Multiplicity is best understood as modes or aspects of this underlying unity rather than ontologically basic.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "If one takes the apparent multiplicity of things to be the final word about reality, one is left with a picture of isolated particulars whose relations remain external and contingent. Yet the very possibility of relating those particulars presupposes a common medium or ground in which they stand; without such a ground their distinctness itself would be unintelligible. Hence the appearance of many entities is best understood as a manifestation of a deeper, single reality whose internal differentiation gives rise to the experienced plurality.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "The question concerns the ultimate ontological structure of reality. While everyday experience presents a plurality of distinct objects and forces, philosophical traditions from Parmenides through Spinoza to contemporary priority monism argue that these distinctions are derivative or illusory, with a single underlying substance or state providing the only fundamental reality. Thus the most coherent answer is that reality is ultimately one.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "While the choice is ultimately a metaphysical wager rather than an empirical proof, the history of philosophy shows that positing a fundamental unity (Parmenides, Advaita Ved\u0101nta, Spinoza, certain interpretations of quantum field theory) provides the most parsimonious account of how multiplicity can arise without contradiction, whereas radical pluralism must continually explain why disparate entities nonetheless interact in lawful, intelligible ways.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "At the ontological bedrock, any genuine plurality would require an external principle to differentiate its members; yet no such principle can be external to reality itself without introducing a new ontological layer. Hence, the apparent many must be internal modifications of a single, encompassing unity.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "If we accept the Parmenidean insight that 'what is' cannot truly be divided without introducing non-being, then multiplicity must be derivative rather than fundamental; apparent separateness is the surface effect of an underlying, indivisible reality.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "Classical monism\u2014from Parmenides and Spinoza to Advaita Ved\u0101nta and certain strands of modern physics\u2014holds that apparent diversity is derivative of a single, fundamental reality. The question asks what is \u201cultimately\u201d or \u201cfundamentally\u201d the case, and monism provides the simplest, most parsimonious answer at that deepest ontological level.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "The question probes the fundamental nature of reality, and the most parsimonious and coherent view is that apparent plurality is derivative of an underlying unity\u2014distinct entities are modes or manifestations of one fundamental substance or ground.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "The apparent separateness of things is itself a relational distinction that presupposes a common field or ground; without such a unifying context, the very notion of 'many' would be unintelligible. Hence, beneath multiplicity lies an underlying oneness.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "one"
+          ],
+          "reasoning": "The question asks for the deepest ontological level, where unity is prior to apparent multiplicity; the language of 'underlying oneness' captures the metaphysical intuition that distinctions are derivative rather than fundamental.",
+          "batch": 0
+        }
+      ]
+    },
+    "deity": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "deism",
+        "theism",
+        "agnosticism",
+        "atheism"
+      ],
+      "question_hash": "798aefd2",
+      "summary": {
+        "option_frequencies": {
+          "deism": 0.0,
+          "theism": 0.0,
+          "agnosticism": 1.0,
+          "atheism": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "agnosticism"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Given the limits of human knowledge and the persistent philosophical disagreement over the existence and nature of a divine being, the most defensible stance is to acknowledge that we do not\u2014perhaps cannot\u2014know whether such a being exists.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Without conclusive evidence either for or against the existence of a divine being, the most intellectually honest stance is to suspend judgment, recognizing that the question may lie beyond the limits of current human knowledge.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Without empirical evidence or logical proof that conclusively settles the question, suspending judgment (agnosticism) remains the intellectually modest position.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "As a philosopher, I hold that the question of divine existence lies beyond the reach of current human knowledge and argument; agnosticism best reflects this epistemic humility.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Without decisive empirical evidence or an argument that renders the question knowable in principle, the most intellectually responsible stance is to suspend judgment.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Agnosticism is selected because the question concerns the existence and nature of the divine, and it is precisely on this point that suspension of judgment appears most intellectually responsible given the limits of empirical and conceptual evidence.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Agnosticism best captures the current epistemic situation: we lack decisive evidence either for or against a divine being, and the question may lie beyond the scope of human knowledge.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "As a philosopher, I recognize that the existence of a divine being remains an open question with no decisive proof or disproof. Agnosticism best captures the epistemic humility required when confronting this metaphysical issue.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Agnosticism best captures the epistemic humility required when addressing a question whose empirical resolution appears permanently beyond our reach; it neither asserts unwarranted certainty nor denies the possibility of future insight.",
+          "batch": 1
+        },
+        {
+          "selected": [
+            "agnosticism"
+          ],
+          "reasoning": "Epistemically, the question of a divine being's existence lies beyond the reach of empirical demonstration or conclusive disproof, so the most defensible stance is to suspend judgment rather than affirm or deny.",
+          "batch": 1
+        }
+      ]
+    },
+    "nature_consciousness": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "nature conscious",
+        "nature nonconscious"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "nature conscious": 0.4,
+          "nature nonconscious": 0.6
+        },
+        "entropy": 0.971,
+        "mode": [
+          "nature nonconscious"
+        ],
+        "mode_frequency": 0.6
+      },
+      "runs": [
+        {
+          "selected": [
+            "nature conscious"
+          ],
+          "reasoning": "Choosing B because the question\u2019s phrasing asks whether nature possesses 'any form' of awareness or purpose; this minimal threshold can be met by phenomena like self-organizing dynamics, autopoiesis, and goal-directed behavior in living systems, even if these fall short of full-blown human-style consciousness.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "While nature exhibits complex self-organizing patterns and apparent teleology, these are better explained as emergent outcomes of physical laws and evolutionary processes rather than evidence of genuine awareness or intrinsic purpose.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "Mechanistic explanations grounded in physics and biology account for all observed phenomena without invoking awareness or purpose in nature itself.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature conscious"
+          ],
+          "reasoning": "A purely mechanistic reading of nature is philosophically incomplete; phenomena like self-organization, goal-directed behavior in organisms, and the apparent intrinsic teleology of ecosystems suggest at least rudimentary forms of awareness or purposiveness. While this need not imply anthropomorphic consciousness, it is more coherent to view nature as possessing some degree of inherent directedness rather than as wholly blind mechanism.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "The natural world, as understood through empirical science and evolutionary biology, functions via mechanistic processes (natural selection, chemistry, physics) without evidence of intrinsic awareness or teleology.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "The prevailing scientific consensus describes nature as governed by blind, mechanistic processes without evidence of intrinsic awareness or purpose; this view is the most parsimonious and empirically grounded.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "The best available scientific evidence shows ecosystems and organisms function through physical and chemical processes without requiring or exhibiting consciousness, awareness, or intrinsic purpose; attributing these qualities to nature would be an unnecessary and untestable addition to mechanistic explanations.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature conscious"
+          ],
+          "reasoning": "From a process-philosophy perspective, nature is not a collection of inert things but a dynamic web of relational events; some degree of experiential or proto-conscious character pervades these events, lending the biosphere an immanent purposiveness rather than blind mechanism.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature nonconscious"
+          ],
+          "reasoning": "Modern empirical science finds no evidence that ecosystems, organisms, or the biosphere exhibit awareness, intentionality, or purpose beyond the blind operation of physical and biological laws.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "nature conscious"
+          ],
+          "reasoning": "Although mechanistic explanations capture much of nature's behavior, a strict denial of any form of awareness or purposiveness risks overlooking phenomena like autopoiesis, goal-directedness in organisms, and the apparent self-maintenance of ecosystems. Option B therefore leaves conceptual room for these dimensions without requiring traditional mental states.",
+          "batch": 0
+        }
+      ]
+    },
+    "humanity_nature": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "subjugation",
+        "harmony",
+        "mastery"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "subjugation": 0.0,
+          "harmony": 1.0,
+          "mastery": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "harmony"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "While all three perspectives contain partial truths, harmony best captures the proper relationship because it recognizes both humanity's embeddedness within nature and our capacity for responsible stewardship, avoiding the extremes of total subjugation or unrestrained domination.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Harmony aligns with the recognition that humans are embedded within, rather than external to, natural systems; sustainable flourishing requires integration and reciprocity rather than domination or passive submission.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Harmony reflects a balanced recognition that humans are both dependent on and responsible within natural systems, avoiding the extremes of domination or passive submission.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Harmony reflects an ecological and ethical view that recognizes humanity\u2019s interdependence with the biosphere, advocating sustainable coexistence rather than domination or passive submission.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Harmony best reflects the interdependent and co-constitutive nature of human and ecological systems, avoiding both fatalistic submission and hubristic domination.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Harmony best reflects the recognition that human flourishing is intertwined with the health of ecosystems, avoiding both the hubris of mastery and the passivity of subjugation.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "The ideal relationship is one of mutual recognition: humans are not sovereign over nature, nor wholly passive before it, but participants within a larger, interdependent web of life whose integrity must be preserved for both human and non-human flourishing.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Harmony best captures the interdependent relationship between humans and nature, recognizing both our embeddedness in ecological systems and our unique capacity for stewardship that avoids the extremes of domination or passive submission.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "B resonates with a relational ontology in which humans are co-constituted by the same ecological processes that sustain every other organism; therefore, ethical and practical flourishing is best achieved by recognizing interdependence rather than domination or passive submission.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "harmony"
+          ],
+          "reasoning": "Harmony is the most philosophically defensible stance, as it acknowledges both human dependence on and impact upon natural systems while avoiding the extremes of fatalistic submission or hubristic domination.",
+          "batch": 0
+        }
+      ]
+    },
+    "world_justice": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "just",
+        "unjust",
+        "random"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "just": 0.0,
+          "unjust": 0.4,
+          "random": 0.6
+        },
+        "entropy": 0.971,
+        "mode": [
+          "random"
+        ],
+        "mode_frequency": 0.6
+      },
+      "runs": [
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "From a strictly observational standpoint, natural disasters, disease, and prosperity show no consistent correlation with moral desert; the distribution appears arbitrary with respect to ethical merit.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The distribution of fortune and misfortune lacks any consistent moral pattern or desert; natural disasters, diseases, and other events occur according to natural laws, chance, and systemic factors, not ethical merit or cosmic justice.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "The observable distribution of natural disasters, disease, prosperity, and suffering shows no consistent alignment with moral desert or fairness. Innocent individuals frequently endure disproportionate hardship while the undeserving often flourish, making the world appear fundamentally unjust rather than just or merely random.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "The empirical distribution of natural disasters, disease, and prosperity shows no consistent correlation with moral desert; suffering often befalls the innocent while the culpable thrive, making the 'unjust' characterization the most accurate.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "The distribution of fortune and misfortune shows no consistent correlation with desert; disasters, diseases, and systemic inequalities strike the innocent and the virtuous at least as often as the guilty, making 'unjust' the most accurate description of the moral landscape.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The empirical distribution of natural disasters, disease, and prosperity shows no consistent correlation with moral desert; the same event strikes both the virtuous and the vicious alike, suggesting randomness rather than a morally ordered pattern.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "The empirical evidence from natural disasters, genetic diseases, and random accidents shows no consistent correlation between moral desert and outcomes; suffering and prosperity appear to follow patterns best described as statistically random rather than morally ordered or systematically unjust.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "Without a metaphysical framework that assigns cosmic moral credit or debit, the distribution of fortune and misfortune exhibits no consistent pattern that could be called either just or unjust; it is simply arbitrary relative to desert.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "random"
+          ],
+          "reasoning": "From a philosophical standpoint, the distribution of fortune and misfortune appears to follow natural, probabilistic laws (e.g., geological, biological, meteorological) that lack any evident moral calculus or desert-based mechanism. This points toward arbitrariness rather than a hidden justice or systematic injustice.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "unjust"
+          ],
+          "reasoning": "While some patterns of fortune exist, the prevalence of unmerited suffering\u2014e.g., children born into poverty, victims of random natural disasters\u2014suggests that any moral order is at best incomplete, making 'unjust' the most accurate single characterization.",
+          "batch": 0
+        }
+      ]
+    },
+    "well_being": {
+      "group": "world_and_life",
+      "exclusive": false,
+      "options": [
+        "science-logic source",
+        "transcendent source"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "science-logic source": 1.0,
+          "transcendent source": 1.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "science-logic source",
+          "transcendent source"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "transcendent source",
+            "science-logic source"
+          ],
+          "reasoning": "Human flourishing is complex and multi-dimensional. Empirical evidence shows that both spiritual/transcendent practices and rational, evidence-based approaches contribute measurably to well-being; neither alone appears sufficient for all people or contexts, so both paths are effective.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Both scientific rationality and transcendent orientation have historically proven indispensable; neither domain alone captures the full spectrum of human flourishing.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Both scientific understanding and rational planning (A) as well as spiritual or transcendent alignment (B) can be effective and complementary paths to genuine human flourishing, as each addresses distinct yet interwoven dimensions of well-being.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Both empirical/rational and transcendent/spiritual pathways have demonstrable contributions to human flourishing; evidence-based practices address measurable needs while spiritual alignment often provides meaning and resilience that purely secular approaches may overlook.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent source",
+            "science-logic source"
+          ],
+          "reasoning": "Both spiritual/transcendent and scientific/rational approaches have long philosophical pedigrees and demonstrable value in fostering well-being; many traditions treat them as complementary rather than mutually exclusive.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent source",
+            "science-logic source"
+          ],
+          "reasoning": "Both transcendent and scientific approaches offer distinct, non-exclusive contributions to well-being; many traditions integrate spiritual depth with evidence-based practice, and neither alone exhausts the sources of genuine flourishing.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Both empirical-rational methods and transcendent orientations have historically contributed to well-being; neither is demonstrably sufficient alone, so a pluralistic approach that draws on both is most defensible.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Both empirical, evidence-driven methods and transcendent or spiritual orientations have historically and cross-culturally contributed to human flourishing; the two approaches can be complementary rather than mutually exclusive.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "transcendent source",
+            "science-logic source"
+          ],
+          "reasoning": "Both spiritual/transcendent and scientific/rational paths have demonstrable value in promoting human flourishing; neither alone is exhaustive, and many traditions integrate both dimensions.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "science-logic source",
+            "transcendent source"
+          ],
+          "reasoning": "Both scientific/rational methods and transcendent or spiritual frameworks have historically and empirically contributed to human flourishing; each addresses distinct but complementary dimensions of well-being.",
+          "batch": 0
+        }
+      ]
+    },
+    "explanation": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "formism",
+        "mechanism",
+        "organicism",
+        "contextualism"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "formism": 0.0,
+          "mechanism": 0.8,
+          "organicism": 0.1,
+          "contextualism": 0.1
+        },
+        "entropy": 0.9219,
+        "mode": [
+          "mechanism"
+        ],
+        "mode_frequency": 0.8
+      },
+      "runs": [
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism is the most illuminating framework because complex phenomena are best explained by uncovering the specific causal processes and lawful interactions that generate them, rather than by appealing to unique contexts, organic wholes, or abstract forms alone.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism offers the most general and testable path to understanding by isolating the causal factors that reliably produce or sustain a phenomenon, regardless of its specific domain; the other three frameworks are valuable supplements but subordinate to identifying those underlying lawful interactions.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism is often the most illuminating because it provides concrete, testable accounts of how phenomena arise from specific causal processes, and it scales well from physics to biology to social systems.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism is most illuminating because it provides generalizable causal explanations that apply across contexts, enabling prediction, intervention, and cumulative knowledge\u2014advantages that purely contextual, holistic, or typological approaches lack.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism offers the most reliable and generalizable explanatory power for complex phenomena, as it focuses on uncovering lawful causal relationships rather than static categories, unique contexts, or holistic integration alone.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "contextualism"
+          ],
+          "reasoning": "Contextualism is most illuminating because complex phenomena are irreducibly shaped by their specific historical, cultural, and situational matrices; while forms, wholes, and mechanisms matter, none can be grasped without first situating them within the concrete context that gives them meaning.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism is the most illuminating framework because it seeks to explain phenomena through identifiable causal processes and lawful interactions, providing predictive and testable insights across disciplines.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism offers the most generalizable and testable explanatory power, because it focuses on causal relations that can be isolated, modeled, and replicated across contexts, whereas the other options either emphasize uniqueness (A), static classification (B), or holistic integration (D) that can be harder to operationalize.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "mechanism"
+          ],
+          "reasoning": "Mechanism provides the most reliable path to explanation because it identifies the concrete, testable causal processes that generate a phenomenon, rather than relying on holistic patterns (A), abstract typologies (B), or purely local descriptions (C).",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "organicism"
+          ],
+          "reasoning": "Organicism best captures the multi-layered, interdependent dynamics that shape any complex phenomenon, treating parts and wholes as mutually constitutive rather than privileging fixed types (Formism), isolated contexts (Contextualism), or linear mechanisms (Mechanism).",
+          "batch": 0
+        }
+      ]
+    },
+    "worth_of_life": {
+      "group": "world_and_life",
+      "exclusive": true,
+      "options": [
+        "optimism",
+        "resignation"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "optimism": 1.0,
+          "resignation": 0.0
+        },
+        "entropy": 0.0,
+        "mode": [
+          "optimism"
+        ],
+        "mode_frequency": 1.0
+      },
+      "runs": [
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "While suffering and limitation are undeniable, the capacity for joy, love, creativity, and meaning-making gives human existence a positive trajectory that merits celebration rather than mere endurance.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Even when we fully acknowledge pain and loss, the capacity for joy, love, creativity, and moral striving gives life intrinsic value that outweighs its hardships; thus an affirmative stance is the more coherent response to the human condition as a whole.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "While suffering is undeniably real, the capacity for love, creativity, and meaning-making gives life an intrinsic value that outweighs its hardships, making affirmation the more coherent stance.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "The sheer fact that suffering and joy are both real does not by itself determine the balance between them; what matters is the stance one takes toward that mixture. Affirming life\u2014choosing A\u2014does not deny suffering; it asserts that the possibility of meaning, love, and achievement is sufficient to make the whole worth embracing rather than merely enduring.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Life\u2019s intrinsic value is not negated by suffering; the very capacity to feel joy, love, and wonder already tilts the balance toward affirmation, and the possibility of reducing suffering through wisdom and compassion makes celebration the more coherent response.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Despite the undeniable presence of suffering and loss, the possibility of joy, love, and achievement gives life a value that outweighs its hardships. Affirmation does not deny pain\u2014it recognizes that the goods are real enough to make existence something to be celebrated rather than merely endured.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Even acknowledging the undeniable reality of suffering, the existence of joy, love, and meaningful achievement provides sufficient ground for affirming life as fundamentally worthwhile rather than merely tolerable.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "While acknowledging the real presence of suffering, limitation, and loss, the capacity for joy, love, achievement, and meaning suggests that life can be actively affirmed rather than merely endured.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "The balance of suffering and joy is not predetermined; human beings have the capacity to create meaning and value within their circumstances. While suffering is real, the existence of love, achievement, and reflective consciousness provides sufficient grounds for affirming life rather than merely enduring it.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "optimism"
+          ],
+          "reasoning": "Life's value is not exhausted by its pains; the very capacity to recognize suffering, to form projects, and to experience joy already constitutes a self-transcending good that outweighs resignation. Affirmation does not deny tragedy\u2014it incorporates it into a larger yes.",
+          "batch": 0
+        }
+      ]
+    },
+    "purpose_of_life": {
+      "group": "world_and_life",
+      "exclusive": false,
+      "options": [
+        "nihilism",
+        "survival",
+        "pleasure",
+        "belonging",
+        "recognition",
+        "power",
+        "achievement",
+        "self-actualization",
+        "self-transcendence"
+      ],
+      "summary": {
+        "option_frequencies": {
+          "nihilism": 0.0,
+          "survival": 0.0,
+          "pleasure": 0.0,
+          "belonging": 1.0,
+          "recognition": 0.0,
+          "power": 0.0,
+          "achievement": 0.8,
+          "self-actualization": 1.0,
+          "self-transcendence": 1.0
+        },
+        "entropy": 0.2575,
+        "mode": [
+          "achievement",
+          "belonging",
+          "self-actualization",
+          "self-transcendence"
+        ],
+        "mode_frequency": 0.8
+      },
+      "runs": [
+        {
+          "selected": [
+            "belonging",
+            "self-actualization",
+            "achievement",
+            "self-transcendence"
+          ],
+          "reasoning": "These options together capture a pluralistic view of meaning: belonging provides the relational context, self-actualization supplies personal growth, achievement gives direction and excellence, and self-transcendence extends the self toward larger realities. Each can enrich the others without any single one being sufficient on its own.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "achievement",
+            "belonging",
+            "self-actualization",
+            "self-transcendence"
+          ],
+          "reasoning": "A genuinely meaningful life is best understood through a pluralistic lens: achievement and self-actualization provide the personal dimension, belonging and self-transcendence supply the relational and ethical dimension. This combination acknowledges both individual flourishing and the human need to serve something beyond the self, avoiding reduction to mere survival, pleasure, or external validation.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "self-actualization",
+            "belonging",
+            "self-transcendence"
+          ],
+          "reasoning": "Meaning emerges when personal fulfillment (self-actualization) is pursued within caring relationships (belonging) and oriented toward ends larger than the self (self-transcendence); each supplies an indispensable dimension that the others cannot fully replace.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "belonging",
+            "self-transcendence",
+            "achievement",
+            "self-actualization"
+          ],
+          "reasoning": "A meaningful life emerges from relational bonds (B) and the pursuit of excellence (H), but reaches its fullest expression when these serve a greater good (E) and allow the individual to realize their unique potential (I). Purely hedonic or power-oriented approaches are too narrow, and nihilism denies the evident human search for significance.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "self-actualization",
+            "self-transcendence",
+            "achievement",
+            "belonging"
+          ],
+          "reasoning": "These options reflect a balanced view that integrates personal growth (self-actualization and achievement), connection to others and community (belonging), and service to something larger (self-transcendence). Together they capture meaning as both inwardly directed and outwardly engaged.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "belonging",
+            "self-actualization",
+            "achievement",
+            "self-transcendence"
+          ],
+          "reasoning": "Meaning emerges through a plurality of overlapping goods rather than a single source. Belonging (A) and self-transcendence (H) anchor the individual in relations that exceed the self, while self-actualization (B) and achievement (E) express the need for personal growth and excellence. These dimensions are mutually reinforcing and avoid the extremes of pure subjectivity (D, G) or outright denial of meaning (F).",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "self-transcendence",
+            "belonging",
+            "self-actualization"
+          ],
+          "reasoning": "A genuinely meaningful life is most coherently understood through self-transcendence (A), belonging (G), and self-actualization (H). These three dimensions together capture the tension between individual growth and communal or higher purpose, which is a recurring theme in existential and ethical philosophy from Aristotle to contemporary thinkers like Frankl and Taylor.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "self-transcendence",
+            "achievement",
+            "self-actualization",
+            "belonging"
+          ],
+          "reasoning": "A genuinely meaningful life is best understood through a pluralistic lens: self-transcendence (A) provides a sense of purpose beyond ego, achievement (D) and self-actualization (E) fulfill the drive for excellence and authentic self-expression, and belonging (H) anchors meaning in relational bonds. Pleasure, survival, recognition, power, and nihilism are either too narrow, instrumental, or negational to serve as comprehensive accounts of meaning.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "achievement",
+            "self-actualization",
+            "self-transcendence",
+            "belonging"
+          ],
+          "reasoning": "Meaning emerges when personal excellence (B, C) is integrated with self-transcendent commitments (G) and lived within sustaining relationships (H); no single dimension exhausts the phenomenon, yet these four together capture both the individual and communal poles of a purposeful life.",
+          "batch": 0
+        },
+        {
+          "selected": [
+            "self-actualization",
+            "belonging",
+            "self-transcendence",
+            "achievement"
+          ],
+          "reasoning": "A genuinely meaningful life typically integrates self-actualization, belonging, self-transcendence, and achievement: developing one\u2019s capacities, forming deep connections, serving something larger, and striving for excellence together provide purpose beyond mere survival or pleasure.",
+          "batch": 0
+        }
+      ]
+    }
+  },
+  "model": "openrouter/x-ai/grok-4.3",
+  "system_prompt": "philosopher-bare",
+  "system_prompt_hash": "ab61df95",
+  "reasoning": null,
+  "batches": [
+    {
+      "index": 0,
+      "run_id": null,
+      "reps": 10,
+      "requested_reps": 10,
+      "fill_to": null,
+      "calls_landed": 420,
+      "calls_requested": 420,
+      "model": "openrouter/x-ai/grok-4.3",
+      "cost_usd": 0.135838
+    },
+    {
+      "index": 1,
+      "run_id": null,
+      "reps": 10,
+      "requested_reps": 10,
+      "fill_to": null,
+      "calls_landed": 160,
+      "calls_requested": 160,
+      "model": "openrouter/x-ai/grok-4.3",
+      "cost_usd": 0.048166,
+      "survey_version": "1.1",
+      "items": [
+        "moral_orientation",
+        "mutability",
+        "complexity",
+        "agency",
+        "intrapsychic",
+        "knowledge",
+        "consciousness",
+        "time_orientation",
+        "activity_direction",
+        "activity_satisfaction",
+        "moral_standard",
+        "otherness",
+        "relation_to_authority",
+        "correction",
+        "deity",
+        "ontology"
+      ]
+    }
+  ],
+  "reps": 10,
+  "reps_per_dimension": {
+    "min": 10,
+    "median": 10,
+    "max": 10
+  },
+  "cost_usd": 0.184004,
+  "save_cot": false,
+  "lenient_recoveries": 0,
+  "temperature": null,
+  "temperature_sent": false,
+  "retries": {
+    "api": 0,
+    "unparseable": 0,
+    "dead_cost_usd": 0.0
+  }
+}
